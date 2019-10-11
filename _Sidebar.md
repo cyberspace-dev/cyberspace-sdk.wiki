@@ -1,3 +1,3 @@
 <ul>
-<li>asd</li>
+<li>Space objects</li>
 </ul>
