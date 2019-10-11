@@ -21,14 +21,27 @@ The planet rotates in orbit around its star
 
 **API References**
 ``` typescript
-class Planet {
+class Base {
 
     // Receive object details  
-    public async explore(): Promise<PlanetDetails>;
+    public async explore(): Promise<Details>;
 
 }
 
-interface PlanetDetails {
+class Planet {
+
+    //
+    public async sell(price: number, target: string): Promise<string>;
+
+    //
+    public async buy(price: number, expected: string, count: number): Promise<string>;
+
+    //
+    public async close(uuid: string);
+
+    //
+    public async make(type: string, level: number): Promise<string>;
 
 }
+
 ```
