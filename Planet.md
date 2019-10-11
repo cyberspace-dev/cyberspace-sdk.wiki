@@ -11,6 +11,7 @@ A planet is an astronomical body orbiting a star or stellar remnant that is mass
 **Actions**
 
 _Orbital Rotation_ ([Watch](https://www.youtube.com/watch?v=H0-0eLuvLIE))  
+
 The planet rotates in orbit around its star
 
 > Affected: `Planet`  
