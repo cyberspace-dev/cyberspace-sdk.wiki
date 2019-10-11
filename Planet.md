@@ -8,7 +8,7 @@ A planet is an astronomical body orbiting a star or stellar remnant that is mass
 * [X] Movable
 * [X] Place for landing
 
-**Actions**
+**Abilities**
 
 _Orbital Rotation_ ([Watch](https://www.youtube.com/watch?v=H0-0eLuvLIE))  
 
