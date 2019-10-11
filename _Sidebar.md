@@ -1,6 +1,6 @@
 <ul>
 <li><a href=""><b>Home</b></a></li>
-<li><a href="space"><b>Space objects</b></a></li>
+<li><a href="space"><b>Objects</b></a></li>
 <ul>
 <li><a href="star"><b>Star</b></a></li>
 <li><a href="star"><b>Planet</b></a></li>
