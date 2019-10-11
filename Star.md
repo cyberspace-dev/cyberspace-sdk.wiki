@@ -8,6 +8,6 @@ Stars condense from regions of space of higher matter density, yet those regions
 
 ### Specification
 
-- [o] Targetable
-- [-] Movable
-- [-] Place for landing
+* [ ] Targetable
+* [ ] Movable
+* [ ] Place for landing
