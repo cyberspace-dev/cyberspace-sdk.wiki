@@ -3,9 +3,9 @@
 <li><a href="space"><b>Space objects</b></a></li>
 <ul>
 <li><a href="star"><b>Star</b></a></li>
-<li><a href="star">Planet</a></li>
-<li><a href="star">Ship</a></li>
-<li><a href="star">Asteroid</a></li>
-<li><a href="star">Cargo</a></li>
+<li><a href="star"><b>Planet</b></a></li>
+<li><a href="star"><b>Ship</b></a></li>
+<li><a href="star"><b>Asteroid</b></a></li>
+<li><a href="star"><b>Cargo</b></a></li>
 </ul>
 </ul>
