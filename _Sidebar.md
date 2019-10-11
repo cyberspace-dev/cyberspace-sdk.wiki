@@ -1,8 +1,6 @@
-<ul type="none">
+<ol type="none">
 <li><b>Space objects</b></li>
-<li>
-<ul>
+<ol>
 <li>Star</li>
-</ul>
-</li>
+</ol>
 </ul>
