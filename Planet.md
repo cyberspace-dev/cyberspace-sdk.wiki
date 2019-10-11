@@ -32,13 +32,3 @@ interface PlanetDetails {
 
 }
 ```
-
-**Questions**
-
-1. How to receive instance of Planet ?
-
-``` typescript
-let planet = await SDK.Sector.get('uuid');
-```
-
-2. Describe class
