@@ -1,4 +1,4 @@
-# Description
+### Description
 
 A star is a fundamental astronomical object consisting of a luminous spheroid of plasma or gas, mostly hydrogen and helium, held together by its own gravity. Nuclear fusion reactions in its core support the star against gravity and produce photons and heat, as well as small amounts of heavier elements.
 
