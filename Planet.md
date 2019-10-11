@@ -23,14 +23,14 @@ The planet rotates in orbit around its star
 ``` typescript
 class Base {
 
-    // Receive object details  
-    async explore(): Promise<Details>;
+    // receive object details  
+    async explore(): Promise<any>;
 
 }
 
 class Planet {
 
-    //
+    // sell cargo on the planet for 3rd part players, target - uuid of cargo
     async sell(price: number, target: string): Promise<string>;
 
     //
