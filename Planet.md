@@ -33,13 +33,13 @@ class Planet {
     // sell cargo on the planet for 3rd part players, target - uuid of cargo
     async sell(price: number, target: string): Promise<string>;
 
-    //
+    // buy cargo from 3rd part players, expected - CargoType
     async buy(price: number, expected: string, count: number): Promise<string>;
 
-    //
+    // close the deal by uuid
     async close(uuid: string);
 
-    //
+    // make cargo by type and level
     async make(type: string, level: number): Promise<string>;
 
 }
