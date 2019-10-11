@@ -20,7 +20,6 @@
 <li><a href="star"><b>Radar</b></a></li>
 <li><a href="star"><b>Droid</b></a></li>
 <li><a href="star"><b>Gripper</b></a></li>
-<li><a href="star"><b>Corpus</b></a></li>
 <li><a href="star"><b>Protector</b></a></li>
 </ul>
 </ul>
