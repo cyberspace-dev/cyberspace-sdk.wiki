@@ -16,8 +16,5 @@ _Burning Waves_ ([Watch](https://www.youtube.com/embed/mISLqgtTBs4))
 
 The star radiates a stream of charged particles which damage nearby space objects.
 
-Targets: `Ship | Cargo | Asteroid`  
-Formula:
-```typescript
-Damage = 300 - Dist(Target[X, Y], Point[0, 0])
-```
+> Affected: `Ship | Cargo | Asteroid`  
+> Formula: `Damage = 300 - Dist(Target[X, Y], Point[0, 0])`
