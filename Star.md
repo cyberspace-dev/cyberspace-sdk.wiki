@@ -12,7 +12,7 @@ Stars condense from regions of space of higher matter density, yet those regions
 * [ ] Movable
 * [ ] Place for landing
 
-### **Exertions**
+### **Abilities**
 
 _Burning Waves_ ([Watch](https://www.youtube.com/embed/mISLqgtTBs4))
 
