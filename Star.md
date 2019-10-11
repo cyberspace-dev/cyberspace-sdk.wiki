@@ -19,5 +19,5 @@ The star radiates a stream of charged particles which damage nearby space object
 Targets: `Ship | Cargo | Asteroid`  
 Formula:
 ```typescript
-Damage = 300 - Dist(Ship[X, Y], Point[0, 0])
+Damage = 300 - Dist(Target[X, Y], Point[0, 0])
 ```
