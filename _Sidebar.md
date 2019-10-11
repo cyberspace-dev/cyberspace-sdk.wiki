@@ -3,7 +3,7 @@
 <li><a href="space"><b>Objects</b></a></li>
 <ul>
 <li><a href="star"><b>Star</b></a></li>
-<li><a href="star"><b>Planet</b></a></li>
+<li><a href="planet"><b>Planet</b></a></li>
 <li><a href="star"><b>Ship</b></a></li>
 <li><a href="star"><b>Asteroid</b></a></li>
 <li><a href="star"><b>Cargo</b></a></li>
