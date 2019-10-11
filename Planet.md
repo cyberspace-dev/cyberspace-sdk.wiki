@@ -24,23 +24,23 @@ The planet rotates in orbit around its star
 class Base {
 
     // Receive object details  
-    public async explore(): Promise<Details>;
+    async explore(): Promise<Details>;
 
 }
 
 class Planet {
 
     //
-    public async sell(price: number, target: string): Promise<string>;
+    async sell(price: number, target: string): Promise<string>;
 
     //
-    public async buy(price: number, expected: string, count: number): Promise<string>;
+    async buy(price: number, expected: string, count: number): Promise<string>;
 
     //
-    public async close(uuid: string);
+    async close(uuid: string);
 
     //
-    public async make(type: string, level: number): Promise<string>;
+    async make(type: string, level: number): Promise<string>;
 
 }
 
