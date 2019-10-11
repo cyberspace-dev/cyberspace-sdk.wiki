@@ -4,8 +4,6 @@ A star is a fundamental astronomical object consisting of a luminous spheroid of
 
 Historically, the most prominent stars were grouped into constellations and asterisms, the brightest of which gained proper names. Astronomers have assembled star catalogues that identify the known stars and provide standardized stellar designations.
 
-Stars condense from regions of space of higher matter density, yet those regions are less dense than within a vacuum chamber. These regions — known as molecular clouds — consist mostly of hydrogen, with about 23 to 28 percent helium and a few percent heavier elements.
-
 ### Specification
 
 * [ ] Targetable
