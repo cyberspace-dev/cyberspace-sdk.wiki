@@ -7,5 +7,10 @@
 <li><a href="star"><b>Ship</b></a></li>
 <li><a href="star"><b>Asteroid</b></a></li>
 <li><a href="star"><b>Cargo</b></a></li>
+<li><a href="star"><b>Stations</b></a></li>
+<ul>
+<li><a href="star"><b>Business</b></a></li>
+<li><a href="star"><b>Scientific</b></a></li>
+</ul>
 </ul>
 </ul>
