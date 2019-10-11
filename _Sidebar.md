@@ -7,6 +7,10 @@
 <li><a href="star"><b>Ship</b></a></li>
 <li><a href="star"><b>Asteroid</b></a></li>
 <li><a href="star"><b>Cargo</b></a></li>
+<ul>
+<li><a href="star"><b>Minerals</b></a></li>
+<li><a href="star"><b>Equipment</b></a></li>
+</ul>
 <li><a href="star"><b>Stations</b></a></li>
 <ul>
 <li><a href="star"><b>Business</b></a></li>
