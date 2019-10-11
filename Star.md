@@ -11,3 +11,15 @@ Stars condense from regions of space of higher matter density, yet those regions
 * [ ] Targetable
 * [ ] Movable
 * [ ] Place for landing
+
+### **Exertions**
+
+_Burning Waves_ ([Watch](https://www.youtube.com/embed/mISLqgtTBs4))
+
+The star radiates a stream of charged particles which damage nearby space objects.
+
+Targets: `Ship | Cargo | Asteroid`  
+Performance:
+```typescript
+Damage = MAX_DAMAGE_DISTANCE - Dist(Point[X, Y], Point[0, 0]), where Point[X, Y] - space object position.
+```
