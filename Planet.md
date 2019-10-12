@@ -25,14 +25,21 @@ interface IDetails {
 }
 
 class Base { 
+
     async explore(): Promise<IDetails>;
+
 }
 
 class Planet extends Base {
+
     async make(type: string, level: number): Promise<string>;
+
     async sell(price: number, target: string): Promise<string>;
+
     async buy(price: number, expected: string, count: number): Promise<string>;
+
     async close(uuid: string);
+
 }
 
 ```
