@@ -54,5 +54,6 @@ class Planet extends Base {
 ### **Methods**
 
 ``` javascript
-make(type: string, level: number): Promise<string>
+make(type: CargoType, level: number): Promise<string>
 ```
+Method calls the procedure for creating a cargo with the specified type and generation
