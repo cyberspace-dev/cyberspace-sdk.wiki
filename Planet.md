@@ -71,7 +71,7 @@ class Planet extends Base {
 ``` javascript
 make(type: CargoType, level: number): Promise<string>
 ```
-Errors: 
+Potential errors 
 ``` javascript
 [ACCESS_DENIED, MINERALS_ARE_MISSING, NOT_ENOUGH_MINERALS]
 ```
