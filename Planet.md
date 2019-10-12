@@ -40,5 +40,5 @@ class Planet extends Base {
 ### **Methods**
 
 ``` typescript
-**make**(type: string, level: number): Promise<string>
+make(type: string, level: number): Promise<string>
 ``` typescript
