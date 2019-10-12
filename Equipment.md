@@ -5,7 +5,7 @@ Equipment can improve spacecraft characteristics. Each equipment contains specif
 ```typescript
 CargoType.CORPUS
 ```
-
+Corpus is the main carrier of the ship's skin, has connectors for equipment
 | Quality  | Level | Durability | Defense |
 | - | - | - | - |
 | Trash  | 1 | 100 | 0 |
