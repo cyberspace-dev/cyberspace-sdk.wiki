@@ -10,30 +10,32 @@ Install module as npm package
 npm install @cyberspace/sdk
 ```
 
-Connect to account service and signin
+1. Connect to account service and signin
 
 ```typescript
 const account = await SDK.Account.connect();
 await account.signin('email@mail.com', 'password');
 ```
 
-Look at what objects you own and select any ship
+2. Look at what objects you own and select any ship
 
 ```typescript
 const objects = await account.objects();
 const target = objects.find((instance: any) => instance.type === 'Ship');
 ```
 
-Take control over you ship
+3. Take control over you ship
 
 ```typescript
 const quadrant = await SDK.Sector.connect(target.realm);
 const ship = await quadrant.get(target.uuid); 
 ```
 
-Escape from planet and move to any point in the system
+4. Escape from planet and move to any point in the system
 
 ```typescript
 await ship.escape();
 await ship.move(800, 800);
 ```
+
+Congratulations, you're spaceman ! Welcome to the family !
