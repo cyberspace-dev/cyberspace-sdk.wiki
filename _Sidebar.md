@@ -13,8 +13,8 @@
 </ul>
 <li><a href="stations"><b>Stations</b></a></li>
 <ul>
-<li><a href="business"><b>Business</b></a></li>
-<li><a href="scientific"><b>Scientific</b></a></li>
+<li><a href="business-station"><b>Business</b></a></li>
+<li><a href="scientific-station"><b>Scientific</b></a></li>
 </ul>
 </ul>
 <li><a href="motivation"><b>Motivation</b></a></li>
