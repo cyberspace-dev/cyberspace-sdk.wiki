@@ -4,7 +4,7 @@ Hi pilot ! Cyberspace.dev is first online game for developers! In the game, you 
 
 ### **Quick start**
 
-Install module from npm
+Install module as npm package
 
 ```typescript
 npm install @cyberspace/sdk
