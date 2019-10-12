@@ -21,5 +21,19 @@ Look at what objects you own and select any ship
 
 ```typescript
 const objects = await account.objects();
-const ship = objects.find((instance: any) => instance.type === 'Ship');
+const target = objects.find((instance: any) => instance.type === 'Ship');
+```
+
+Take control over you ship
+
+```typescript
+const quadrant = await SDK.Sector.connect(target.realm);
+const ship = await quadrant.get(target.uuid); 
+```
+
+Escape from planet and move to any point in the system
+
+```typescript
+await ship.escape();
+await ship.move(800, 800);
 ```
