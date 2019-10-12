@@ -56,7 +56,7 @@ class Planet extends Base {
 ``` javascript
 make(type: CargoType, level: number): Promise<string>
 ```
-Method calls the procedure for creating a cargo with the specified type and generation and returns uuid of the cargo. Consumes minerals. The quantity is shown in the table below.
+Method calls the procedure for creating a <a href="cargo">cargo</a> with the specified type and generation and returns uuid of the <a href="cargo">cargo</a>. Consumes <a href="minerals">minerals</a>. Declared amount of <a href="minerals">minerals</a> must be on the planet at the time the method is called. The quantity is shown in the table below.
 
 | Quality  | Level | Amount |
 | - | - | - |
