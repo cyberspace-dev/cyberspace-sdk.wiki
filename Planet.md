@@ -52,15 +52,18 @@ interface IDeal {
 }
 
 interface IPlanetDetails {
-    uuid: string,
-    type: string,
-    owner: string,
-    body: {
-        deals: Array<IDeal>
-        ctzn: number,
-        radius: number
+    uuid  : string,
+    type  : string,
+    owner : string,
+    body  : {
+        vector  : {x: number, y: number, a: number},
+        view    : string;
+        size    : number;
+        deals   : Array<IDeal>
+        ctzn    : number,
+        radius  : number
     },
-    nodes: Array<Ship | Cargo>
+    nodes : Array<Ship | Cargo>
 }
 
 class Planet extends Base {
