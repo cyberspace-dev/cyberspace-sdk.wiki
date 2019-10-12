@@ -17,9 +17,8 @@ The planet rotates in orbit around its <a href="star">Star</a>
 > Affected: `Planet`  
 > Formula: `Speed = 0.08 / Radius`
 
-***
+### **Types**
 
-**Types**
 ``` typescript
 interface IDetails {
 
@@ -50,7 +49,7 @@ class Planet extends Base {
 
 ```
 
-**Questions**
+### **Questions**
 
 1. How do i receive instance of Planet ?
 
