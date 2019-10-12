@@ -126,6 +126,8 @@ Droid is needed for offline repair of a ship in space.
 | Ultra | 7 | 16-18 |
 | Incredible | 8 | 19-21 |
 
+***
+
 ```typescript
 CargoType.GRIPPER
 ```
