@@ -28,7 +28,7 @@ class Base {
 
 }
 
-class Planet {
+class Planet extends Base {
 
     // make cargo by type and level
     async make(type: string, level: number): Promise<string>;
