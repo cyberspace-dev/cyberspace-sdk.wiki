@@ -17,8 +17,9 @@ const account = await SDK.Account.connect();
 await account.signin('email@mail.com', 'password');
 ```
 
-Look at what objects you own
+Look at what objects you own and select any ship
 
 ```typescript
 const objects = await account.objects();
+const ship = objects.find((instance: any) => instance.type === 'Ship');
 ```
