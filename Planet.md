@@ -114,3 +114,5 @@ Potential errors
 [ACCESS_DENIED, DEAL_DOESNT_EXIST]
 ```
 Method closes a deal by uuid.
+
+### **Questions**
