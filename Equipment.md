@@ -6,14 +6,14 @@ Equipment can improve spacecraft characteristics. Each equipment contains specif
 CargoType.CORPUS
 ```
 
-| Quality  | Level | Amount |
-| - | - | - |
-| Trash  | 1 | 200 |
-| Low  | 2  | 800 |
-| Medium | 3 | 1600 |
-| High | 4 | 3200 |
-| Best | 5 | 6400 |
-| Perfect | 6 | 12800 |
-| Ultra | 7 | 25600 |
-| Incredible | 8 | 51200 |
+| Quality  | Level | Durability | Defense |
+| - | - | - | - |
+| Trash  | 1 | 100 | 0 |
+| Low  | 2  | 200-400 | 1-2 |
+| Medium | 3 | 500-1000 | 1-4 |
+| High | 4 | 1200-1500 | 2-6 |
+| Best | 5 | 1800-2500 | 4-8 |
+| Perfect | 6 | 2700-3200 | 5-9 |
+| Ultra | 7 | 3500-4500 | 7-11 |
+| Incredible | 8 | 5000-5500 | 10-15 |
 
