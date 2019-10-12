@@ -67,7 +67,7 @@ class Planet extends Base {
 ```
 
 ### **Methods**
-
+***
 ``` javascript
 make(type: CargoType, level: number): Promise<string>
 ```
@@ -87,9 +87,7 @@ Method calls the procedure for creating a <a href="cargo">cargo</a> with the spe
 | Perfect | 6 | 12800 |
 | Ultra | 7 | 25600 |
 | Incredible | 8 | 51200 |
-
 ***
-
 ``` javascript
 sell(target: string, price: number): Promise<string>
 ```
@@ -98,15 +96,13 @@ Potential errors
 [ACCESS_DENIED, CARGO_DOESNT_EXIST]
 ```
 Method creates a deal for the sale of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
-
+***
 ``` javascript
 buy(expected: CargoType, price: number, count?: number): Promise<string>
 ```
-
 Method creates a deal for the purchase of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
-
+***
 ``` javascript
 close(uuid: string)
 ```
-
 Method closes a deal by uuid
