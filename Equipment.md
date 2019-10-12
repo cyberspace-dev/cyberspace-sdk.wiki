@@ -31,3 +31,19 @@ Table of slots:
 | Protector | 1 |
 | Weapon | 5 |
 | Artifact | 4 |
+
+```typescript
+CargoType.ENGINE
+```
+Engine is the main element of the ship which gives it the ability to move.
+
+| Quality  | Level | Speed | Warp distance |
+| - | - | - | - |
+| Trash  | 1 | 8 | 5 |
+| Low  | 2  | 10 | 9 |
+| Medium | 3 | 12 | 12 |
+| High | 4 | 14 | 15 |
+| Best | 5 | 17 | 18 |
+| Perfect | 6 | 20 | 21 |
+| Ultra | 7 | 23 | 23 |
+| Incredible | 8 | 27 | 25 |
