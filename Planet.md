@@ -73,4 +73,4 @@ Method calls the procedure for creating a <a href="cargo">cargo</a> with the spe
 sell(price: number, target: string): Promise<string>
 ```
 
-Method creates a deal for the sale of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price.
+Method creates a deal for the sale of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
