@@ -70,3 +70,23 @@ Tank is a container for the fuel necessary for waps.
 | Perfect | 6 | 55-65 |
 | Ultra | 7 | 65-75 |
 | Incredible | 8 | 75-100 |
+
+***
+
+```typescript
+CargoType.RADAR
+```
+Radar is needed to detect nearby objects
+
+| Quality  | Level | Speed | Warp distance |
+| - | - | - | - |
+| Trash  | 1 | 8 | 5 |
+| Low  | 2  | 10 | 9 |
+| Medium | 3 | 12 | 12 |
+| High | 4 | 14 | 15 |
+| Best | 5 | 17 | 18 |
+| Perfect | 6 | 20 | 21 |
+| Ultra | 7 | 23 | 23 |
+| Incredible | 8 | 27 | 25 |
+
+***
