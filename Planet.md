@@ -21,6 +21,7 @@ The planet rotates in orbit around its <a href="star">Star</a>
 
 ``` javascript
 enum CargoType {
+
     MINERALS = 'MINERALS',
     CORPUS = 'CORPUS',
     ENGINE = 'ENGINE',
@@ -32,6 +33,7 @@ enum CargoType {
     PROTECTOR = 'PROTECTOR',
     WEAPON = 'WEAPON',
     ARTIFACT = 'ARTIFACT'
+
 }
 
 interface IDetails {
