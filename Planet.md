@@ -87,7 +87,9 @@ Method calls the procedure for creating a <a href="cargo">cargo</a> with the spe
 | Perfect | 6 | 12800 |
 | Ultra | 7 | 25600 |
 | Incredible | 8 | 51200 |
-<hr />
+
+***
+
 ``` javascript
 sell(target: string, price: number): Promise<string>
 ```
