@@ -10,3 +10,9 @@ Install module as npm package
 npm install @cyberspace/sdk
 ```
 
+Connect to account service and signin
+
+```typescript
+const account = await SDK.Account.connect();
+await account.signin('email@mail.com', 'password');
+```
