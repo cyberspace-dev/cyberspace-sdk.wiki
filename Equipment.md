@@ -161,3 +161,19 @@ Protector is needed to reduce the amount of incoming damage
 | Incredible | 31-40 | 31-40 |
 
 ***
+
+```typescript
+CargoType.WEAPON
+```
+weapons are needed to attack enemy ships.
+
+| Quality  | Level | Damage | Distance |
+| - | - | - | - |
+| Trash  | 1 | 5 | 100 |
+| Low  | 2  | 5-10 | 200-300 |
+| Medium | 3 | 10-20 | 300-500 |
+| High | 4 | 30-40 | 400-600 |
+| Best | 5 | 30-50 | 500-700 |
+| Perfect | 6 | 50-70 | 400-600 |
+| Ultra | 7 | 70-90 | 400-500 |
+| Incredible | 8 | 100 | 500 |
