@@ -68,3 +68,9 @@ Method calls the procedure for creating a <a href="cargo">cargo</a> with the spe
 | Perfect | 6 | 12800 |
 | Ultra | 7 | 25600 |
 | Incredible | 8 | 51200 |
+
+``` javascript
+sell(price: number, target: string): Promise<string>
+```
+
+Method creates bid to sell cargo on the planet with specified uuid (target) and price.
