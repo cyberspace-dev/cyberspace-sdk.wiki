@@ -102,7 +102,7 @@ buy(expected: CargoType, price: number, count?: number): Promise<string>
 ```
 Potential errors 
 ``` javascript
-[ACCESS_DENIEDT]
+[ACCESS_DENIED]
 ```
 Method creates a deal for the purchase of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
 ***
