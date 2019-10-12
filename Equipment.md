@@ -90,3 +90,20 @@ Radar is needed to detect nearby objects
 | Incredible | 8 | 6100-8000 |
 
 ***
+
+```typescript
+CargoType.SCANNER
+```
+
+Scanner is needed to get details about a ship or planet
+
+| Quality  | Level | Power |
+| - | - | - |
+| Trash  | 1 | 1 |
+| Low  | 2  | 2-4 |
+| Medium | 3 | 4-6 |
+| High | 4 | 6-8 |
+| Best | 5 | 8-10 |
+| Perfect | 6 | 10-12 |
+| Ultra | 7 | 12-14 |
+| Incredible | 8 | 14-16 |
