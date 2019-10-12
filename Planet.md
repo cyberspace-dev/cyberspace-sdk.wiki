@@ -12,7 +12,7 @@ A planet is an astronomical body orbiting a star or stellar remnant that is mass
 
 _Orbital Rotation_ ([Watch](https://www.youtube.com/watch?v=H0-0eLuvLIE))  
 
-The planet rotates in orbit around its star
+The planet rotates in orbit around its <a href="star">Star</a>
 
 > Affected: `Planet`  
 > Formula: `Speed = 0.08 / Radius`
