@@ -58,7 +58,10 @@ make(type: CargoType, level: number): Promise<string>
 ```
 Method calls the procedure for creating a cargo with the specified type and generation and returns uuid of the cargo. Consumes minerals. The quantity is shown in the table below.
 
-| asd  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Quality  | Level | Amount |
+| - | - | - |
+| Trash  | 1 | 200 |
+| Low  | 2  | 800 |
+| Medium | 3 | 1600 |
+| High | 4 | 3200 |
+| Best | 5 | 6400 |
