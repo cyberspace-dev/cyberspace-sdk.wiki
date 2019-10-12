@@ -17,6 +17,13 @@ The planet rotates in orbit around its <a href="star">Star</a>
 > Affected: `Planet`  
 > Formula: `Speed = 0.02 / Radius`
 
+_Population Growth_
+
+The planet generates each 20 mins +1 mln. of population and generated minerals.
+
+> Affected: `Planet`
+> Formula: `Minerals += population (each 20 mins)
+
 ### **Types**
 
 ``` typescript
