@@ -1,5 +1,5 @@
 <ul>
-<li><a href=""><b>Home</b></a></li>
+<li><a href="home"><b>Home</b></a></li>
 <li><a href="space"><b>Members</b></a></li>
 <ul>
 <li><a href="star"><b>Star</b></a></li>
