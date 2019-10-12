@@ -24,37 +24,19 @@ interface IDetails {
 
 }
 
-class Base {
-
-    // receive object details  
+class Base { 
     async explore(): Promise<IDetails>;
-
 }
 
 class Planet extends Base {
-
-    // make cargo by type and level
     async make(type: string, level: number): Promise<string>;
-
-    // sell cargo on the planet for 3rd part players, target - uuid of cargo
     async sell(price: number, target: string): Promise<string>;
-
-    // buy cargo from 3rd part players, expected - CargoType
     async buy(price: number, expected: string, count: number): Promise<string>;
-
-    // close the deal by uuid
     async close(uuid: string);
-
 }
 
 ```
 
-### **Questions**
+### **Methods**
 
-1. How do i receive instance of Planet ?
-
-``` typescript
-let planet = await SDK.Sector.get('uuid');
-```
-
-2. Describe class
+**make(type: string, level: number): Promise<string>
