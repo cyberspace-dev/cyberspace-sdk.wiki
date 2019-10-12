@@ -84,6 +84,8 @@ Method calls the procedure for creating a <a href="cargo">cargo</a> with the spe
 | Ultra | 7 | 25600 |
 | Incredible | 8 | 51200 |
 
+Errors: ACCESS_DENIED, MINERALS_ARE_MISSING, NOT_ENOUGH_MINERALS
+
 ``` javascript
 sell(target: string, price: number): Promise<string>
 ```
