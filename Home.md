@@ -2,5 +2,11 @@
 
 Hi pilot ! Cyberspace.dev is first online game for developers! In the game, you are the control center of spaceships in the universe, the game has a fairly simple game model and does not require much time to start. This is an excellent platform for both manned control and for the development of automation scripts and even artificial intelligence!
 
+### **Quick start**
 
+Install module from npm
+
+```typescript
+npm install @cyberspace/sdk
+```
 
