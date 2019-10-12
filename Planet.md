@@ -48,7 +48,7 @@ class Planet extends Base {
 
 **Questions**
 
-1. How to receive instance of Planet ?
+1. How do i receive instance of Planet ?
 
 ``` typescript
 let planet = await SDK.Sector.get('uuid');
