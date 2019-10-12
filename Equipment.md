@@ -2,6 +2,8 @@
 
 Equipment can improve spacecraft characteristics. Each equipment contains specific modifiers. The table below shows the possible values of modifiers for each type of equipment.
 
+***
+
 ```typescript
 CargoType.CORPUS
 ```
@@ -32,6 +34,8 @@ Table of slots:
 | Weapon | 5 |
 | Artifact | 4 |
 
+***
+
 ```typescript
 CargoType.ENGINE
 ```
@@ -47,3 +51,7 @@ Engine is the main element of the ship which gives it the ability to move.
 | Perfect | 6 | 20 | 21 |
 | Ultra | 7 | 23 | 23 |
 | Incredible | 8 | 27 | 25 |
+
+***
+
+a
