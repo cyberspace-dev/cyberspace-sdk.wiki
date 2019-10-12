@@ -34,8 +34,26 @@ enum CargoType {
     ARTIFACT = 'ARTIFACT'
 }
 
-interface IPlanetDetails {
+interface IDeal {
+    uuid: string,
+    type: string,
+    price: number,
+    
+    expected?: CargoType,
+    target?: string,
+    count?: string
+}
 
+interface IPlanetDetails {
+    uuid: string,
+    type: string,
+    owner: string,
+    body: {
+        deals: Array<IDeal>
+        ctzn: number,
+        radius: number
+    },
+    nodes: Array<Ship | Cargo>
 }
 
 class Planet extends Base {
