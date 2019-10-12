@@ -1,14 +1,14 @@
-**Description**
+### **Description**
 
 A planet is an astronomical body orbiting a star or stellar remnant that is massive enough to be rounded by its own gravity, is not massive enough to cause thermonuclear fusion, and has cleared its neighbouring region of planetesimals.
 
-**Parameters**
+### **Parameters**
 
 * [ ] Targetable
 * [X] Movable
 * [X] Place for landing
 
-**Abilities**
+### **Abilities**
 
 _Orbital Rotation_ ([Watch](https://www.youtube.com/watch?v=H0-0eLuvLIE))  
 
