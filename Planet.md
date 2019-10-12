@@ -15,7 +15,7 @@ _Orbital Rotation_ ([Watch](https://www.youtube.com/watch?v=H0-0eLuvLIE))
 The planet rotates in orbit around its <a href="star">Star</a>
 
 > Affected: `Planet`  
-> Formula: `Speed = 0.08 / Radius`
+> Formula: `Speed = 0.02 / Radius`
 
 ### **Types**
 
