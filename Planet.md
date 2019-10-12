@@ -39,6 +39,6 @@ class Planet extends Base {
 
 ### **Methods**
 
-``` typescript
+``` javascript
 make(type: string, level: number): Promise<string>
 ```
