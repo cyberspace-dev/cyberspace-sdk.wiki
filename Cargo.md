@@ -57,8 +57,7 @@ interface ICargoDetails {
         gen     : number;
         type    : CargoType;
         mods    : Array<{name: string, value: number};
-    },
-    nodes: Array<Ship | Cargo>
+    }
 }
 ```
 
