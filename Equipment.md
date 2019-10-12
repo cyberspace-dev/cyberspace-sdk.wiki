@@ -78,15 +78,15 @@ CargoType.RADAR
 ```
 Radar is needed to detect nearby objects
 
-| Quality  | Level | Speed | Warp distance |
-| - | - | - | - |
-| Trash  | 1 | 8 | 5 |
-| Low  | 2  | 10 | 9 |
-| Medium | 3 | 12 | 12 |
-| High | 4 | 14 | 15 |
-| Best | 5 | 17 | 18 |
-| Perfect | 6 | 20 | 21 |
-| Ultra | 7 | 23 | 23 |
-| Incredible | 8 | 27 | 25 |
+| Quality  | Level | Radius |
+| - | - | - |
+| Trash  | 1 | 1000 |
+| Low  | 2  | 1500-2000 |
+| Medium | 3 | 2100-2800 |
+| High | 4 | 2900-3500 |
+| Best | 5 | 3700-4200 |
+| Perfect | 6 | 4300-5000 |
+| Ultra | 7 | 5100-6000 |
+| Incredible | 8 | 6100-8000 |
 
 ***
