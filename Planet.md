@@ -126,5 +126,5 @@ const planet = await SDK.Sector.get('uuid');
 2. How can I become the owner of the planet ?
 
 ``` javascript
-// read details details about that on the ship page
+// read details about that on the ship page
 ```
