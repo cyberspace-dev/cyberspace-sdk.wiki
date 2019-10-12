@@ -15,12 +15,28 @@ In the game model cargo is a dropped equipment into space (someone drop it or ju
 ### **Types**
 
 ```typescript
-CargoType.RESOURCE
+enum CargoType {
+    MINERALS = 'MINERALS',
+    CORPUS = 'CORPUS',
+    ENGINE = 'ENGINE',
+    TANK = 'TANK',
+    RADAR = 'RADAR',
+    SCANNER = 'SCANNER',
+    DROID = 'DROID',
+    GRIPPER = 'GRIPPER',
+    PROTECTOR = 'PROTECTOR',
+    WEAPON = 'WEAPON',
+    ARTIFACT = 'ARTIFACT'
+}
+```
+
+```typescript
+CargoType.MINERALS
 ```
 Means that the cargo is a mineral or something else that cannot bring you some profit except for merchant benefits.
 
 ```typescript
-CargoType.EQUIPMENT
+[CargoType.ARTIFACT, CargoType.CORPUS] // and etc.
 ```
 Means that the cargo is a some sort of technique thing that can bring you not only some merchant benefits, but also can somehow improve your ship's characteristics. You can equip that type of cargo on your ship by calling `Ship.equip()` method.
 
