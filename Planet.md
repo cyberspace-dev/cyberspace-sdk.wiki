@@ -21,10 +21,14 @@ The planet rotates in orbit around its <a href="star">Star</a>
 
 **API References**
 ``` typescript
+interface IDetails {
+
+}
+
 class Base {
 
     // receive object details  
-    async explore(): Promise<any>;
+    async explore(): Promise<IDetails>;
 
 }
 
