@@ -19,7 +19,7 @@ The planet rotates in orbit around its <a href="star">Star</a>
 
 ### **Types**
 
-``` javascript
+``` typescript
 enum CargoType {
     MINERALS = 'MINERALS',
     CORPUS = 'CORPUS',
