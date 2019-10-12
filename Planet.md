@@ -116,3 +116,9 @@ Potential errors
 Method closes a deal by uuid.
 
 ### **Questions**
+
+1. How do i create instance of the Planet ?
+
+``` javascript
+const planet = SDK.Sector.get('uuid');
+```
