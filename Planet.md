@@ -19,10 +19,10 @@ The planet rotates in orbit around its <a href="star">Star</a>
 
 _Population Growth_
 
-The planet generates each 20 mins +1 mln. of population and generated minerals.
+The planet generates +1 million population and produced minerals every 20 minutes.
 
 > Affected: `Planet`
-> Formula: `Minerals += population (each 20 mins)
+> Formula: `Minerals += population (every 20 mins)
 
 ### **Types**
 
