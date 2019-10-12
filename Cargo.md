@@ -36,7 +36,7 @@ CargoType.MINERALS
 Means that the cargo is a mineral or something else that cannot bring you some profit except for merchant benefits.
 
 ```typescript
-[CargoType.ARTIFACT, CargoType.CORPUS] // and etc.
+[CargoType.CORPUS, CargoType.ENGINE, CargoType.TANK, CargoType.RADAR, CargoType.SCANNER, CargoType.DROID, CargoType.GRIPPER, CargoType.PROTECTOR, CargoType.WEAPON, CargoType.ARTIFACT]
 ```
 Means that the cargo is a some sort of technique thing that can bring you not only some merchant benefits, but also can somehow improve your ship's characteristics. You can equip that type of cargo on your <a href="ship">ship</a> by calling specified method.
 
