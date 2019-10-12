@@ -5,7 +5,7 @@ Minerals are fragments of celestial bodies that are used to make <a href="equipm
 * during the destruction of the <a href="asteroid">asteroid</a>
 * produced by the inhabitants of an inhabited <a href="planet">planet</a>
 
-The table below shows the ratio of the number of asteroids to the quality of the <a href="equipment">equipment</a> produced
+The table below shows the ratio of the number of asteroids to the quality of the <a href="equipment">equipment</a> produced.
 
 | Quality  | Level | Amount |
 | - | - | - |
