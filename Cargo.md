@@ -24,41 +24,17 @@ CargoType.EQUIPMENT
 ```
 Means that the cargo is a some sort of technique thing that can bring you not only some merchant benefits, but also can somehow improve your ship's characteristics. You can equip that type of cargo on your ship by calling `Ship.equip()` method.
 
-### **SubTypes**
-
-```typescript
-[CargoType.RESOURCE]
-
-CargoSubType.MINERALS
-```
-There is only one subtype for `CargoType.RESOURCE`. That type called mineral and means some type of resources that can represent abandoned asteroids' parts or can be produced by planets or another game's players.
-
-```typescript
-[CargoType.EQUIPMENT]
-
-CargoSubType.CORPUS
-CargoSubType.ENGINE
-CargoSubType.TANK
-CargoSubType.RADAR
-CargoSubType.SCANNER
-CargoSubType.DROID
-CargoSubType.GRIPPER
-CargoSubType.PROTECTOR
-CargoSubType.WEAPON
-CargoSubType.ARTIFACT
-```
-Each subtype of type `CargoType.EQUIPMENT` represent some part of the ship and somehow improves its technique characteristics.
-
 ### **Structure**
 
 Each cargo gratify to the same structure
 ```typescript
 interface ICargoStructure {
-    size         : number;
-    generation   : number;
-    cargoType    : CargoType;
-    cargoSubType : CargoSubType;
-    modifiers    : IModifier[];
+    vector  : {x: number, y: number, a: number},
+    view    : string;
+    size    : number;
+    gen     : number;
+    type    : CargoType;
+    mods    : IModifier[];
 }
 ```
 
