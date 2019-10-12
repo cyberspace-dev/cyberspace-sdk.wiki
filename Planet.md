@@ -71,6 +71,10 @@ class Planet extends Base {
 ``` javascript
 make(type: CargoType, level: number): Promise<string>
 ```
+Errors: 
+``` javascript
+[ACCESS_DENIED, MINERALS_ARE_MISSING, NOT_ENOUGH_MINERALS]
+```
 Method calls the procedure for creating a <a href="cargo">cargo</a> with the specified type and generation and returns uuid of the <a href="cargo">cargo</a>. Consumes <a href="minerals">minerals</a>. Declared amount of <a href="minerals">minerals</a> must be on the planet at the time the method is called. The quantity is shown in the table below.
 
 | Quality  | Level | Amount |
@@ -83,11 +87,6 @@ Method calls the procedure for creating a <a href="cargo">cargo</a> with the spe
 | Perfect | 6 | 12800 |
 | Ultra | 7 | 25600 |
 | Incredible | 8 | 51200 |
-
-Errors: 
-``` javascript
-[ACCESS_DENIED, MINERALS_ARE_MISSING, NOT_ENOUGH_MINERALS]
-```
 
 ``` javascript
 sell(target: string, price: number): Promise<string>
