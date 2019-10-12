@@ -24,7 +24,7 @@ const objects = await account.objects();
 const target = objects.find((instance: any) => instance.type === 'Ship');
 ```
 
-3. Take control over you ship
+3. Take control over your ship
 
 ```typescript
 const quadrant = await SDK.Sector.connect(target.realm);
