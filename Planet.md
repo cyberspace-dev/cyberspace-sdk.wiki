@@ -20,6 +20,20 @@ The planet rotates in orbit around its <a href="star">Star</a>
 ### **Types**
 
 ``` javascript
+enum CargoType {
+MINERALS = 'MINERALS',
+CORPUS = 'CORPUS',
+ENGINE = 'ENGINE',
+TANK = 'TANK',
+RADAR = 'RADAR',
+SCANNER = 'SCANNER',
+DROID = 'DROID',
+GRIPPER = 'GRIPPER',
+PROTECTOR = 'PROTECTOR',
+WEAPON = 'WEAPON',
+ARTIFACT = 'ARTIFACT'
+}
+
 interface IDetails {
 
 }
@@ -32,7 +46,7 @@ class Base {
 
 class Planet extends Base {
 
-    async make(type: string, level: number): Promise<string>;
+    async make(type: CargoType, level: number): Promise<string>;
 
     async sell(price: number, target: string): Promise<string>;
 
