@@ -113,4 +113,4 @@ Potential errors
 ``` javascript
 [ACCESS_DENIED, DEAL_DOESNT_EXIST]
 ```
-Method closes a deal by uuid
+Method closes a deal by uuid.
