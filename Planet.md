@@ -70,7 +70,7 @@ Method calls the procedure for creating a <a href="cargo">cargo</a> with the spe
 | Incredible | 8 | 51200 |
 
 ``` javascript
-sell(price: number, target: string): Promise<string>
+sell(target: string, price: number): Promise<string>
 ```
 
 Method creates a deal for the sale of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
