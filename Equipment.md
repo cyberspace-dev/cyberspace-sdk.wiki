@@ -54,4 +54,19 @@ Engine is the main element of the ship which gives it the ability to move.
 
 ***
 
-a
+```typescript
+CargoType.TANK
+```
+
+Tank is a container for the fuel necessary for waps.
+
+| Quality  | Level | Volume |
+| - | - | - |
+| Trash  | 1 | 10 |
+| Low  | 2  | 15-25 |
+| Medium | 3 | 25-35 |
+| High | 4 | 35-45 |
+| Best | 5 | 45-55 |
+| Perfect | 6 | 55-65 |
+| Ultra | 7 | 65-75 |
+| Incredible | 8 | 75-100 |
