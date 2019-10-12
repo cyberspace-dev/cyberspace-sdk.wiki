@@ -39,4 +39,4 @@ class Planet extends Base {
 
 ### **Methods**
 
-**make(type: string, level: number): Promise<string>
+**make(type: string, level: number): Promise<string>**
