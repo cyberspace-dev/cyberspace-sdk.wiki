@@ -28,7 +28,7 @@ Means that the cargo is a some sort of technique thing that can bring you not on
 
 Each cargo gratify to the same structure
 ```typescript
-interface ICargoStructure {
+interface ICargoDetails {
     vector  : {x: number, y: number, a: number},
     view    : string;
     size    : number;
