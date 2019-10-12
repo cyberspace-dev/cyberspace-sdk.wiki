@@ -21,7 +21,7 @@ _Population Growth_
 
 The planet generates +1 million population and produced minerals every 20 minutes.
 
-> Affected: `Planet`
+> Affected: `Planet`  
 > Formula: `Minerals += population (every 20 mins)`
 
 ### **Types**
