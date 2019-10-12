@@ -4,7 +4,7 @@ Business Station provides banking services, a list of which you can see in the t
 
 | Service  | Description |
 | - | - | 
-| Info  | Provides info about your back account |
+| Info  | Provides info about your bank account |
 | Deposit  | Provides opportunity to create position with 1% per day |
 | Credit | Provides opportunity to get credit position with 1% per day |
 | Exchange | Provides opportunity to exchange game money to bitcoin cash |
