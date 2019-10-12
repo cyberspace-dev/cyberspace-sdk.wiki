@@ -2,14 +2,9 @@
 
 Business Station provides banking services, a list of which you can see in the table below.
 
-| Service  | Recepient |
+| Service  | Description |
 | - | - | 
-| Trash  | 1 |
-| Low  | 2  |
-| Medium | 3 |
-| High | 4 |
-| Best | 5 |
-| Perfect | 6 |
-| Ultra | 7 |
-| Incredible | 8 |
-
+| Info  | Provides info about your back account |
+| Deposit  | Provides opportunity to create position with 1% per day |
+| Credit | Provides opportunity to get credit position with 1% per day |
+| Exchange | Provides opportunity to exchange game money to bitcoin cash |
