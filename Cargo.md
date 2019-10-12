@@ -47,12 +47,18 @@ Means that the cargo is a some sort of technique thing that can bring you not on
 Each cargo gratify to the same structure
 ```typescript
 interface ICargoDetails {
-    vector  : {x: number, y: number, a: number},
-    view    : string;
-    size    : number;
-    gen     : number;
-    type    : CargoType;
-    mods    : IModifier[];
+    uuid: string,
+    type: string,
+    owner: string,
+    body: {
+        vector  : {x: number, y: number, a: number},
+        view    : string;
+        size    : number;
+        gen     : number;
+        type    : CargoType;
+        mods    : Array<{name: string, value: number};
+    },
+    nodes: Array<Ship | Cargo>
 }
 ```
 
