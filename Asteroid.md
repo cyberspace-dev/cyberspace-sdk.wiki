@@ -2,13 +2,13 @@
 
 Asteroids are minor planets, especially of the inner Star System. Larger asteroids have also been called planetoids. These terms have historically been applied to any astronomical object orbiting the Sun that did not resemble a planet-like disc and was not observed to have characteristics of an active comet such as a tail.
 
-### **Parameters**
+### **Specification**
 
 * [X] Targetable
 * [X] Movable
 * [ ] Place for landing
 
-### **Actions**
+### **Abilities**
 
 Collision ([Watch](https://www.youtube.com/embed/mISLqgtTBs4))  
 An asteroid collides with a celestial body and stratifies into many minerals causing damage to the target.
