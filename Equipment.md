@@ -107,3 +107,21 @@ Scanner is needed to get details about a ship or planet
 | Perfect | 6 | 10-12 |
 | Ultra | 7 | 12-14 |
 | Incredible | 8 | 14-16 |
+
+***
+
+```typescript
+CargoType.DROID
+```
+Droid is needed for offline repair of a ship in space.
+
+| Quality  | Level | Recovery |
+| - | - | - |
+| Trash  | 1 | 1 |
+| Low  | 2  | 2-3 |
+| Medium | 3 | 4-6 |
+| High | 4 | 7-9 |
+| Best | 5 | 10-12 |
+| Perfect | 6 | 13-15 |
+| Ultra | 7 | 16-18 |
+| Incredible | 8 | 19-21 |
