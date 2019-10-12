@@ -19,7 +19,7 @@ The planet rotates in orbit around its <a href="star">Star</a>
 
 ***
 
-**API References**
+**Types**
 ``` typescript
 interface IDetails {
 
