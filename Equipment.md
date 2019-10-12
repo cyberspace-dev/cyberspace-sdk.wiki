@@ -18,6 +18,8 @@ Corpus is the main carrier of the ship's skin, has connectors for equipment
 | Ultra | 7 | 3500-4500 | 7-11 |
 | Incredible | 8 | 5000-5500 | 10-15 |
 
+Table of slots:
+
 | Slot type  | Amount of slots |
 | Engine  | 1 |
 | Tank  | 1 |
