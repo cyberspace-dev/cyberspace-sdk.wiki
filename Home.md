@@ -16,3 +16,9 @@ Connect to account service and signin
 const account = await SDK.Account.connect();
 await account.signin('email@mail.com', 'password');
 ```
+
+Look at what objects you own
+
+```typescript
+const objects = await account.objects();
+```
