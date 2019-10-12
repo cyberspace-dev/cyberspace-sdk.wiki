@@ -34,15 +34,12 @@ enum CargoType {
     ARTIFACT = 'ARTIFACT'
 }
 
-interface IDetails {
+interface IPlanetDetails {
 
-}
-
-class Base { 
-    async explore(): Promise<IDetails>;
 }
 
 class Planet extends Base {
+    async explore(): Promise<IPlanetDetails>;
     async make(type: CargoType, level: number): Promise<string>;
     async sell(price: number, target: string): Promise<string>;
     async buy(price: number, expected: string, count: number): Promise<string>;
