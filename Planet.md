@@ -74,3 +74,7 @@ sell(target: string, price: number): Promise<string>
 ```
 
 Method creates a deal for the sale of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
+
+``` javascript
+buy(expected: CargoType, price: number, count?: number): Promise<string>
+```
