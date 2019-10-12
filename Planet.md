@@ -120,5 +120,12 @@ Method closes a deal by uuid.
 1. How do i create instance of the Planet ?
 
 ``` javascript
-const planet = SDK.Sector.get('uuid');
+const planet = await SDK.Sector.get('uuid');
 ```
+
+2. How can I become the owner of the planet ?
+
+You can get control of the planet if you follow the steps below:
+* planet is in danger area
+* you have an artifact on board such as embryo
+* 
