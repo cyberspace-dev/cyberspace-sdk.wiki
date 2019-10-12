@@ -21,17 +21,17 @@ The planet rotates in orbit around its <a href="star">Star</a>
 
 ``` javascript
 enum CargoType {
-MINERALS = 'MINERALS',
-CORPUS = 'CORPUS',
-ENGINE = 'ENGINE',
-TANK = 'TANK',
-RADAR = 'RADAR',
-SCANNER = 'SCANNER',
-DROID = 'DROID',
-GRIPPER = 'GRIPPER',
-PROTECTOR = 'PROTECTOR',
-WEAPON = 'WEAPON',
-ARTIFACT = 'ARTIFACT'
+    MINERALS = 'MINERALS',
+    CORPUS = 'CORPUS',
+    ENGINE = 'ENGINE',
+    TANK = 'TANK',
+    RADAR = 'RADAR',
+    SCANNER = 'SCANNER',
+    DROID = 'DROID',
+    GRIPPER = 'GRIPPER',
+    PROTECTOR = 'PROTECTOR',
+    WEAPON = 'WEAPON',
+    ARTIFACT = 'ARTIFACT'
 }
 
 interface IDetails {
