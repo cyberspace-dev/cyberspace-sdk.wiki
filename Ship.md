@@ -120,7 +120,7 @@ class Ship extends Base {
     public async equip(slot: string, uuid: string);
     public async unequip(slot: string);
 
-    // usable in space
+    // usable in the space
     public async landing(uuid: string);
     public async move(x: number, y: number);
     public async grab(uuid: string);
@@ -135,7 +135,7 @@ class Ship extends Base {
     public async transfer(uuid: string, type: string);
     public async accept(uuid: string, count?: number);
 
-    // usable in specific places (Planet | BusinessStation | ScientificStation)
+    // usable in the specific places (Planet | BusinessStation | ScientificStation)
     public async apply(type: string, payload?: any);
 }
 
