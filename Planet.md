@@ -59,6 +59,7 @@ interface IPlanetDetails {
         vector  : {x: number, y: number, a: number},
         view    : string;
         size    : number;
+        balance : number;
         deals   : Array<IDeal>
         ctzn    : number,
         radius  : number
