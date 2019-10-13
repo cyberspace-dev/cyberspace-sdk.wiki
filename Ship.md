@@ -225,3 +225,12 @@ INCORRECT_POSITION, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Warp to another star system.
 ***
+``` javascript
+attack(target: string, weapons: Array<number>)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, CANT_ATTACK, ZERO_WEAPONS, LOCATION_SHOULD_BE_SYSTEM]
+```
+Attack the target by specified weapons.
+***
