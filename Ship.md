@@ -59,3 +59,84 @@ Attack target with selected weapon.
 > Affected: `Ship`  
 > Formula: `Speed = 500ms`
 
+### **Types**
+
+``` typescript
+enum CargoType {
+    MINERALS = 'MINERALS',
+    CORPUS = 'CORPUS',
+    ENGINE = 'ENGINE',
+    TANK = 'TANK',
+    RADAR = 'RADAR',
+    SCANNER = 'SCANNER',
+    DROID = 'DROID',
+    GRIPPER = 'GRIPPER',
+    PROTECTOR = 'PROTECTOR',
+    WEAPON = 'WEAPON',
+    ARTIFACT = 'ARTIFACT'
+}
+
+interface ISlot {
+    uuid: string,
+    type: CargoType
+}
+
+interface IShipDetails {
+    uuid  : string,
+    type  : string,
+    owner : string,
+    body  : {
+        vector    : {x: number, y: number, a: number},
+        view      : string;
+        size      : number;
+        balance   : number,
+        corpus    : ISlot;
+        engine    : ISlot;
+        tank      : ISlot;
+        radar     : ISlot;
+        scanner   : ISlot;
+        droid     : ISlot;
+        gripper   : ISlot;
+        protector : ISlot;
+        weapon1   : ISlot;
+        weapon2   : ISlot;
+        weapon3   : ISlot;
+        weapon4   : ISlot;
+        weapon5   : ISlot;
+        artifact1 : ISlot;
+        artifact2 : ISlot;
+        artifact3 : ISlot;
+        artifact4 : ISlot;
+        target    : any;
+        boost     : number;
+    },
+    nodes : Array<Cargo>
+}
+
+class Ship extends Base {
+    // usable anywhere
+    public async radar(): Promise<any>
+    public async scan(uuid: string): Promise<any>;
+    public async equip(slot: string, uuid: string);
+    public async unequip(slot: string);
+
+    // usable in space
+    public async landing(uuid: string);
+    public async move(x: number, y: number);
+    public async grab(uuid: string);
+    public async drop(uuid: string);
+    public async warp(uuid: string);
+    public async attack(target: string, weapons: Array<number>);   
+
+    // usable on the planet
+    public async escape();
+    public async fuel();
+    public async repair();
+    public async transfer(uuid: string, type: string);
+    public async accept(uuid: string, count?: number);
+
+    // usable in specific places (Planet | BusinessStation | ScientificStation)
+    public async apply(type: string, payload?: any);
+}
+
+```
