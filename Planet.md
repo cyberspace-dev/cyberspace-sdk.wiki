@@ -60,7 +60,7 @@ interface IPlanetDetails {
         view    : string;
         size    : number;
         balance : number;
-        deals   : Array<IDeal>
+        deals   : Array<IDeal>;
         ctzn    : number,
         radius  : number
     },
