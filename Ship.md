@@ -215,3 +215,13 @@ Potential errors
 ```
 Drop the cargo from the ship.
 ***
+``` javascript
+warp(uuid: string)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, INCORRECT_DATA, ENGINE_NOT_EXIST, NOT_ENOUGH_POWER,
+INCORRECT_POSITION, LOCATION_SHOULD_BE_SYSTEM]
+```
+Warp to another star system.
+***
