@@ -206,3 +206,12 @@ Potential errors
 ```
 Grab cargo from the space.
 ***
+``` javascript
+drop(uuid: string)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
+```
+Drop the cargo from the ship.
+***
