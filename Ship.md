@@ -170,3 +170,21 @@ Potential errors
 ```
 Method equips specified equipment to specified slot.
 ***
+``` javascript
+unequip(slot: string)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, CANT_UNEQUIP]
+```
+Method dismantles specified slot.
+***
+``` javascript
+landing(uuid: string)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
+```
+Method calls the procedure of landing on the planet or station.
+***
