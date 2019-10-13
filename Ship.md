@@ -113,30 +113,30 @@ interface IShipDetails {
     nodes : Array<Cargo>
 }
 
-class Ship extends Base {
+class Ship {
     // usable anywhere
-    public async radar(): Promise<any>
-    public async scan(uuid: string): Promise<any>;
-    public async equip(slot: string, uuid: string);
-    public async unequip(slot: string);
+    async radar(): Promise<any>
+    async scan(uuid: string): Promise<any>;
+    async equip(slot: string, uuid: string);
+    async unequip(slot: string);
 
     // usable in the space
-    public async landing(uuid: string);
-    public async move(x: number, y: number);
-    public async grab(uuid: string);
-    public async drop(uuid: string);
-    public async warp(uuid: string);
-    public async attack(target: string, weapons: Array<number>);   
+    async landing(uuid: string);
+    async move(x: number, y: number);
+    async grab(uuid: string);
+    async drop(uuid: string);
+    async warp(uuid: string);
+    async attack(target: string, weapons: Array<number>);   
 
     // usable on the planet
-    public async escape();
-    public async fuel();
-    public async repair();
-    public async transfer(uuid: string, type: string);
-    public async accept(uuid: string, count?: number);
+    async escape();
+    async fuel();
+    async repair();
+    async transfer(uuid: string, type: string);
+    async accept(uuid: string, count?: number);
 
     // usable in the specific places (Planet | BusinessStation | ScientificStation)
-    public async apply(type: string, payload?: any);
+    async apply(type: string, payload?: any);
 }
 
 ```
@@ -151,5 +151,14 @@ Potential errors
 [ACCESS_DENIED, CANT_RADAR, NO_RADAR]
 ```
 Method returns data about space objects near you. The distance depends on the power of the equipment.
-
 ***
+``` javascript
+scan(uuid: string): Promise<any>
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, CANT_RADAR, NO_RADAR]
+```
+Method returns data about a space object if your scanner is stronger than its protector. The distance depends on the power of the equipment.
+***
+
