@@ -132,8 +132,10 @@ class Ship {
     async escape();
     async fuel();
     async repair();
-    async transfer(uuid: string, type: string);
     async accept(uuid: string, count?: number);
+
+    // usable only on your own planet
+    async transfer(uuid: string, type: string);
 
     // usable in the specific places (Planet | BusinessStation | ScientificStation)
     async apply(type: string, payload?: any);
@@ -234,3 +236,56 @@ Potential errors
 ```
 Attack the target by specified weapons.
 ***
+``` javascript
+escape()
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+```
+Escape from the current planet.
+***
+``` javascript
+fuel()
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+```
+Fill a full tank.
+***
+``` javascript
+repair()
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+```
+Repair the corpus
+***
+``` javascript
+accept(uuid: string, count?: number)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+```
+Accept the deal on the planet
+***
+``` javascript
+transfer(uuid: string, type: string)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+```
+Transfer cargo from your ship to the planet owned by you.
+***
+``` javascript
+apply(type: string, payload?: any)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+```
+Apply specific command in the specific place.
