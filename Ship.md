@@ -197,3 +197,12 @@ Potential errors
 ```
 Method initiates the process of moving the ship.
 ***
+``` javascript
+grab(uuid: string)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, CANT_GRAB, LOCATION_SHOULD_BE_SYSTEM]
+```
+Grab cargo from the space.
+***
