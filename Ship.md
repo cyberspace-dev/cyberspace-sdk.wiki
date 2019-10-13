@@ -188,3 +188,12 @@ Potential errors
 ```
 Method calls the procedure of landing on the planet or station.
 ***
+``` javascript
+move(x: number, y: number)
+```
+Potential errors 
+``` javascript
+[ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM]
+```
+Method initiates the process of moving the ship.
+***
