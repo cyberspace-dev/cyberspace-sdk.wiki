@@ -170,7 +170,7 @@ Potential errors
 ``` javascript
 [ACCESS_DENIED, CANT_EQUIP]
 ```
-Method equips specified equipment to specified slot.
+Method equips specified equipment to specified slot. This method doesn't work for corpus, to change corpus you should use the corresponding service in the PilotStation.
 ***
 ``` javascript
 unequip(slot: string)
