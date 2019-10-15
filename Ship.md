@@ -152,7 +152,7 @@ Potential errors
 ``` javascript
 [ACCESS_DENIED, CANT_RADAR, NO_RADAR]
 ```
-Method returns simple data (only necessary data, if you want full details see .scan) about space objects near you. The distance depends on the power of the equipment.
+Method returns simple data (only necessary data, if you want to see full details pls see .scan) about space objects near you. The distance depends on the power of the equipment.
 ***
 ``` javascript
 scan(uuid: string): Promise<any>
