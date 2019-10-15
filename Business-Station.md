@@ -2,9 +2,16 @@
 
 Business Station provides banking services, a list of which you can see in the table below.
 
-| Service  | Description |
-| - | - | 
-| Info  | Provides info about your bank account |
-| Deposit  | Provides opportunity to create position with 1% per day |
-| Credit | Provides opportunity to get credit position with 1% per day |
-| Exchange | Provides opportunity to exchange game money to bitcoin cash |
+### **Commands (can be executed by ship.apply)**
+
+```typescript 
+CommandType.INFO
+```
+Get info about your bank account, there are you can see opened positions and their statuses.
+
+```typescript 
+CommandType.DEPOSIT
+
+payload: {amount: number}
+```
+Open deposit position, you will receive +1% every day
