@@ -290,6 +290,7 @@ Potential errors
 ```
 Apply specific command in the specific place.
 
+```typescript
 export enum CommandType {
         COLONIZATION = 'COLONIZATION',
         EXTERMINATION = 'EXTERMINATION',
@@ -303,3 +304,4 @@ export enum CommandType {
         GET_EMBRYO = 'GET_EMBRYO',
         GET_VIRUS = 'GET_VIRUS'
     }
+```
