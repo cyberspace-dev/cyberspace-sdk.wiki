@@ -15,3 +15,13 @@ CommandType.DEPOSIT
 payload: {amount: number}
 ```
 Open deposit position, you will receive +1% every day
+
+```typescript 
+CommandType.DEPOSIT_CLOSE
+```
+Close deposit position, money will be transferred to the balance of the ship.
+
+```typescript 
+CommandType.CREDIT
+```
+Open credit position, 10 000 game credits will be transferred to the balance of the ship.
