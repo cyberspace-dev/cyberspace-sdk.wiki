@@ -126,7 +126,7 @@ Potential errors
 ```
 Method closes a deal by uuid.
 
-### **Questions**
+### **Commands (can be executed by ship.apply)**
 
 1. How do i create instance of the Planet ?
 
