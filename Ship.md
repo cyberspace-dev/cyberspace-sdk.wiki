@@ -152,7 +152,8 @@ Potential errors
 ``` javascript
 [ACCESS_DENIED, CANT_RADAR, NO_RADAR]
 ```
-Method returns data about space objects near you. The distance depends on the power of radar.
+Method returns data about space objects near you. The distance depends on the power of the equipment.
+.
 ***
 ``` javascript
 scan(uuid: string): Promise<any>
@@ -161,7 +162,7 @@ Potential errors
 ``` javascript
 [ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method returns data about a space object if your scanner is stronger than its protector. The distance depends on the power of the equipment.
+Method returns data about a space object if your scanner is stronger than its protector. The distance depends on the power of radar.
 ***
 ``` javascript
 equip(slot: string, uuid: string)
