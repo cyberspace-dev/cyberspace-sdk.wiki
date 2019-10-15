@@ -270,7 +270,7 @@ Potential errors
 ``` javascript
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
-Accept the deal on the planet
+Accept the deal on the planet, if you want to buy/sell minerals you can specify their quantity.
 ***
 ``` javascript
 transfer(uuid: string, type: string)
