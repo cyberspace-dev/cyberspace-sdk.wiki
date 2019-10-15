@@ -188,7 +188,7 @@ Potential errors
 ``` javascript
 [ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method calls the procedure of landing on the planet or station. Distance between ship and planet should be less than 50.
+Method calls the procedure of landing on the planet or station. Distance between ship and target should be less than 50.
 ***
 ``` javascript
 move(x: number, y: number)
