@@ -128,14 +128,12 @@ Method closes a deal by uuid.
 
 ### **Commands (can be executed by ship.apply)**
 
-```typescript
-export enum CommandType {
-    COLONIZATION = 'COLONIZATION',
-    EXTERMINATION = 'EXTERMINATION'
-}
-```
-***
 ```typescript 
 CommandType.COLONIZATION
 ```
-Consume artifact Embryo and makes the planet habitable, in addition, you get full control on the planet
+Consume artifact Embryo and makes the planet habitable, in addition, you get full control on the planet.
+
+```typescript 
+CommandType.EXTERMINATION
+```
+Consume artifact Virus and makes the planet uninhabited, in addition, the previous owner of the planet loses control over it.
