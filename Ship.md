@@ -161,7 +161,7 @@ Potential errors
 ``` javascript
 [ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method returns data about a space object if your scanner is stronger than its protector. The distance depends on the power of CargoType.RADAR.
+Method returns data about a space object if your scanner is stronger than its protector. The distance depends on the power of radar.
 ***
 ``` javascript
 equip(slot: string, uuid: string)
