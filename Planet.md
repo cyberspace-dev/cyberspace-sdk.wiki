@@ -135,4 +135,7 @@ export enum CommandType {
 }
 ```
 ***
-```typescript CommandType.COLONIZATION``` - consume artifact Embryo and makes the planet habitable, in addition, you get full control on the planet
+```typescript 
+CommandType.COLONIZATION
+```
+Consume artifact Embryo and makes the planet habitable, in addition, you get full control on the planet
