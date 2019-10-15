@@ -128,14 +128,18 @@ Method closes a deal by uuid.
 
 ### **Commands (can be executed by ship.apply)**
 
-1. How do i create instance of the Planet ?
-
-``` javascript
-const planet = await SDK.Sector.get('uuid');
-```
-
-2. How can I become the owner of the planet ?
-
-``` javascript
-// read details about that on the ship page
+```typescript
+export enum CommandType {
+    COLONIZATION = 'COLONIZATION',
+    EXTERMINATION = 'EXTERMINATION',
+    INFO = 'INFO',
+    DEPOSIT = 'DEPOSIT',
+    DEPOSIT_CLOSE = 'DEPOSIT_CLOSE',
+    CREDIT = 'CREDIT',
+    CREDIT_REPAY = 'CREDIT_REPAY',
+    EXCHANGE = 'EXCHANGE',
+    EXCHANGE_CANCEL = 'EXCHANGE_CANCEL',
+    GET_EMBRYO = 'GET_EMBRYO',
+    GET_VIRUS = 'GET_VIRUS'
+}
 ```
