@@ -153,7 +153,6 @@ Potential errors
 [ACCESS_DENIED, CANT_RADAR, NO_RADAR]
 ```
 Method returns data about space objects near you. The distance depends on the power of the equipment.
-.
 ***
 ``` javascript
 scan(uuid: string): Promise<any>
