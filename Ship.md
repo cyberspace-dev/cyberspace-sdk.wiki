@@ -277,18 +277,12 @@ Accept the deal on the planet, if you want to buy/sell minerals you can specify 
 ***
 ``` javascript
 transfer(uuid: string, type: string)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, CARGO_DOESNT_EXIST]
 ```
 Transfer cargo from your ship to the planet owned by you.
 ***
 ``` javascript
 apply(type: string, payload?: any)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
 Apply specific command in the specific place.
