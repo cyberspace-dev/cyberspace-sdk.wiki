@@ -118,10 +118,12 @@ Method closes a deal by uuid.
 
 ```typescript 
 CommandType.COLONIZATION
+[PLANET_IS_INHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_EMBRYO]
 ```
 Consume artifact Embryo and makes the planet habitable, in addition, you get full control on the planet.
 
 ```typescript 
 CommandType.EXTERMINATION
+[PLANET_IS_UNINHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_VIRUS]
 ```
 Consume artifact Virus and makes the planet uninhabited, in addition, the previous owner of the planet loses control over it.
