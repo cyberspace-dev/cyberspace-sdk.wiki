@@ -269,7 +269,8 @@ accept(uuid: string, count?: number)
 ```
 Potential errors 
 ``` javascript
-[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
+DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
 ```
 Accept the deal on the planet, if you want to buy/sell minerals you can specify their quantity.
 ***
