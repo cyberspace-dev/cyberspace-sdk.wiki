@@ -147,81 +147,54 @@ class Ship {
 ***
 ``` javascript
 radar(): Promise<any>
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, CANT_RADAR, NO_RADAR]
 ```
 Method returns simple data (only necessary data, if you want to see full details pls see .scan) about space objects near you. The distance depends on the power of the equipment.
 ***
 ``` javascript
 scan(uuid: string): Promise<any>
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Method returns full data about a space object if your scanner is stronger than its protector. The distance depends on the power of radar.
 ***
 ``` javascript
 equip(slot: string, uuid: string)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, CANT_EQUIP]
 ```
 Method equips specified equipment to specified slot. This method doesn't work for corpus, to change corpus you should use the corresponding service in the PilotStation (not implemented yet).
 ***
 ``` javascript
 unequip(slot: string)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, CANT_UNEQUIP]
 ```
 Method dismantles specified slot. This method doesn't work for corpus, to change corpus you should use the corresponding service in the PilotStation (not implemented yet).
 ***
 ``` javascript
 landing(uuid: string)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Method calls the procedure of landing on the planet or station. Distance between ship and target should be less than 50.
 ***
 ``` javascript
 move(x: number, y: number)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Method initiates the process of moving the ship.
 ***
 ``` javascript
 grab(uuid: string)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, CANT_GRAB, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Grab cargo from the space.
 ***
 ``` javascript
 drop(uuid: string)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Drop the cargo from the ship.
 ***
 ``` javascript
 warp(uuid: string)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, INCORRECT_DATA, ENGINE_NOT_EXIST, NOT_ENOUGH_POWER,
 INCORRECT_POSITION, LOCATION_SHOULD_BE_SYSTEM]
 ```
@@ -229,27 +202,18 @@ Warp to another star system.
 ***
 ``` javascript
 attack(target: string, weapons: Array<number>)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, CANT_ATTACK, ZERO_WEAPONS, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Attack the target by specified weapons.
 ***
 ``` javascript
 escape()
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
 Escape from the current planet.
 ***
 ``` javascript
 fuel()
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_TANK, NOT_ENOUGH_MONEY]
 ```
@@ -257,9 +221,6 @@ Fill a full tank. Consume 10 credits for each unit of volume.
 ***
 ``` javascript
 repair()
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_CORPUS, NOT_ENOUGH_MONEY]
 ```
@@ -267,9 +228,6 @@ Repair the corpus. Consume 1 credit for each unit of missing point.
 ***
 ``` javascript
 accept(uuid: string, count?: number)
-```
-Potential errors 
-``` javascript
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
 ```
