@@ -279,7 +279,7 @@ transfer(uuid: string, type: string)
 ```
 Potential errors 
 ``` javascript
-[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, CARGO_DOESNT_EXIST]
 ```
 Transfer cargo from your ship to the planet owned by you.
 ***
