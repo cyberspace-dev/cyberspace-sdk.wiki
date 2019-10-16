@@ -250,7 +250,8 @@ fuel()
 ```
 Potential errors 
 ``` javascript
-[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, NO_TANK, NOT_ENOUGH_MONEY]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
+NO_TANK, NOT_ENOUGH_MONEY]
 ```
 Fill a full tank. Consume 10 credits for each unit of volume.
 ***
