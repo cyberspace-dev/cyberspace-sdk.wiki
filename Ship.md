@@ -260,9 +260,10 @@ repair()
 ```
 Potential errors 
 ``` javascript
-[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
+NO_CORPUS, NOT_ENOUGH_MONEY]
 ```
-Repair the corpus
+Repair the corpus. Consume 1 credit for each unit of missing point. 
 ***
 ``` javascript
 accept(uuid: string, count?: number)
