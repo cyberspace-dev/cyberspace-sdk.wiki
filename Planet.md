@@ -98,13 +98,13 @@ Method calls the procedure for creating a <a href="cargo">cargo</a> with the spe
 ***
 ``` javascript
 sell(target: string, price: number): Promise<string>
-[ACCESS_DENIED, CARGO_DOESNT_EXIST]
+[ACCESS_DENIED, INCORRECT_DATA, CARGO_DOESNT_EXIST]
 ```
 Method creates a deal for the sale of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
 ***
 ``` javascript
 buy(expected: CargoType, price: number, count?: number): Promise<string>
-[ACCESS_DENIED]
+[ACCESS_DENIED, INCORRECT_DATA]
 ```
 Method creates a deal for the purchase of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
 ***
