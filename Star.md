@@ -12,6 +12,13 @@ Historically, the most prominent stars were grouped into constellations and aste
 
 ### **Abilities**
 
+_Gravity_
+
+Star attracts objects in space.
+
+> Affected: `Cargo | Ship`  
+> Formula: `Speed = 0.1 per second`
+
 _Burning Waves_ ([Watch](https://www.youtube.com/embed/mISLqgtTBs4))
 
 The star radiates a stream of charged particles which damage nearby space objects.
