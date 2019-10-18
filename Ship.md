@@ -19,7 +19,7 @@ Ship moves between two points in space.
 
 _Escape_ ([Watch](https://www.youtube.com/watch?v=I4eihhDhAns))
 
-Ship takes off from the planet into space.
+Ship escapes from the planet into space.
 
 > Affected: `Ship`  
 > Formula: `Speed = 500ms`
