@@ -4,10 +4,10 @@ A planetary system is a set of gravitationally bound non-stellar objects in or o
 
 ### **Abilities**
 
-_Gravity_
+_Asteroid_
 
-Star attracts objects in space.
+Generates an asteroid in the system.
 
 > Affected: `Cargo | Ship`  
-> Formula: `Speed = 0.1 per second`
+> Formula: `1 per minute`
 
