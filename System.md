@@ -6,7 +6,8 @@ A planetary system is a set of gravitationally bound non-stellar objects in or o
 
 _Gravity_
 
-Star attracts objects such as <a href="cargo">cargo</a> or <a href="ship">ship</a>.
+Star attracts objects in space.
 
-> Affected: `Planet`  
-> Formula: `Speed = 0.02 / Radius`
+> Affected: `Cargo | Ship`  
+> Formula: `Speed = 0.1 per second`
+
