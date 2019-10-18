@@ -192,7 +192,7 @@ warp(uuid: string)
 [ACCESS_DENIED, INCORRECT_DATA, ENGINE_NOT_EXIST, NOT_ENOUGH_POWER,
 INCORRECT_POSITION, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Warp to another star system.
+Warp to another star <a href="system">system</a>.
 ***
 ``` javascript
 attack(target: string, weapons: Array<number>)
