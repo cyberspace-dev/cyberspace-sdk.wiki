@@ -6,4 +6,4 @@ Artifact is rare item that provides special gaming features.
 
 | Name  | Specification | Where to get |
 | - | - | - |
-| Embryo  | Provide ability to colonize any uninhabited planet | <a href="scientific-station">Scientific Station</a> (buy for 10,000 credits) |
+| Embryo  | Provides ability to colonize an uninhabited planet | <a href="scientific-station">Scientific Station</a> (buy for 10,000 credits) |
