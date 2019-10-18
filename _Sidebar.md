@@ -1,7 +1,6 @@
 <ul>
 <li><a href="home"><b>Home</b></a></li>
 <li><a href="system"><b>System</b></a></li>
-<li><a href="space"><b>Members</b></a></li>
 <ul>
 <li><a href="star"><b>Star</b></a></li>
 <li><a href="planet"><b>Planet</b></a></li>
