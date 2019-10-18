@@ -11,7 +11,7 @@
 <li><a href="minerals"><b>Minerals</b></a></li>
 <li><a href="equipment"><b>Equipment</b></a></li>
 <ul>
-<li><a href="artifact"><b>Artifacts</b></a></li>
+<li><a href="artifact"><b>Artifact</b></a></li>
 </ul>
 </ul>
 <li><a href="stations"><b>Stations</b></a></li>
