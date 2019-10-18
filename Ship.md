@@ -229,7 +229,8 @@ Accept the deal on the <a href="planet">planet</a>, if you want to buy/sell <a h
 ***
 ``` javascript
 transfer(uuid: string, type: string)
-[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, CARGO_DOESNT_EXIST, CURRENTLY_EQUIPPED]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, 
+CARGO_DOESNT_EXIST, CURRENTLY_EQUIPPED]
 ```
 Transfer <a href="cargo">cargo</a> from your ship to the <a href="planet">planet</a> owned by you.
 ***
