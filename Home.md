@@ -35,7 +35,7 @@ const quadrant = await SDK.Sector.connect(target.realm);
 const ship = await quadrant.get(target.uuid); 
 ```
 
-4. Escape from planet and move to any point in the system
+4. Escape from the planet and move to any point in the system
 
 ```typescript
 await ship.escape();
