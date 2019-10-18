@@ -143,31 +143,31 @@ class Ship {
 radar(): Promise<any>
 [ACCESS_DENIED, CANT_RADAR, NO_RADAR]
 ```
-Method returns simple data (only necessary data, if you want to see full details pls see .scan) about space objects near you. The distance depends on the power of the equipment.
+Method returns simple data (only necessary data, if you want to see full details pls see .scan) about space objects near you. The distance depends on the power of the <a href="equipment">equipment</a>.
 ***
 ``` javascript
 scan(uuid: string): Promise<any>
 [ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method returns full data about a space object if your scanner is stronger than its protector. The distance depends on the power of radar.
+Method returns full data about a space object if your <a href="equipment">scanner</a> is stronger than its <a href="equipment">protector</a>. The distance depends on the power of <a href="equipment">radar</a>.
 ***
 ``` javascript
 equip(slot: string, uuid: string)
 [ACCESS_DENIED, CANT_EQUIP]
 ```
-Method equips specified equipment to specified slot. This method doesn't work for corpus, to change corpus you should use the corresponding service in the PilotStation (not implemented yet).
+Method equips specified <a href="equipment">equipment</a> to specified slot. This method doesn't work for <a href="equipment">corpus</a>, to change <a href="equipment">corpus</a> you should use the corresponding service in the ScientificStation.
 ***
 ``` javascript
 unequip(slot: string)
 [ACCESS_DENIED, CANT_UNEQUIP]
 ```
-Method dismantles specified slot. This method doesn't work for corpus, to change corpus you should use the corresponding service in the PilotStation (not implemented yet).
+Method dismantles specified slot. This method doesn't work for <a href="equipment">corpus</a>, to change <a href="equipment">corpus</a> you should use the corresponding service in the ScientificStation.
 ***
 ``` javascript
 landing(uuid: string)
 [ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method calls the procedure of landing on the planet or station. Distance between ship and target should be less than 50.
+Method calls the procedure of landing on the <a href="planet">planet</a> or <a href="station">station</a>. Distance between ship and target should be less than 50.
 ***
 ``` javascript
 move(x: number, y: number)
@@ -179,13 +179,13 @@ Method initiates the process of moving the ship.
 grab(uuid: string)
 [ACCESS_DENIED, CANT_GRAB, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Grab cargo from the space.
+Grab <a href="cargo">cargo</a> from the space.
 ***
 ``` javascript
 drop(uuid: string)
 [ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Drop the cargo from the ship.
+Drop the <a href="cargo">cargo</a> from the ship.
 ***
 ``` javascript
 warp(uuid: string)
@@ -198,40 +198,40 @@ Warp to another star system.
 attack(target: string, weapons: Array<number>)
 [ACCESS_DENIED, CANT_ATTACK, ZERO_WEAPONS, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Attack the target by specified weapons.
+Attack the target by specified <a href="equipment">weapons</a>.
 ***
 ``` javascript
 escape()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
-Escape from the current planet.
+Escape from the current <a href="planet">planet</a>.
 ***
 ``` javascript
 fuel()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_TANK, NOT_ENOUGH_MONEY]
 ```
-Fill a full tank. Consume 10 credits for each unit of volume.
+Fill a full <a href="equipment">tank</a>. Consume 10 credits for each unit of volume.
 ***
 ``` javascript
 repair()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_CORPUS, NOT_ENOUGH_MONEY]
 ```
-Repair the corpus. Consume 1 credit for each unit of missing point. 
+Repair the <a href="equipment">corpus</a>. Consume 1 credit for each unit of missing point. 
 ***
 ``` javascript
 accept(uuid: string, count?: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
 ```
-Accept the deal on the planet, if you want to buy/sell minerals you can specify their quantity.
+Accept the deal on the <a href="planet">planet</a>, if you want to buy/sell <a href="minerals">minerals</a> you can specify their quantity.
 ***
 ``` javascript
 transfer(uuid: string, type: string)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, CARGO_DOESNT_EXIST, CURRENTLY_EQUIPPED]
 ```
-Transfer cargo from your ship to the planet owned by you.
+Transfer <a href="cargo">cargo</a> from your ship to the <a href="planet">planet</a> owned by you.
 ***
 ``` javascript
 apply(type: string, payload?: any)
