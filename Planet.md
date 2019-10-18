@@ -112,7 +112,7 @@ Method creates a deal for the purchase of <a href="cargo">cargo</a> on the plane
 close(uuid: string)
 [ACCESS_DENIED, DEAL_DOESNT_EXIST]
 ```
-Method closes a deal by uuid.
+Method close a deal by uuid.
 
 ### **Commands (can be executed by ship.apply)**
 
