@@ -235,7 +235,7 @@ Accept the deal on the planet, if you want to buy/sell minerals you can specify 
 ***
 ``` javascript
 transfer(uuid: string, type: string)
-[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, CARGO_DOESNT_EXIST]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, CARGO_DOESNT_EXIST, CURRENTLY_EQUIPPED]
 ```
 Transfer cargo from your ship to the planet owned by you.
 ***
