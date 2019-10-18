@@ -60,9 +60,9 @@ interface IPlanetDetails {
         view    : string;
         size    : number;
         balance : number;
-        deals   : Array<IDeal>;
         ctzn    : number,
-        radius  : number
+        radius  : number,
+        deals   : Array<IDeal>;
     },
     nodes : Array<Ship | Cargo>
 }
