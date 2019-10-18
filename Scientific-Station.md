@@ -12,4 +12,4 @@ Consumes 10,000 credits and you get an <a href="equipment">artifact</a> Embryo. 
 ```typescript 
 CommandType.GET_VIRUS
 ```
-Consumes 10,000 credits and you get an <a href="equipment">artifact</a> Virus. The virus is needed to clean the <a href="planet>planet</a> from the previous owner and his civilization.
+Consumes 10,000 credits and you get an <a href="equipment">artifact</a> Virus. The virus is needed to clean the <a href="planet">planet</a> from the previous owner and his civilization.
