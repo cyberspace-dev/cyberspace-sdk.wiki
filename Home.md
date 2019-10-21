@@ -6,7 +6,7 @@ Cyberspace.dev is first online game for developers! In the game, you are the con
 
 ### **Limitations**
 
-The API limits the number of executed <b>commands to 5 p/s</b>, you will be disconnected if you exceed these limits.
+The API limits the number of executed <b>commands to 5 per sec</b>, you will be disconnected if you exceed these limits.
 
 ### **Quick start**
 
