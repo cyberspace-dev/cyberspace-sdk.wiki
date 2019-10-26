@@ -9,7 +9,7 @@ class Account {
     async signin(email: string, password: string);
     async search(uuid: string);
     async profile(): IProfile;
-    async update(email: string, name: string, password: string, newPassword?: string);
+    async update(email: string, name: string, password: string, passwordr?: string);
     async objects(count?: number, offset?: number): Array<IObject>;
     async assembly();
 }
