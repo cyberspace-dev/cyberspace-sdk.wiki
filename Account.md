@@ -1,3 +1,3 @@
 ### **Description**
 
-Game account provide storage of space object owned by user.
+Game account provide storage of space objects owned by user. Also game account contain some private information about user, his email, nickname or his bitcoin cash value.
