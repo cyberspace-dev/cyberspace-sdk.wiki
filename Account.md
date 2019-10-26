@@ -4,7 +4,7 @@ Game account provide storage of space objects owned by user. Also contains some 
 
 ### **Types**
 
-```typescript
+```javascript
 class Account {
     async signin(email: string, password: string);
     async search(uuid: string);
