@@ -6,11 +6,11 @@ Game account provide storage of space objects owned by user. Also contains some 
 
 ```typescript
 class Account {
-    public async signin(email: string, password: string);
-    public async search(uuid: string);
-    public async profile(): IProfile;
-    public async update(email: string, name: string, password: string, newPassword?: string);
-    public async objects(count?: number, offset?: number): Array<IObject>;
-    public async assembly();
+    async signin(email: string, password: string);
+    async search(uuid: string);
+    async profile(): IProfile;
+    async update(email: string, name: string, password: string, newPassword?: string);
+    async objects(count?: number, offset?: number): Array<IObject>;
+    async assembly();
 }
 ```
