@@ -6,7 +6,7 @@ Cyberspace.dev is first online game for developers! In the game, you are the con
 
 ### **Limitations**
 
-Max Requests: 5 per/sec
+Max Requests: 5 per/sec <br/>
 Max Connections to API: 20 per/ip
 
 ### **Quick start**
