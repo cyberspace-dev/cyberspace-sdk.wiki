@@ -27,5 +27,6 @@ class Account {
 
     // Create instance of account
     static async connect(): Promise<Account>;
+
 }
 ```
