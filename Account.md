@@ -6,17 +6,24 @@ Game account provide storage of space objects owned by user. Also contains some 
 
 ```javascript
 class Account {
+
     // Create session with account service
     async signin(email: string, password: string);
+
     // Search profile by uuid
     async search(uuid: string);
+
     // Get your profile details
     async profile(): IProfile;
+
     // Update your profile details
     async update(email: string, name: string, password: string, newPassword?: string);
+
     // Get information about objects under your control
     async objects(count?: number, offset?: number): Array<IObject>;
+
     // Create new starter pack
     async assembly();
+
 }
 ```
