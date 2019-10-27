@@ -17,7 +17,7 @@ class Account {
     async profile(): IProfile;
 
     // Update your profile details
-    async update(email: string, name: string, password: string, newPassword?: string);
+    async update(email: string, name: string, password: string, newpassw?: string);
 
     // Get information about objects under your control
     async objects(count?: number, offset?: number): Array<IObject>;
