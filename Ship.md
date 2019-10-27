@@ -108,24 +108,36 @@ interface IShipDetails {
 }
 
 class Ship {
+
     // usable anywhere
     async radar(): Promise<any>
+
     async scan(uuid: string): Promise<any>;
+
     async equip(slot: string, uuid: string);
+
     async unequip(slot: string);
 
     // usable in the space
     async landing(uuid: string);
+
     async move(x: number, y: number);
+
     async grab(uuid: string);
+
     async drop(uuid: string);
+
     async warp(uuid: string);
+
     async attack(target: string, weapons: Array<number>);   
 
     // usable on the planet
     async escape();
+
     async fuel();
+
     async repair();
+
     async accept(uuid: string, count?: number);
 
     // usable only on your own planet
@@ -133,6 +145,7 @@ class Ship {
 
     // usable in the specific places (Planet | BusinessStation | ScientificStation)
     async apply(type: string, payload?: any);
+
 }
 
 ```
