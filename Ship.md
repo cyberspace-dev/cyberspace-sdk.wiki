@@ -70,6 +70,20 @@ enum CargoType {
     ARTIFACT = 'ARTIFACT'
 }
 
+export enum CommandType {
+    COLONIZATION = 'COLONIZATION',
+    EXTERMINATION = 'EXTERMINATION',
+    INFO = 'INFO',
+    DEPOSIT = 'DEPOSIT',
+    DEPOSIT_CLOSE = 'DEPOSIT_CLOSE',
+    CREDIT = 'CREDIT',
+    CREDIT_REPAY = 'CREDIT_REPAY',
+    EXCHANGE = 'EXCHANGE',
+    EXCHANGE_CANCEL = 'EXCHANGE_CANCEL',
+    GET_EMBRYO = 'GET_EMBRYO',
+    GET_VIRUS = 'GET_VIRUS'
+}
+
 interface ISlot {
     uuid: string,
     type: CargoType
@@ -147,7 +161,7 @@ class Ship {
     async transfer(uuid: string, type: string);
 
     // IN SPECIFIC PLACES [Planet/BusinessStation/ScientificStation]
-    async apply(type: string, payload?: any);
+    async apply(type: CommandType, payload?: any);
 
 }
 
@@ -251,7 +265,7 @@ CARGO_DOESNT_EXIST, CURRENTLY_EQUIPPED]
 Transfer <a href="cargo">cargo</a> from your ship to the <a href="planet">planet</a> owned by you.
 ***
 ``` javascript
-apply(type: string, payload?: any)
+apply(type: CommandType, payload?: any)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
 Apply specific command in the specific place.
