@@ -25,5 +25,7 @@ class Account {
     // Create new starter pack
     async assembly();
 
+    // Create instance of account
+    static async connect(): Promise<Account>;
 }
 ```
