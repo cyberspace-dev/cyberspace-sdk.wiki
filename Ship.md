@@ -109,7 +109,7 @@ interface IShipDetails {
 
 class Ship {
 
-    // usable anywhere
+    // --- ANYWHERE -------------------------------------
     async radar(): Promise<any>
 
     async scan(uuid: string): Promise<any>;
@@ -117,8 +117,9 @@ class Ship {
     async equip(slot: string, uuid: string);
 
     async unequip(slot: string);
+    // --- ANYWHERE -------------------------------------
 
-    // usable in the space
+    // --- IN SPACE -------------------------------------
     async landing(uuid: string);
 
     async move(x: number, y: number);
@@ -130,8 +131,9 @@ class Ship {
     async warp(uuid: string);
 
     async attack(target: string, weapons: Array<number>);   
+    // --- IN SPACE -------------------------------------
 
-    // usable on the planet
+    // --- ON PLANET ------------------------------------
     async escape();
 
     async fuel();
@@ -139,11 +141,12 @@ class Ship {
     async repair();
 
     async accept(uuid: string, count?: number);
+    // --- ON PLANET ------------------------------------
 
-    // usable only on your own planet
+    // ONLY ON YOUR OWN PLANET
     async transfer(uuid: string, type: string);
 
-    // usable in the specific places (Planet | BusinessStation | ScientificStation)
+    // IN SPECIFIC PLACES [Planet/BusinessStation/ScientificStation]
     async apply(type: string, payload?: any);
 
 }
