@@ -3,13 +3,13 @@ Sector
 ```javascript
 class Sector {
 
-    // get
+    // Get instance of Planet or Ship by uuid
     async get(uuid: string): Promise<Ship | Planet>;
 
-    // galaxy
+    // Get details about galaxy
     async galaxy(): Promise<any>;
 
-    // sector
+    // Get details about sector
     async sector(uuid: string): Promise<any>;
 
 }
