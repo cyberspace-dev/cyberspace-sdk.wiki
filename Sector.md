@@ -2,6 +2,7 @@ Sector
 
 ```javascript
 class Sector {
+
     // get
     async get(uuid: string): Promise<Ship | Planet>;
 
