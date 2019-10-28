@@ -1,4 +1,8 @@
-Sector
+### **Description**
+
+Sector provide methods for receive instance of your own objects or details about galaxy and sectors.
+
+### **Types**
 
 ```javascript
 class Sector {
