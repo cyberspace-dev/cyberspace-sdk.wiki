@@ -72,3 +72,9 @@ objects(count?: number, offset?: number): Array<IObject>
 [USER_DOESNT_EXIST, ERROR_WHILE_PROCESSING]
 ```
 Returns array of your own objects.
+***
+``` javascript
+assembly()
+[UNKNOWN_EXCEPTION, INCORRECT_TIMERANGE, USER_DOESNT_EXIST]
+```
+Builds a new ship as starter pack.
