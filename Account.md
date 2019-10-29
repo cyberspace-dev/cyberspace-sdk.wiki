@@ -34,7 +34,8 @@ class Account {
 ### **Methods**
 ***
 ``` javascript
-radar(): Promise<any>
-[ACCESS_DENIED, NO_RADAR]
+signin()
+[INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, CUSTOMER_NOT_ACTIVATED, 
+INCORRECT_PASSWORD, INCORRECT_CUSTOMER, RESEND_FAIL]
 ```
-Method returns simple data (only necessary data, if you want to see full details pls see .scan) about space objects near you. The distance depends on the power of the <a href="equipment">equipment</a>.
+Method validates the user and returns a token.
