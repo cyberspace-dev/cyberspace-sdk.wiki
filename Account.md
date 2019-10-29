@@ -58,11 +58,11 @@ Returns name by owners uuid.
 profile(uuid: string)
 [USER_DOESNT_EXIST]
 ```
-Returns name by owners uuid.
+Returns profile by owners uuid.
 ***
 ``` javascript
 update(email: string, name: string, password: string, newpassw?: string)
 [INCORRECT_EMAIL, EMAIL_ALREADY_USED, INCORRECT_PASSWORD_FORMAT, 
 INCORRECT_PASSWORD, USER_DOESNT_EXIST]
 ```
-Returns name by owners uuid.
+Updates user settings or change password if newpassw? is specified.
