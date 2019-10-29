@@ -11,7 +11,7 @@ class Sector {
     async get(uuid: string): Promise<Ship | Planet>;
 
     // Get details about galaxy
-    async galaxy(): Promise<any>;
+    async galaxy(): Promise<Array<string>>;
 
     // Get details about sector
     async sector(uuid: string): Promise<any>;
