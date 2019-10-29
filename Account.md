@@ -68,7 +68,7 @@ INCORRECT_PASSWORD, USER_DOESNT_EXIST]
 Updates user settings or change password if newpassw? is specified.
 ***
 ``` javascript
-async objects(count?: number, offset?: number): Array<IObject>
+objects(count?: number, offset?: number): Array<IObject>
 [USER_DOESNT_EXIST, ERROR_WHILE_PROCESSING]
 ```
 Returns array of your own objects.
