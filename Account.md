@@ -47,15 +47,22 @@ signin()
 [INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, CUSTOMER_NOT_ACTIVATED, 
 INCORRECT_PASSWORD, INCORRECT_CUSTOMER, RESEND_FAIL]
 ```
-Method validates the user and returns a token.
+Validates user and returns a token.
 ***
 ``` javascript
 search(uuid: string)
 ```
-Method returns name by owners uuid.
+Returns name by owners uuid.
 ***
 ``` javascript
 profile(uuid: string)
 [USER_DOESNT_EXIST]
 ```
-Method returns name by owners uuid.
+Returns name by owners uuid.
+***
+``` javascript
+update(email: string, name: string, password: string, newpassw?: string)
+[INCORRECT_EMAIL, EMAIL_ALREADY_USED, INCORRECT_PASSWORD_FORMAT, INCORRECT_PASSWORD, 
+USER_DOESNT_EXIST]
+```
+Returns name by owners uuid.
