@@ -18,3 +18,20 @@ class Sector {
 
 }
 ```
+
+### **Methods**
+***
+``` javascript
+get(uuid: string): Promise<Ship | Planet>
+```
+Return instance of your own ship or planet by uuid.
+***
+``` javascript
+galaxy(): Promise<Array<string>>
+```
+Return array of systems in current quadrant.
+***
+``` javascript
+sector(uuid: string): Promise<any>
+```
+Return details about system by uuid.
