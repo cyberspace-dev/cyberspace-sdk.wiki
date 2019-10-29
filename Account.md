@@ -47,39 +47,39 @@ signin()
 [INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, CUSTOMER_NOT_ACTIVATED, 
 INCORRECT_PASSWORD, INCORRECT_CUSTOMER, RESEND_FAIL]
 ```
-Validates user and returns a token.
+Validate user and returns a token.
 ***
 ``` javascript
 search(uuid: string)
 ```
-Returns name by owners uuid.
+Return name by owners uuid.
 ***
 ``` javascript
 profile(uuid: string)
 [USER_DOESNT_EXIST]
 ```
-Returns profile by owners uuid.
+Return profile by owners uuid.
 ***
 ``` javascript
 update(email: string, name: string, password: string, newpassw?: string)
 [INCORRECT_EMAIL, EMAIL_ALREADY_USED, INCORRECT_PASSWORD_FORMAT, 
 INCORRECT_PASSWORD, USER_DOESNT_EXIST]
 ```
-Updates user settings or change password if newpassw? is specified.
+Update user settings or change password if newpassw? is specified.
 ***
 ``` javascript
 objects(count?: number, offset?: number): Array<IObject>
 [USER_DOESNT_EXIST, ERROR_WHILE_PROCESSING]
 ```
-Returns array of your own objects.
+Return array of your own objects.
 ***
 ``` javascript
 assembly()
 [UNKNOWN_EXCEPTION, INCORRECT_TIMERANGE, USER_DOESNT_EXIST]
 ```
-Builds a new ship as starter pack.
+Build a new ship as starter pack.
 ***
 ``` javascript
 connect(): Promise<Account>
 ```
-Creates instance of connection to the account service.
+Create instance of connection to the account service.
