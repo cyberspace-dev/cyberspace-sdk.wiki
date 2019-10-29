@@ -30,3 +30,11 @@ class Account {
 
 }
 ```
+
+### **Methods**
+***
+``` javascript
+radar(): Promise<any>
+[ACCESS_DENIED, NO_RADAR]
+```
+Method returns simple data (only necessary data, if you want to see full details pls see .scan) about space objects near you. The distance depends on the power of the <a href="equipment">equipment</a>.
