@@ -39,3 +39,8 @@ signin()
 INCORRECT_PASSWORD, INCORRECT_CUSTOMER, RESEND_FAIL]
 ```
 Method validates the user and returns a token.
+***
+``` javascript
+search(uuid: string)
+```
+Method returns name by owners uuid.
