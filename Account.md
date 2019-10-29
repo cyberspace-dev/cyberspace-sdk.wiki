@@ -5,6 +5,15 @@ Game account provide storage of space objects owned by user. Also contains some 
 ### **Types**
 
 ```javascript
+interface IProfile {
+    uuid: string,
+    email: string,
+    name: string,
+    avatar: string,
+    assembly: number,
+    isActive: boolean
+}
+
 class Account {
 
     // Create session with account service
@@ -42,5 +51,11 @@ Method validates the user and returns a token.
 ***
 ``` javascript
 search(uuid: string)
+```
+Method returns name by owners uuid.
+***
+``` javascript
+profile(uuid: string)
+[USER_DOESNT_EXIST]
 ```
 Method returns name by owners uuid.
