@@ -5,6 +5,10 @@ Game account provide storage of space objects owned by user. Also contains some 
 ### **Types**
 
 ```javascript
+enum Quadrants {
+   FEDERATION = 'FEDERATION'
+}
+
 interface IObject {
     uuid: string,
     type: string,
@@ -17,7 +21,7 @@ interface IObject {
             a: number
         }
     },
-    realm: Quadrant
+    realm: Quadrants
 }
 
 interface IProfile {
