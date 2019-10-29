@@ -78,3 +78,8 @@ assembly()
 [UNKNOWN_EXCEPTION, INCORRECT_TIMERANGE, USER_DOESNT_EXIST]
 ```
 Builds a new ship as starter pack.
+***
+``` javascript
+connect(): Promise<Account>
+```
+Creates instance of connection to the account service.
