@@ -5,6 +5,21 @@ Game account provide storage of space objects owned by user. Also contains some 
 ### **Types**
 
 ```javascript
+interface IObject {
+    uuid: string,
+    type: string,
+    parent: string,
+    body: {
+        view: string
+        vector: {
+            x: number,
+            y: number,
+            a: number
+        }
+    },
+    realm: Quadrant
+}
+
 interface IProfile {
     uuid: string,
     email: string,
