@@ -207,7 +207,8 @@ Method initiates the process of moving the ship.
 ***
 ``` javascript
 grab(uuid: string)
-[ACCESS_DENIED, CANT_GRAB, LOCATION_SHOULD_BE_SYSTEM]
+[ACCESS_DENIED, NOT_READY, NOT_CARGO, OUT_OF_RANGE, 
+GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 ```
 Grab <a href="cargo">cargo</a> from the space.
 ***
