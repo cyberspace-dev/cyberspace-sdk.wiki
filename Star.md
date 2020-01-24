@@ -7,7 +7,7 @@ Historically, the most prominent stars were grouped into constellations and aste
 ### **Specification**
 
 * [ ] Targetable
-* [ ] Moving/Movable
+* [ ] Moving / Movable
 * [ ] Place for landing
 
 ### **Abilities**
