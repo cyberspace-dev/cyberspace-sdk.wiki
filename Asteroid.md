@@ -5,13 +5,13 @@ Asteroids are minor planets, especially of the inner star system. Larger asteroi
 ### **Specification**
 
 * [X] Targetable
-* [X] Movable
+* [X] Moving / Movable
 * [ ] Place for landing
 
 ### **Abilities**
 
 Collision ([Watch](https://www.youtube.com/watch?v=c32FMmYYxzQ))  
-An asteroid collides with a celestial body and stratifies into many minerals causing damage to the target.
+An asteroid collides with a celestial body and falls asunder into many minerals causing damage to the target.
 
 > Affected: `Ship / Star / Planet`  
 > Formula: `Damage = Asteroid Size`
