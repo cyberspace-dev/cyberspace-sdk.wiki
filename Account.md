@@ -42,13 +42,13 @@ class Account {
     async search(uuid: string);
 
     // Get your profile details
-    async profile(): IProfile;
+    async profile(): Promise<IProfile>;
 
     // Update your profile details
     async update(email: string, name: string, password: string, newpassw?: string);
 
     // Get information about objects under your control
-    async objects(count?: number, offset?: number): Array<IObject>;
+    async objects(count?: number, offset?: number): Promise<Array<IObject>>;
 
     // Create a new starter pack
     async assembly();
