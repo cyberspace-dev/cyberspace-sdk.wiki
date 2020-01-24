@@ -5,7 +5,7 @@ A starship, starcraft or interstellar spacecraft is a theoretical spacecraft des
 ### **Specification**
 
 * [X] Targetable
-* [X] Movable
+* [X] Moving / Movable
 * [ ] Place for landing
 
 ### **Abilities**
@@ -49,7 +49,7 @@ Warp to another star system.
 
 _Attack_ ([Watch](https://www.youtube.com/watch?v=nZ-fggI_AS4))
 
-Attack target with selected weapon.
+Attack a target with a selected weapon.
 
 > Affected: `Ship`  
 
@@ -173,31 +173,31 @@ class Ship {
 radar(): Promise<any>
 [ACCESS_DENIED, NO_RADAR]
 ```
-Method returns simple data (only necessary data, if you want to see full details pls see .scan) about space objects near you. The distance depends on the power of the <a href="equipment">equipment</a>.
+Method returns simple data (only necessary data, if you want to see full details, pls see .scan) about space objects near you. The distance depends on the power of the <a href="equipment">equipment</a>.
 ***
 ``` javascript
 scan(uuid: string): Promise<any>
 [ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method returns full data about a space object if your <a href="equipment">scanner</a> is stronger than its <a href="equipment">protector</a>. The distance depends on the power of <a href="equipment">radar</a>.
+Method returns full data about a space object if your <a href="equipment">scanner</a> is stronger than its <a href="equipment">protector</a> The distance depends on the power of <a href="equipment">radar</a>.
 ***
 ``` javascript
 equip(slot: string, uuid: string)
 [ACCESS_DENIED, CANT_EQUIP]
 ```
-Method equips specified <a href="equipment">equipment</a> to specified slot. This method doesn't work for <a href="equipment">corpus</a>, to change <a href="equipment">corpus</a> you should use the corresponding service in the ScientificStation.
+Method equips specified <a href="equipment">equipment</a> to specified slot. This method doesn't work for <a href="equipment">corpus</a>, to change <a href="equipment">corpus</a> you should use the corresponding service in the Scientific Station.
 ***
 ``` javascript
 unequip(slot: string)
 [ACCESS_DENIED, CANT_UNEQUIP]
 ```
-Method dismantles specified slot. This method doesn't work for <a href="equipment">corpus</a>, to change <a href="equipment">corpus</a> you should use the corresponding service in the ScientificStation.
+Method dismantles a specified slot. This method doesn't work for <a href="equipment">corpus</a>, to change <a href="equipment">corpus</a> you should use the corresponding service in the Scientific Station. 
 ***
 ``` javascript
 landing(uuid: string)
 [ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method calls the procedure of landing on the <a href="planet">planet</a> or <a href="station">station</a>. Distance between ship and target should be less than 50.
+Method initiates the procedure of landing on the <a href="planet">planet</a> or <a href="station">station</a>. Distance between the ship and a target should be less than 50.
 ***
 ``` javascript
 move(x: number, y: number)
@@ -216,7 +216,7 @@ Grab <a href="cargo">cargo</a> from the space.
 drop(uuid: string)
 [ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Drop the <a href="cargo">cargo</a> from the ship.
+Drop <a href="cargo">cargo</a> from the ship.
 ***
 ``` javascript
 warp(uuid: string)
@@ -229,7 +229,7 @@ Warp to another star <a href="system">system</a>.
 attack(target: string, weapons: Array<number>)
 [ACCESS_DENIED, CANT_ATTACK, ZERO_WEAPONS, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Attack the target by specified <a href="equipment">weapons</a>.
+Attack the target with specified <a href="equipment">weapons</a>.
 ***
 ``` javascript
 escape()
@@ -249,27 +249,27 @@ repair()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_CORPUS, NOT_ENOUGH_MONEY]
 ```
-Repair the <a href="equipment">corpus</a>. Consume 1 credit for each unit of missing point. 
+Repair the <a href="equipment">corpus</a>. Consumes 1 credit for each missing point. 
 ***
 ``` javascript
 accept(uuid: string, count?: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
 ```
-Accept the deal on the <a href="planet">planet</a>, if you want to buy/sell <a href="minerals">minerals</a> you can specify their quantity.
+Accept the deal on a <a href="planet">planet</a>, if you want to buy/sell <a href="minerals">minerals</a>, you can specify their quantity.
 ***
 ``` javascript
 transfer(uuid: string, type: string)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, 
 CARGO_DOESNT_EXIST, CURRENTLY_EQUIPPED]
 ```
-Transfer <a href="cargo">cargo</a> from your ship to the <a href="planet">planet</a> owned by you.
+Transfer <a href="cargo">cargo</a> from your ship to the <a href="planet">planet</a> you own.
 ***
 ``` javascript
 apply(type: CommandType, payload?: any)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
-Apply specific command in the specific place.
+Apply a specific command in a specific place.
 
 ```typescript
 export enum CommandType {
