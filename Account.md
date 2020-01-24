@@ -1,6 +1,6 @@
 ### **Description**
 
-Game account provide storage of space objects owned by user. Also contains some personal information about the user, his email address, nickname or amount of money in bitcoins.
+Game account provides storage of space objects owned by user. It also contains some personal information about the user, his email address, nickname or amount of money in bitcoins.
 
 ### **Types**
 
@@ -35,7 +35,7 @@ interface IProfile {
 
 class Account {
 
-    // Create session with account service
+    // Create a session with account service
     async signin(email: string, password: string);
 
     // Search profile by uuid
@@ -50,10 +50,10 @@ class Account {
     // Get information about objects under your control
     async objects(count?: number, offset?: number): Array<IObject>;
 
-    // Create new starter pack
+    // Create a new starter pack
     async assembly();
 
-    // Create instance of account
+    // Create an instance of account
     static async connect(): Promise<Account>;
 
 }
@@ -66,39 +66,39 @@ signin()
 [INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, CUSTOMER_NOT_ACTIVATED, 
 INCORRECT_PASSWORD, INCORRECT_CUSTOMER, RESEND_FAIL]
 ```
-Validate user and returns a token.
+Validates the user and returns a token.
 ***
 ``` javascript
 search(uuid: string)
 ```
-Return name by owners uuid.
+Returns the name by owner’s uuid.
 ***
 ``` javascript
 profile(uuid: string)
 [USER_DOESNT_EXIST]
 ```
-Return profile by owners uuid.
+Returns the profile by owner’s uuid.
 ***
 ``` javascript
 update(email: string, name: string, password: string, newpassw?: string)
 [INCORRECT_EMAIL, EMAIL_ALREADY_USED, INCORRECT_PASSWORD_FORMAT, 
 INCORRECT_PASSWORD, USER_DOESNT_EXIST]
 ```
-Update user settings or change password if newpassw? is specified.
+Updates user settings or changes password if newpassw? is specified.
 ***
 ``` javascript
 objects(count?: number, offset?: number): Array<IObject>
 [USER_DOESNT_EXIST, ERROR_WHILE_PROCESSING]
 ```
-Return array of your own objects.
+Returns an array of your own objects.
 ***
 ``` javascript
 assembly()
 [UNKNOWN_EXCEPTION, INCORRECT_TIMERANGE, USER_DOESNT_EXIST]
 ```
-Build a new ship as starter pack.
+Builds a new ship as a starter pack.
 ***
 ``` javascript
 connect(): Promise<Account>
 ```
-Create instance of connection to the account service.
+Creates an instance of connection to the account service.
