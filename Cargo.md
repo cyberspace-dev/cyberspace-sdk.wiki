@@ -1,10 +1,10 @@
 ### **Description**
 
-Cargo is something that you can grab and transfer to another point for your needs or you can improve your ship's technique characteristics by equip it.
+Cargo is something that you can grab and transfer to another point for your needs, or you can improve your ship's performance capability by equipping it.
 
-More generally, cargo refers to goods or produce being conveyed – generally for commercial gain. Container units, designed as reusable carriers to facilitate unit load handling of the goods contained.
+In essence, cargo refers to goods or produce being transported – generally for commercial profit.
 
-In the game model cargo is a dropped equipment into space (someone drop it or just spacecraft was destroyed) wrapped into container or just abandoned asteroid's part that was appeared when asteroid was somehow destroyed. 
+In the game model cargo is some type of equipment dropped into space (in case someone dropped it or a spacecraft was destroyed), encased in a container, or just an abandoned asteroid's part that appeared when an asteroid was somehow destroyed. 
 
 ### **Specification**
 
