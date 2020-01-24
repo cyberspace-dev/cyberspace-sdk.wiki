@@ -1,11 +1,11 @@
 ### **Description**
 
-A planet is an astronomical body orbiting a star or stellar remnant that is massive enough to be rounded by its own gravity, is not massive enough to cause thermonuclear fusion, and has cleared its neighbouring region of planetesimals.
+A planet is an astronomical body orbiting a star or a stellar remnant that is massive enough to be rounded by its own gravity, is not massive enough to cause thermonuclear fusion, and has cleared its neighbouring region of planetesimals.
 
 ### **Specification**
 
 * [ ] Targetable
-* [X] Movable
+* [X] Moving / Movable
 * [X] Place for landing
 
 ### **Abilities**
@@ -19,7 +19,7 @@ The planet rotates in orbit around its <a href="star">Star</a>
 
 _Population Growth_
 
-The planet generates +1 million population and produced minerals every 20 minutes.
+The planet generates +1 million population and produces minerals every 20 minutes.
 
 > Affected: `Planet`  
 > Formula: `Minerals += population (every 20 mins)`
@@ -83,7 +83,7 @@ class Planet extends Base {
 make(type: CargoType, level: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_PAYLOAD, MINERALS_ARE_MISSING, NOT_ENOUGH_MINERALS]
 ```
-Method calls the procedure for creating a <a href="cargo">cargo</a> with the specified type and generation and returns uuid of the <a href="cargo">cargo</a>. Consumes <a href="minerals">minerals</a>. Declared amount of <a href="minerals">minerals</a> must be on the planet at the time the method is called. The quantity is shown in the table below.
+Method initiates the procedure of creating a <a href="cargo">cargo</a> with the specified type and generation and returns uuid of the <a href="cargo">cargo</a>. Consumes <a href="minerals">minerals</a>. Declared amount of <a href="minerals">minerals</a> must be on the planet at the time the method is called. The quantity is shown in the table below.
 
 | Quality  | Level | Amount |
 | - | - | - |
@@ -112,7 +112,7 @@ Method creates a deal for the purchase of <a href="cargo">cargo</a> on the plane
 close(uuid: string)
 [ACCESS_DENIED, DEAL_DOESNT_EXIST]
 ```
-Method close a deal by uuid.
+Method closes a deal by uuid.
 
 ### **Commands (can be executed by ship.apply)**
 
@@ -120,10 +120,10 @@ Method close a deal by uuid.
 CommandType.COLONIZATION
 [PLANET_IS_INHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_EMBRYO]
 ```
-Consume artifact Embryo and makes the planet habitable, in addition, you get full control on the planet.
+Consumes artifact Embryo and makes the planet habitable. In addition, you get full control of the planet.
 
 ```typescript 
 CommandType.EXTERMINATION
 [PLANET_IS_UNINHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_VIRUS]
 ```
-Consume artifact Virus and makes the planet uninhabited, in addition, the previous owner of the planet loses control over it.
+Consumes artifact Virus and makes the planet uninhabited. In addition, the previous owner of the planet loses control over it.
