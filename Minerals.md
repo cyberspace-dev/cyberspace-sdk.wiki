@@ -1,6 +1,6 @@
 ### **Description**
 
-Minerals are fragments of celestial bodies that are used to make <a href="equipment">equipment</a>. Minerals can be produced through one of two methods presented below:
+Minerals are fragments of celestial bodies that are used to make equipment. Minerals can be produced through one of the two following ways:
 
 * during the destruction of the <a href="asteroid">asteroid</a>
 * produced by the inhabitants of an inhabited <a href="planet">planet</a>
