@@ -1,19 +1,19 @@
 ### **Description**
 
-Sector provide methods for receive instance of your own objects or details about galaxy and sectors.
+Sector provides methods of receiving instances of your own objects or details about galaxies and sectors.
 
 ### **Types**
 
 ```javascript
 class Sector {
 
-    // Get instance of Planet or Ship by uuid
+    // Get an instance of Planet or Ship by uuid
     async get(uuid: string): Promise<Ship | Planet>;
 
-    // Get details about galaxy
+    // Get details about a galaxy
     async galaxy(): Promise<Array<string>>;
 
-    // Get details about sector
+    // Get details about a sector
     async sector(uuid: string): Promise<any>;
 
 }
@@ -24,14 +24,14 @@ class Sector {
 ``` javascript
 get(uuid: string): Promise<Ship | Planet>
 ```
-Return instance of your own ship or planet by uuid.
+Returns an instance of your own ship or planet by uuid.
 ***
 ``` javascript
 galaxy(): Promise<Array<string>>
 ```
-Return array of systems in current quadrant.
+Returns an array of systems in the current quadrant.
 ***
 ``` javascript
 sector(uuid: string): Promise<any>
 ```
-Return details about system by uuid.
+Returns details about the system by uuid.
