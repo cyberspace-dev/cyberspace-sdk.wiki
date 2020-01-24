@@ -9,7 +9,7 @@ In the game model cargo is some type of equipment dropped into space (in case so
 ### **Specification**
 
 * [X] Targetable
-* [ ] Movable
+* [ ] Moving / Movable
 * [ ] Place for landing
 
 ### **Types**
@@ -47,19 +47,19 @@ interface ICargoDetails {
 ```typescript
 CargoType.MINERALS
 ```
-Means that the cargo is a mineral or something else that cannot bring you some profit except for merchant benefits.
+This means that cargo is a mineral or something else that cannot provide any benefits except for commercial profit.
 
 ```typescript
 [CargoType.CORPUS, CargoType.ENGINE, CargoType.TANK, CargoType.RADAR, 
 CargoType.SCANNER, CargoType.DROID, CargoType.GRIPPER, CargoType.PROTECTOR, 
 CargoType.WEAPON, CargoType.ARTIFACT]
 ```
-Means that the cargo is a some sort of technique thing that can bring you not only some merchant benefits, but also can somehow improve your ship's characteristics. You can equip that type of cargo on your <a href="ship">ship</a> by calling specified method.
+This means that cargo is some sort of a technical thing that can provide not only some commercial benefits, but can also somehow improve your ship's characteristics. You can equip that type of cargo on your ship by calling a specified method.
 
 ### **Lifecycle**
 
-It should be noted that any cargo can be destroyed if and only if it situated in open space only. In that case `size` specification is represent the health points of current cargo. By using a weapon on your ship you can destroy cargo by calling `Ship.attack()` method one or several times.
+It should be noted that any cargo can be destroyed if and only if it is situated in open space. In that case `size` specification represents the health points of a current cargo. By using a weapon on your ship you can destroy the cargo by calling `Ship.attack()` method one or several times.
 
-For example, if cargo `size` specification has 9 points and your ship's weapon `attack` specification has 5 points, so after the first attack `size` specification will be 4 points and after the second attack the cargo will be fully destroyed.
+For example, if cargo size specification has 9 points and your ship's weapon attack specification has 5 points, after the first attack cargo `size` specification will become 4 points and after the second attack the cargo will be fully destroyed.
 
-In not open space each cargo is permanent and undestroyable.
+Out of open space each cargo is permanent and indestructible.
