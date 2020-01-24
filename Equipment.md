@@ -1,13 +1,13 @@
 ### **Description**
 
-Equipment can improve spacecraft characteristics. Each equipment contains specific modifiers. The table below shows the possible values of modifiers for each type of equipment.
+Equipment can improve spacecraft characteristics. Each type of equipment features specific modifiers. The table below shows possible values of modifiers for each type of equipment.
 
 ***
 
 ```typescript
 CargoType.CORPUS
 ```
-Corpus is the main carrier of the ship's skin, has connectors for equipment
+Corpus is the main carrier of the ship's skin, it has connectors for equipment
 
 | Quality  | Level | Durability | Defense |
 | - | - | - | - |
@@ -39,7 +39,7 @@ Table of slots:
 ```typescript
 CargoType.ENGINE
 ```
-Engine is the main element of the ship which gives it the ability to move.
+Engine is the main element of the ship, which gives it the ability to move.
 
 | Quality  | Level | Speed | Warp distance |
 | - | - | - | - |
@@ -58,7 +58,7 @@ Engine is the main element of the ship which gives it the ability to move.
 CargoType.TANK
 ```
 
-Tank is a container for the fuel necessary for waps.
+Tank is a fuel container necessary for warps.
 
 | Quality  | Level | Volume |
 | - | - | - |
@@ -95,7 +95,7 @@ Radar is needed to detect nearby objects
 CargoType.SCANNER
 ```
 
-Scanner is needed to get details about a ship or planet
+Scanner is needed to get details about a ship or a planet
 
 | Quality  | Level | Power |
 | - | - | - |
@@ -113,7 +113,7 @@ Scanner is needed to get details about a ship or planet
 ```typescript
 CargoType.DROID
 ```
-Droid is needed for offline repair of a ship in space.
+Droid is needed for offline maintenance of a ship in space.
 
 | Quality  | Level | Recovery |
 | - | - | - |
@@ -167,7 +167,7 @@ Protector is needed to reduce the amount of incoming damage
 ```typescript
 CargoType.WEAPON
 ```
-weapons are needed to attack enemy ships.
+Weapons are needed to attack enemy ships.
 
 | Quality  | Level | Damage | Distance |
 | - | - | - | - |
