@@ -25,12 +25,20 @@ interface IObject {
 }
 
 interface IProfile {
-    uuid     : string,
-    email    : string,
-    name     : string,
-    avatar   : string,
-    assembly : number,
-    isActive : boolean
+    isActive?   : boolean;
+    bonus?      : boolean;
+    uuid        : string;
+    email?      : string;
+    name        : string,
+    avatar?     : string;
+    country?    : string;
+    company?    : string;
+    twitter?    : string;
+    assembly?   : number;
+    role?       : number;
+    place?      : number;
+    balance?    : number;
+    score?      : number;
 }
 
 class Account {
@@ -45,7 +53,7 @@ class Account {
     async signin(email: string, password: string);
 
     // Search profile by uuid
-    async search(uuid: string, name: string);
+    async search(uuid: string, name: string): Promise<IProfile>;
 
     // Get your profile details
     async profile(): Promise<IProfile>;
@@ -55,7 +63,7 @@ class Account {
     password: string, newPassword?: string);
 
     // Get a list of rankings
-    async rankings(count: number, offset: number): Promise<Array<any>>;
+    async rankings(count: number, offset: number): Promise<Array<IProfile>>;
 
     // Get information about objects under your control
     async objects(count?: number, offset?: number): Promise<Array<IObject>>;
