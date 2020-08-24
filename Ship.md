@@ -241,7 +241,7 @@ repair()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_CORPUS, NOT_ENOUGH_MONEY]
 ```
-Repair the <a href="equipment">corpus</a>. Consumes 1 credit for each missing point. 
+Repair the <a href="equipment">hull</a>. Consumes 1 credit for each missing point. 
 ***
 ``` javascript
 accept(uuid: string, count?: number)
