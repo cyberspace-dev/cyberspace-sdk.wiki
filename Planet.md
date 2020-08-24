@@ -42,10 +42,10 @@ enum CargoType {
 }
 
 interface IDeal {
-    uuid      : string,
-    type      : string,
     price     : number,
     expected? : CargoType,
+    uuid      : string,
+    type      : string,
     target?   : string,
     count?    : string
 }
