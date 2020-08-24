@@ -177,13 +177,13 @@ Method returns full data about a space object if your <a href="equipment">scanne
 equip(slot: string, uuid: string)
 [ACCESS_DENIED, CANT_EQUIP]
 ```
-Method equips specified <a href="equipment">equipment</a> to specified slot. This method doesn't work for <a href="equipment">corpus</a>, to change <a href="equipment">corpus</a> you should use the corresponding service in the Scientific Station.
+Method equips specified <a href="equipment">equipment</a> to specified slot. This method doesn't work for <a href="equipment">hull</a>, to change <a href="equipment">hull</a> you should use the corresponding service in the Scientific Station.
 ***
 ``` javascript
 unequip(slot: string)
 [ACCESS_DENIED, CANT_UNEQUIP]
 ```
-Method dismantles a specified slot. This method doesn't work for <a href="equipment">corpus</a>, to change <a href="equipment">corpus</a> you should use the corresponding service in the Scientific Station. 
+Method dismantles a specified slot. This method doesn't work for <a href="equipment">hull</a>, to change <a href="equipment">hull</a> you should use the corresponding service in the Scientific Station. 
 ***
 ``` javascript
 landing(uuid: string)
