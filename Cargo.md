@@ -17,7 +17,7 @@ In the game model cargo is some type of equipment dropped into space (in case so
 ```typescript
 enum CargoType {
     MINERALS = 'MINERALS',
-    CORPUS = 'CORPUS',
+    HULL = 'HULL',
     ENGINE = 'ENGINE',
     TANK = 'TANK',
     RADAR = 'RADAR',
@@ -30,9 +30,9 @@ enum CargoType {
 }
 
 interface ICargoDetails {
-    uuid: string,
-    type: string,
-    owner: string,
+    uuid  : string,
+    type  : string,
+    owner : string,
     body: {
         vector  : {x: number, y: number, a: number},
         view    : string;
@@ -50,7 +50,7 @@ CargoType.MINERALS
 This means that cargo is a mineral or something else that cannot provide any benefits except for commercial profit.
 
 ```typescript
-[CargoType.CORPUS, CargoType.ENGINE, CargoType.TANK, CargoType.RADAR, 
+[CargoType.HULL, CargoType.ENGINE, CargoType.TANK, CargoType.RADAR, 
 CargoType.SCANNER, CargoType.DROID, CargoType.GRIPPER, CargoType.PROTECTOR, 
 CargoType.WEAPON, CargoType.ARTIFACT]
 ```
