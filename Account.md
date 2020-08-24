@@ -39,13 +39,16 @@ class Account {
     async signin(email: string, password: string);
 
     // Search profile by uuid
-    async search(uuid: string);
+    async search(uuid: string, name: string);
 
     // Get your profile details
     async profile(): Promise<IProfile>;
 
     // Update your profile details
-    async update(email: string, name: string, password: string, newpassw?: string);
+    async update(email: string, name: string, role: number, twitter: string, selected: number, password: string, newPassword?: string);
+
+    // Get a list of rankings
+    async rankings(count: number, offset: number): Promise<Array<any>>;
 
     // Get information about objects under your control
     async objects(count?: number, offset?: number): Promise<Array<IObject>>;
@@ -64,14 +67,14 @@ class Account {
 ``` javascript
 signin()
 [INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, CUSTOMER_NOT_ACTIVATED, 
-INCORRECT_PASSWORD, INCORRECT_CUSTOMER, RESEND_FAIL]
+INCORRECT_PASSWORD, INCORRECT_CUSTOMER]
 ```
-Validates the user and returns a token.
+Validates the user and upgrade connection.
 ***
 ``` javascript
-search(uuid: string)
+search(uuid: string, name: string)
 ```
-Returns the name by owner’s uuid.
+Returns a details by owner’s uuid or by name.
 ***
 ``` javascript
 profile(uuid: string)
@@ -80,21 +83,21 @@ profile(uuid: string)
 Returns the profile by owner’s uuid.
 ***
 ``` javascript
-update(email: string, name: string, password: string, newpassw?: string)
-[INCORRECT_EMAIL, EMAIL_ALREADY_USED, INCORRECT_PASSWORD_FORMAT, 
-INCORRECT_PASSWORD, USER_DOESNT_EXIST]
+update(email: string, name: string, role: number, twitter: string, selected: number, password: string, newPassword?: string)
+[INCORRECT_RECAPTCHA, INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
+USER_ALREADY_EXIST, USER_IN_PROGRESS]
 ```
 Updates user settings or changes password if newpassw? is specified.
 ***
 ``` javascript
 objects(count?: number, offset?: number): Array<IObject>
-[USER_DOESNT_EXIST, ERROR_WHILE_PROCESSING]
+[USER_DOESNT_EXIST]
 ```
 Returns an array of your own objects.
 ***
 ``` javascript
 assembly()
-[UNKNOWN_EXCEPTION, INCORRECT_TIMERANGE, USER_DOESNT_EXIST]
+[USER_DOESNT_EXIST, INCORRECT_TIMERANGE]
 ```
 Builds a new ship as a starter pack.
 ***
