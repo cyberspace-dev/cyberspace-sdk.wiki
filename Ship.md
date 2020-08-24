@@ -10,44 +10,44 @@ A starship, starcraft or interstellar spacecraft is a theoretical spacecraft des
 
 ### **Abilities**
 
-_Move_ ([Watch](https://www.youtube.com/watch?v=CFD3oTbBbeU))  
+_Move_ ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))  
 
 Ship moves between two points in space.
 
 > Affected: `Ship`  
 > Formula: `Speed = (Corpus.TOTAL_HP - Corpus.WEIGHT) / Corpus.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
 
-_Escape_ ([Watch](https://www.youtube.com/watch?v=I4eihhDhAns))
+_Escape_ ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
 
 Ship escapes from the planet into space.
 
 > Affected: `Ship`  
 
-_Landing_ ([Watch](https://www.youtube.com/watch?v=ufUPD6N3Qz4))
+_Landing_ ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs))
 
 Ship enters the atmosphere of the planet.
 
 > Affected: `Ship`  
 
-_Drop_ ([Watch](https://www.youtube.com/watch?v=iF6zHsvJWV8))
+_Drop_ ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
 
 Drop cargo into the space.
 
 > Affected: `Ship`  
 
-_Grab_ ([Watch](https://www.youtube.com/watch?v=HsYX9_u03Xs))
+_Grab_ ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
 
 Grab cargo from the space.
 
 > Affected: `Ship`  
 
-_Warp_ ([Watch](https://www.youtube.com/watch?v=qZhKwpeyYyo))
+_Warp_ ([Watch](https://www.youtube.com/watch?v=qcMMSCskKZc))
 
 Warp to another star system.
 
 > Affected: `Ship`  
 
-_Attack_ ([Watch](https://www.youtube.com/watch?v=nZ-fggI_AS4))
+_Attack_ ([Watch](https://www.youtube.com/watch?v=XdKpRDNGOT8))
 
 Attack a target with a selected weapon.
 
@@ -98,7 +98,7 @@ interface IShipDetails {
         view      : string;
         size      : number;
         balance   : number,
-        corpus    : ISlot;
+        hull      : ISlot;
         engine    : ISlot;
         tank      : ISlot;
         radar     : ISlot;
@@ -123,7 +123,6 @@ interface IShipDetails {
 
 class Ship {
 
-    // --- ANYWHERE -------------------------------------
     async radar(): Promise<any>
 
     async scan(uuid: string): Promise<any>;
@@ -131,9 +130,7 @@ class Ship {
     async equip(slot: string, uuid: string);
 
     async unequip(slot: string);
-    // --- ANYWHERE -------------------------------------
 
-    // --- IN SPACE -------------------------------------
     async landing(uuid: string);
 
     async move(x: number, y: number);
@@ -145,9 +142,7 @@ class Ship {
     async warp(uuid: string);
 
     async attack(target: string, weapons: Array<number>);   
-    // --- IN SPACE -------------------------------------
 
-    // --- ON PLANET ------------------------------------
     async escape();
 
     async fuel();
@@ -155,12 +150,9 @@ class Ship {
     async repair();
 
     async accept(uuid: string, count?: number);
-    // --- ON PLANET ------------------------------------
 
-    // ONLY ON YOUR OWN PLANET
     async transfer(uuid: string, type: string);
 
-    // IN SPECIFIC PLACES [Planet/BusinessStation/ScientificStation]
     async apply(type: CommandType, payload?: any);
 
 }
