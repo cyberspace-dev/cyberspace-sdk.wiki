@@ -27,39 +27,39 @@ interface IObject {
 interface IProfile {
     isActive?   : boolean;
     bonus?      : boolean;
+    assembly?   : number;
+    role?       : number;
+    place?      : number;
+    balance?    : number;
+    score?      : number;
     uuid        : string;
     email?      : string;
     name        : string,
     avatar?     : string;
     country?    : string;
     twitter?    : string;
-    assembly?   : number;
-    role?       : number;
-    place?      : number;
-    balance?    : number;
-    score?      : number;
 }
 
 class Account {
+
+    async signin(email: string, password: string);
 
     async getShip(uuid: string, quadrant: Quadrants): Promise<Ship>;
 
     async getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>;
 
-    async signin(email: string, password: string);
-
     async search(uuid: string, name: string): Promise<IProfile>;
 
     async profile(): Promise<IProfile>;
-
-    async update(email: string, name: string, role: number, twitter: string, selected: number, 
-    password: string, newPassword?: string);
 
     async rankings(count: number, offset: number): Promise<Array<IProfile>>;
 
     async objects(count?: number, offset?: number): Promise<Array<IObject>>;
 
     async assembly();
+
+    async update(email: string, name: string, role: number, twitter: string, selected: number, 
+    password: string, newPassword?: string);
 
     static async connect(): Promise<Account>;
 
