@@ -45,7 +45,8 @@ class Account {
     async profile(): Promise<IProfile>;
 
     // Update your profile details
-    async update(email: string, name: string, role: number, twitter: string, selected: number, password: string, newPassword?: string);
+    async update(email: string, name: string, role: number, twitter: string, selected: number, 
+    password: string, newPassword?: string);
 
     // Get a list of rankings
     async rankings(count: number, offset: number): Promise<Array<any>>;
