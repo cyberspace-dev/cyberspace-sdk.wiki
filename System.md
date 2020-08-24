@@ -9,5 +9,5 @@ _Asteroid_
 Generates an asteroid in the system.
 
 > Affected: `Cargo | Ship`  
-> Formula: `Speed = 1 per minute`
+> Formula: `Speed = 2 per minute`
 
