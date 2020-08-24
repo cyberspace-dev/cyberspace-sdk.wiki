@@ -265,14 +265,14 @@ Apply a specific command in a specific place.
 
 ```typescript
 export enum CommandType {
-    COLONIZATION = 'COLONIZATION',
-    EXTERMINATION = 'EXTERMINATION',
     INFO = 'INFO',
     DEPOSIT = 'DEPOSIT',
     DEPOSIT_CLOSE = 'DEPOSIT_CLOSE',
     CREDIT = 'CREDIT',
     CREDIT_REPAY = 'CREDIT_REPAY',
     GET_EMBRYO = 'GET_EMBRYO',
-    GET_VIRUS = 'GET_VIRUS'
+    GET_VIRUS = 'GET_VIRUS',
+    COLONIZATION = 'COLONIZATION',
+    EXTERMINATION = 'EXTERMINATION'
 }
 ```
