@@ -239,7 +239,7 @@ Fill a full <a href="equipment">tank</a>. Consume 10 credits for each unit of vo
 ``` javascript
 repair()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
-NO_CORPUS, NOT_ENOUGH_MONEY]
+NO_HULL, NOT_ENOUGH_MONEY]
 ```
 Repair the <a href="equipment">hull</a>. Consumes 1 credit for each missing point. 
 ***
