@@ -13,6 +13,7 @@ interface IObject {
     uuid: string,
     type: string,
     parent: string,
+    quadrant: Quadrants,
     body: {
         view: string
         vector: {
@@ -20,8 +21,7 @@ interface IObject {
             y: number,
             a: number
         }
-    },
-    realm: Quadrants
+    }
 }
 
 interface IProfile {
