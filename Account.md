@@ -32,7 +32,6 @@ interface IProfile {
     name        : string,
     avatar?     : string;
     country?    : string;
-    company?    : string;
     twitter?    : string;
     assembly?   : number;
     role?       : number;
