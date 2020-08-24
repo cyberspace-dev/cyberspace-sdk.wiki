@@ -10,7 +10,7 @@ Asteroids are minor planets, especially of the inner star system. Larger asteroi
 
 ### **Abilities**
 
-Collision ([Watch](https://www.youtube.com/watch?v=c32FMmYYxzQ))  
+Collision ([Watch](https://www.youtube.com/watch?v=0kkFFAMd1Nw))  
 An asteroid collides with a celestial body and falls asunder into many minerals causing damage to the target.
 
 > Affected: `Ship / Star / Planet`  
