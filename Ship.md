@@ -15,7 +15,7 @@ _Move_ ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))
 Ship moves between two points in space.
 
 > Affected: `Ship`  
-> Formula: `Speed = (Corpus.TOTAL_HP - Corpus.WEIGHT) / Corpus.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
+> Formula: `Speed = (Hull.TOTAL_HP - Hull.WEIGHT) / Hull.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
 
 _Escape_ ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
 
@@ -58,7 +58,7 @@ Attack a target with a selected weapon.
 ``` typescript
 enum CargoType {
     MINERALS = 'MINERALS',
-    CORPUS = 'CORPUS',
+    HULL = 'HULL',
     ENGINE = 'ENGINE',
     TANK = 'TANK',
     RADAR = 'RADAR',
