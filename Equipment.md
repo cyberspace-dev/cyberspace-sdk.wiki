@@ -5,7 +5,7 @@ Equipment can improve spacecraft characteristics. Each type of equipment feature
 ***
 
 ```typescript
-CargoType.CORPUS
+CargoType.HULL
 ```
 Corpus is the main carrier of the ship's skin, it has connectors for equipment
 
