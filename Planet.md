@@ -19,7 +19,7 @@ The planet rotates in orbit around its <a href="star">Star</a>
 
 _Population Growth_
 
-The planet generates +1 million population and produces minerals every 20 minutes.
+The planet generates +1 million population and produces minerals every 10 minutes.
 
 > Affected: `Planet`  
 > Formula: `Minerals += population (every 10 mins)`
@@ -42,13 +42,12 @@ enum CargoType {
 }
 
 interface IDeal {
-    uuid: string,
-    type: string,
-    price: number,
-    
-    expected?: CargoType,
-    target?: string,
-    count?: string
+    uuid      : string,
+    type      : string,
+    price     : number,
+    expected? : CargoType,
+    target?   : string,
+    count?    : string
 }
 
 interface IPlanetDetails {
@@ -68,11 +67,17 @@ interface IPlanetDetails {
 }
 
 class Planet extends Base {
+
     async explore(): Promise<IPlanetDetails>;
+
     async make(type: CargoType, level: number): Promise<string>;
+
     async sell(price: number, target: string): Promise<string>;
+
     async buy(price: number, expected: string, count: number): Promise<string>;
+
     async close(uuid: string);
+
 }
 
 ```
