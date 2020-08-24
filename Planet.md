@@ -92,14 +92,14 @@ Method initiates the procedure of creating a <a href="cargo">cargo</a> with the 
 
 | Quality  | Level | Amount |
 | - | - | - |
-| Trash  | 1 | 200 |
-| Low  | 2  | 800 |
-| Medium | 3 | 1600 |
-| High | 4 | 3200 |
-| Best | 5 | 6400 |
-| Perfect | 6 | 12800 |
-| Ultra | 7 | 25600 |
-| Incredible | 8 | 51200 |
+| Trash  | 1 | 100 |
+| Low  | 2  | 400 |
+| Medium | 3 | 800 |
+| High | 4 | 1600 |
+| Best | 5 | 3200 |
+| Perfect | 6 | 6400 |
+| Ultra | 7 | 12800 |
+| Incredible | 8 | 25600 |
 ***
 ``` javascript
 sell(target: string, price: number): Promise<string>
