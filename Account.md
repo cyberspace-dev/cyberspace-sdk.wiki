@@ -42,35 +42,25 @@ interface IProfile {
 
 class Account {
 
-    // Get ship by uuid and quadrant
     async getShip(uuid: string, quadrant: Quadrants): Promise<Ship>;
 
-    // Get planet by uuid and quadrant
     async getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>;
 
-    // Create a session with account service
     async signin(email: string, password: string);
 
-    // Search profile by uuid
     async search(uuid: string, name: string): Promise<IProfile>;
 
-    // Get your profile details
     async profile(): Promise<IProfile>;
 
-    // Update your profile details
     async update(email: string, name: string, role: number, twitter: string, selected: number, 
     password: string, newPassword?: string);
 
-    // Get a list of rankings
     async rankings(count: number, offset: number): Promise<Array<IProfile>>;
 
-    // Get information about objects under your control
     async objects(count?: number, offset?: number): Promise<Array<IObject>>;
 
-    // Create a new starter pack
     async assembly();
 
-    // Create an instance of account
     static async connect(): Promise<Account>;
 
 }
