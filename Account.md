@@ -97,7 +97,8 @@ profile(uuid: string)
 Returns the profile by owner’s uuid.
 ***
 ``` javascript
-update(email: string, name: string, role: number, twitter: string, selected: number, password: string, newPassword?: string)
+update(email: string, name: string, role: number, twitter: string, selected: number, 
+password: string, newPassword?: string)
 [INCORRECT_RECAPTCHA, INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
 USER_ALREADY_EXIST, USER_IN_PROGRESS]
 ```
