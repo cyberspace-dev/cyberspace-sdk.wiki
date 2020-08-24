@@ -17,7 +17,7 @@ _Gravity_
 Star attracts objects in space.
 
 > Affected: `Cargo | Ship`  
-> Formula: `Speed = 0.1 per second`
+> Formula: `Speed = 0.2 per second`
 
 _Burning Waves_ ([Watch](https://www.youtube.com/embed/mISLqgtTBs4))
 
