@@ -67,7 +67,6 @@ class Account {
 ```
 
 ### **Methods**
-***
 ``` javascript
 signin()
 [INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, CUSTOMER_NOT_ACTIVATED, 
