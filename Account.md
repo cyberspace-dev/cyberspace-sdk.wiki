@@ -10,13 +10,13 @@ enum Quadrants {
 }
 
 interface IObject {
-    uuid: string,
-    type: string,
-    parent: string,
-    quadrant: Quadrants,
+    uuid     : string,
+    type     : string,
+    parent   : string,
+    quadrant : Quadrants,
     body: {
-        view: string
-        vector: {
+        view   : string
+        vector : {
             x: number,
             y: number,
             a: number
@@ -25,12 +25,12 @@ interface IObject {
 }
 
 interface IProfile {
-    uuid: string,
-    email: string,
-    name: string,
-    avatar: string,
-    assembly: number,
-    isActive: boolean
+    uuid     : string,
+    email    : string,
+    name     : string,
+    avatar   : string,
+    assembly : number,
+    isActive : boolean
 }
 
 class Account {
