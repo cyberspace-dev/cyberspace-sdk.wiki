@@ -35,6 +35,12 @@ interface IProfile {
 
 class Account {
 
+    // Get ship by uuid and quadrant
+    async getShip(uuid: string, quadrant: Quadrants): Promise<Ship>;
+
+    // Get planet by uuid and quadrant
+    async getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>;
+
     // Create a session with account service
     async signin(email: string, password: string);
 
