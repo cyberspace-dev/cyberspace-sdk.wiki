@@ -70,7 +70,7 @@ enum CargoType {
     ARTIFACT = 'ARTIFACT'
 }
 
-export enum CommandType {
+enum CommandType {
     INFO = 'INFO',
     DEPOSIT = 'DEPOSIT',
     DEPOSIT_CLOSE = 'DEPOSIT_CLOSE',
