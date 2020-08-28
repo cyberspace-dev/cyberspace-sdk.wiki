@@ -7,7 +7,7 @@ Equipment can improve spacecraft characteristics. Each type of equipment feature
 ```typescript
 CargoType.HULL
 ```
-Corpus is the main carrier of the ship's skin, it has connectors for equipment
+Hull is the main carrier of the ship's skin, it has connectors for equipment
 
 | Quality  | Level | Durability | Defense |
 | - | - | - | - |
