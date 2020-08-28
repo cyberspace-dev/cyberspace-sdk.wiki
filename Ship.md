@@ -125,7 +125,7 @@ class Ship {
 
     async explore(): Promise<IShipDetails>;
 
-    async radar(): Promise<any>
+    async radar(): Promise<any>;
 
     async scan(uuid: string): Promise<any>;
 
