@@ -29,7 +29,7 @@ The planet generates +1 million population and produces minerals every 10 minute
 ``` typescript
 enum CargoType {
     MINERALS = 'MINERALS',
-    CORPUS = 'CORPUS',
+    HULL = 'HULL',
     ENGINE = 'ENGINE',
     TANK = 'TANK',
     RADAR = 'RADAR',
