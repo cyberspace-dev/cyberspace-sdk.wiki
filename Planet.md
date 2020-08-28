@@ -88,7 +88,7 @@ class Planet {
 explore(): Promise<IPlanetDetails>
 ```
 Method returns planet details.
-
+***
 ``` javascript
 make(type: CargoType, level: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_PAYLOAD, MINERALS_ARE_MISSING, NOT_ENOUGH_MINERALS]
