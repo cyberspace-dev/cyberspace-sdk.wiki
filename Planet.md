@@ -66,7 +66,7 @@ interface IPlanetDetails {
     nodes : Array<Ship | Cargo>
 }
 
-class Planet extends Base {
+class Planet {
 
     async explore(): Promise<IPlanetDetails>;
 
@@ -83,6 +83,11 @@ class Planet extends Base {
 ```
 
 ### **Methods**
+
+``` javascript
+explore(): Promise<IPlanetDetails>
+```
+Method returns planet details.
 
 ``` javascript
 make(type: CargoType, level: number): Promise<string>
