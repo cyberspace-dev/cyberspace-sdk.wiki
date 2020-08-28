@@ -123,6 +123,8 @@ interface IShipDetails {
 
 class Ship {
 
+    async explore(): Promise<IShipDetails>;
+
     async radar(): Promise<any>
 
     async scan(uuid: string): Promise<any>;
@@ -160,6 +162,10 @@ class Ship {
 ```
 
 ### **Methods**
+``` javascript
+explore(): Promise<IShipDetails>
+```
+Method returns ship details.
 ***
 ``` javascript
 radar(): Promise<any>
