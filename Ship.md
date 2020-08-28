@@ -164,6 +164,7 @@ class Ship {
 ### **Methods**
 ``` javascript
 explore(): Promise<IShipDetails>
+[ACCESS_DENIED]
 ```
 Method returns ship details.
 ***
