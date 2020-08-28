@@ -86,6 +86,7 @@ class Planet {
 
 ``` javascript
 explore(): Promise<IPlanetDetails>
+[ACCESS_DENIED]
 ```
 Method returns planet details.
 ***
