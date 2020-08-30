@@ -57,28 +57,28 @@ Attack a target with a selected weapon.
 
 ``` typescript
 enum CargoType {
-    MINERALS = 'MINERALS',
-    HULL = 'HULL',
-    ENGINE = 'ENGINE',
-    TANK = 'TANK',
-    RADAR = 'RADAR',
-    SCANNER = 'SCANNER',
-    DROID = 'DROID',
-    GRIPPER = 'GRIPPER',
+    MINERALS  = 'MINERALS',
+    HULL      = 'HULL',
+    ENGINE    = 'ENGINE',
+    TANK      = 'TANK',
+    RADAR     = 'RADAR',
+    SCANNER   = 'SCANNER',
+    DROID     = 'DROID',
+    GRIPPER   = 'GRIPPER',
     PROTECTOR = 'PROTECTOR',
-    WEAPON = 'WEAPON',
-    ARTIFACT = 'ARTIFACT'
+    WEAPON    = 'WEAPON',
+    ARTIFACT  = 'ARTIFACT'
 }
 
 enum CommandType {
-    INFO = 'INFO',
-    DEPOSIT = 'DEPOSIT',
+    INFO          = 'INFO',
+    DEPOSIT       = 'DEPOSIT',
     DEPOSIT_CLOSE = 'DEPOSIT_CLOSE',
-    CREDIT = 'CREDIT',
-    CREDIT_REPAY = 'CREDIT_REPAY',
-    GET_EMBRYO = 'GET_EMBRYO',
-    GET_VIRUS = 'GET_VIRUS',
-    COLONIZATION = 'COLONIZATION',
+    CREDIT        = 'CREDIT',
+    CREDIT_REPAY  = 'CREDIT_REPAY',
+    GET_EMBRYO    = 'GET_EMBRYO',
+    GET_VIRUS     = 'GET_VIRUS',
+    COLONIZATION  = 'COLONIZATION',
     EXTERMINATION = 'EXTERMINATION'
 }
 
