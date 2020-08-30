@@ -28,17 +28,17 @@ The planet generates +1 million population and produces minerals every 10 minute
 
 ``` typescript
 enum CargoType {
-    MINERALS = 'MINERALS',
-    HULL = 'HULL',
-    ENGINE = 'ENGINE',
-    TANK = 'TANK',
-    RADAR = 'RADAR',
-    SCANNER = 'SCANNER',
-    DROID = 'DROID',
-    GRIPPER = 'GRIPPER',
+    MINERALS  = 'MINERALS',
+    HULL      = 'HULL',
+    ENGINE    = 'ENGINE',
+    TANK      = 'TANK',
+    RADAR     = 'RADAR',
+    SCANNER   = 'SCANNER',
+    DROID     = 'DROID',
+    GRIPPER   = 'GRIPPER',
     PROTECTOR = 'PROTECTOR',
-    WEAPON = 'WEAPON',
-    ARTIFACT = 'ARTIFACT'
+    WEAPON    = 'WEAPON',
+    ARTIFACT  = 'ARTIFACT'
 }
 
 interface IDeal {
