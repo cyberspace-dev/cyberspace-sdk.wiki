@@ -56,7 +56,7 @@ class Account {
 
     async objects(count?: number, offset?: number): Promise<Array<IObject>>;
 
-    async assembly();
+    async assemble();
 
     async update(email: string, name: string, role: number, twitter: string, selected: number, 
     password: string, newPassword?: string);
