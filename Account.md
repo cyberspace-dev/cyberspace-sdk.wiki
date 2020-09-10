@@ -100,7 +100,7 @@ objects(count?: number, offset?: number): Array<IObject>
 Returns an array of your own objects.
 ***
 ``` javascript
-assembly()
+assemble()
 [USER_DOESNT_EXIST, INCORRECT_TIMERANGE]
 ```
 Builds a new ship as a starter pack.
