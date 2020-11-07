@@ -95,7 +95,7 @@ search(uuid: string, name: string)
 Returns a details by owner’s uuid or by name.
 ***
 ``` javascript
-profile(uuid: string)
+profile()
 [USER_DOESNT_EXIST]
 ```
 Returns the profile by owner’s uuid.
@@ -103,10 +103,22 @@ Returns the profile by owner’s uuid.
 ``` javascript
 update(email: string, name: string, role: number, twitter: string, selected: number, 
 password: string, newPassword?: string)
-[INCORRECT_RECAPTCHA, INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
+[INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
 USER_ALREADY_EXIST, USER_IN_PROGRESS]
 ```
 Updates user settings or changes password if newpassw? is specified.
+
+``` typescript
+[INCORRECT_EMAIL]
+// it means that email has incorrect format
+[INCORRECT_PASSWORD_FORMAT]
+// it means that password has incorrect format
+[USER_ALREADY_EXIST]
+// it means that a user with this email already exists
+[USER_IN_PROGRESS]
+// it means that the user creation process is not complete
+```
+
 ***
 ``` javascript
 objects(count?: number, offset?: number): Array<IObject>
