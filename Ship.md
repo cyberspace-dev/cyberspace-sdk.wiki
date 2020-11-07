@@ -10,13 +10,6 @@ A starship, starcraft or interstellar spacecraft is a theoretical spacecraft des
 
 ### **Abilities**
 
-_Move_ ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))  
-
-Ship moves between two points in space.
-
-> Affected: `Ship`  
-> Formula: `Speed = (Hull.TOTAL_HP - Hull.WEIGHT) / Hull.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
-
 _Escape_ ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
 
 Ship escapes from the planet into space.
@@ -205,7 +198,9 @@ Method initiates the procedure of landing on the <a href="planet">planet</a> or 
 move(x: number, y: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method initiates the process of moving the ship.
+Method initiates the process of moving the ship. ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))
+> Affected: `Ship`  
+> Formula: `Speed = (Hull.TOTAL_HP - Hull.WEIGHT) / Hull.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
 ***
 ``` javascript
 grab(uuid: string)
