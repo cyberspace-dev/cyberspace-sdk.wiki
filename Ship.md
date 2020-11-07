@@ -210,7 +210,7 @@ GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 Grab <a href="cargo">cargo</a> from the space.
 ``` typescript 
 [GRIPPER_DOESNT_EXIST]
-// it means that your [GRIPPER] is not euqiped,
+// it means that your [GRIPPER] is not euqipped,
 // please check 'body.gripper' slot in your ship
 ``` 
 ``` typescript 
