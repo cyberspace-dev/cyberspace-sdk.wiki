@@ -28,12 +28,6 @@ Drop cargo into the space.
 
 > Affected: `Ship`  
 
-_Grab_ ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
-
-Grab cargo from the space.
-
-> Affected: `Ship`  
-
 _Warp_ ([Watch](https://www.youtube.com/watch?v=qcMMSCskKZc))
 
 Warp to another star system.
@@ -218,7 +212,7 @@ grab(uuid: string)
 [ACCESS_DENIED, NOT_READY, NOT_CARGO, OUT_OF_RANGE, 
 GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 ```
-Grab <a href="cargo">cargo</a> from the space.
+Grab <a href="cargo">cargo</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
 ``` typescript 
 [NOT_READY]
 // it means that you should use grab only one time per 1000ms
