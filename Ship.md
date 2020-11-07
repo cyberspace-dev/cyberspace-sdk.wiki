@@ -175,6 +175,17 @@ scan(uuid: string): Promise<any>
 [ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Method returns full data about a space object if your <a href="equipment">scanner</a> is stronger than its <a href="equipment">protector</a> The distance depends on the power of <a href="equipment">radar</a>.
+``` typescript
+[NO_TARGET]
+// it means that you're trying to scan non-existent 
+// object in space
+[NO_RADAR]
+// it means that your [RADAR] is not equipped
+// please check 'body.radar' slot on your ship
+[LOCATION_SHOULD_BE_SYSTEM]
+// it means that you must be in space
+// if you want to scan something
+```
 ***
 ``` javascript
 equip(slot: string, uuid: string)
