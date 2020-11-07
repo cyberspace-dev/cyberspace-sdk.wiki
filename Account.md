@@ -71,6 +71,23 @@ class Account {
 signin()
 [INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, CUSTOMER_NOT_ACTIVATED, 
 INCORRECT_PASSWORD, INCORRECT_CUSTOMER]
+
+``` typescript
+[INCORRECT_EMAIL]
+// it means that email has incorrect format
+[INCORRECT_PASSWORD_FORMAT]
+// it means that password has incorrect format
+[CUSTOMER_NOT_ACTIVATED]
+// it means that your account is not activated yet
+// please check your email
+[INCORRECT_PASSWORD]
+// it means that you're trying to login with
+// incorrect password
+[INCORRECT_CUSTOMER]
+// it means that there is no account with this 
+// email address
+```
+
 ```
 Validates the user and upgrade connection.
 ***
