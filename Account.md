@@ -132,7 +132,7 @@ assemble()
 ```
 Builds a new ship as a starter pack.
 
-`` typescript
+``` typescript
 [INCORRECT_TIMERANGE]
 // it means that 6 hours have not passed since the last call
 ```
