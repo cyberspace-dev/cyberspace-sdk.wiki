@@ -207,8 +207,8 @@ grab(uuid: string)
 [ACCESS_DENIED, NOT_READY, NOT_CARGO, OUT_OF_RANGE, 
 GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 ```
-Grab <a href="cargo">cargo</a> from the space.
-[NOT_ENOUGH_POWER] - it means that your [GRIPPER] equipment must have a [traction] modifier greater than the size of the Cargo you want to grab
+Grab <a href="cargo">cargo</a> from the space.<br />
+[NOT_ENOUGH_POWER] - it means that your [GRIPPER] equipment must have a [traction] modifier greater than the size of the <a href="cargo">cargo</a> you want to grab
 ***
 ``` javascript
 drop(uuid: string)
