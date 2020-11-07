@@ -96,14 +96,14 @@ Returns a details by owner’s uuid or by name.
 ***
 ``` javascript
 profile()
-[USER_DOESNT_EXIST]
+[ACCESS_DENIED, USER_DOESNT_EXIST]
 ```
 Returns the profile by owner’s uuid.
 ***
 ``` javascript
 update(email: string, name: string, role: number, twitter: string, selected: number, 
 password: string, newPassword?: string)
-[INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
+[ACCESS_DENIED, INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
 USER_ALREADY_EXIST, USER_IN_PROGRESS]
 ```
 Updates user settings or changes password if newpassw? is specified.
@@ -122,15 +122,20 @@ Updates user settings or changes password if newpassw? is specified.
 ***
 ``` javascript
 objects(count?: number, offset?: number): Array<IObject>
-[USER_DOESNT_EXIST]
+[ACCESS_DENIED, USER_DOESNT_EXIST]
 ```
 Returns an array of your own objects.
 ***
 ``` javascript
 assemble()
-[USER_DOESNT_EXIST, INCORRECT_TIMERANGE]
+[ACCESS_DENIED, USER_DOESNT_EXIST, INCORRECT_TIMERANGE]
 ```
 Builds a new ship as a starter pack.
+
+`` typescript
+[INCORRECT_TIMERANGE]
+// it means that 6 hours have not passed since the last call
+```
 ***
 ``` javascript
 connect(): Promise<Account>
