@@ -209,6 +209,10 @@ GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 ```
 Grab <a href="cargo">cargo</a> from the space.
 ``` typescript 
+[NOT_READY]
+// it means that you should use grab only one time per 1000ms
+[NOT_CARGO]
+// it means that the uuid is not a Cargo
 [OUT_OF_RANGE]
 // it means that the distance between your ship and the cargo 
 // must be less than 100
