@@ -220,8 +220,8 @@ Grab <a href="cargo">cargo</a> from the space.
 // it means that your [GRIPPER] is not euqipped,
 // please check 'body.gripper' slot on your ship
 [NOT_ENOUGH_POWER]
-// it means that your [GRIPPER] equipment must have a [traction] modifier 
-// greater than the size of the cargo you want to grab
+// it means that your [GRIPPER] equipment must have a [traction]
+// modifier greater than the size of the cargo you want to grab
 ``` 
 ***
 ``` javascript
