@@ -186,7 +186,7 @@ equip(slot: string, uuid: string)
 [ACCESS_DENIED, CANT_EQUIP]
 ```
 Method equips specified <a href="equipment">equipment</a> to specified slot.
-> This method doesn't work for [<a href="equipment">HULL</a>] equipment, to change [<a href="equipment">HULL</a>] equipment, you should use the corresponding service in the Scientific Station.
+> This method doesn't work for [<a href="equipment">HULL</a>] equipment, to change [<a href="equipment">HULL</a>] equipment you should use the corresponding service in the Scientific Station.
 ``` typescript
 [CANT_EQUIP]
 // it means you're sending the wrong slot name or the cargo with the specified id does not exist
@@ -207,7 +207,13 @@ Method dismantles a specified slot.
 landing(uuid: string)
 [ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method initiates the procedure of landing on the <a href="planet">planet</a> or <a href="station">station</a>. Distance between the ship and a target should be less than 50.
+Method initiates the procedure of landing on the <a href="planet">planet</a> or <a href="station">station</a>. 
+``` typescript
+[CANT_LANDING]
+// it means that the distance between the ship and a target should be less than 50.
+[LOCATION_SHOULD_BE_SYSTEM]
+// it means that you should use this method only in space
+```
 ***
 ``` javascript
 move(x: number, y: number)
@@ -216,6 +222,10 @@ move(x: number, y: number)
 Method initiates the process of moving the ship. ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))
 > Affected: `Ship`  
 > Formula: `Speed = (Hull.TOTAL_HP - Hull.WEIGHT) / Hull.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
+``` typescript
+[LOCATION_SHOULD_BE_SYSTEM]
+// it means that you should use this method only in space
+```
 ***
 ``` javascript
 grab(uuid: string)
