@@ -8,32 +8,6 @@ A starship, starcraft or interstellar spacecraft is a theoretical spacecraft des
 * [X] Moving / Movable
 * [ ] Place for landing
 
-### **Abilities**
-
-_Escape_ ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
-
-Ship escapes from the planet into space.
-
-> Affected: `Ship`  
-
-_Landing_ ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs))
-
-Ship enters the atmosphere of the planet.
-
-> Affected: `Ship`  
-
-_Drop_ ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
-
-Drop cargo into the space.
-
-> Affected: `Ship`  
-
-_Attack_ ([Watch](https://www.youtube.com/watch?v=XdKpRDNGOT8))
-
-Attack a target with a selected weapon.
-
-> Affected: `Ship`  
-
 ### **Types**
 
 ``` typescript
@@ -240,7 +214,7 @@ Grab <a href="cargo">cargo</a> from the space. ([Watch](https://www.youtube.com/
 drop(uuid: string)
 [ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Drop <a href="cargo">cargo</a> from the ship.
+Drop <a href="cargo">cargo</a> from the ship. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
 ``` typescript
 [CANT_DROP]
 // You can't drop a cargo because it's currently equipped, please unequip and try again
@@ -277,14 +251,14 @@ console.log(sector);
 attack(uuid: string, weapons: Array<number>): Promise<Array<{status: boolean, reason: string}>>
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, ZERO_WEAPONS]
 ```
-Attack the target with specified <a href="equipment">weapons</a>.
+Attack the target with specified <a href="equipment">weapons</a>. ([Watch](https://www.youtube.com/watch?v=XdKpRDNGOT8))
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
 [ZERO_WEAPONS]
 // You're sending incorrect array of weapons
 ```
-> Why array of weapons is incorrect ? <br> You should send slot indexes -> weapon[index], for example: [1,2,3] - if you want to use slots weapon1, weapon2, weapon3 <br> If you want attack with single weapon please send array with only one index, for example: [1] or [3]
+> Why array of weapons is incorrect ? <br> You should send slot indexes -> weapon[index], for example: [1,2,3] - if you want to use slots weapon1, weapon2, weapon3. If you want attack with single weapon please send array with only one index, for example: [1] or [3].
 
 > Which reasons can be returned from the method if status is false ? <br> All of internal statuses described below.
 
@@ -294,7 +268,7 @@ Attack the target with specified <a href="equipment">weapons</a>.
 [TARGET_DOESNT_EXIST]
 // You're sending incorrect uuid of the target
 [NOT_ALLOWED]
-// You're trying to attack target in protected system (GREEN), you can attack only in red system
+// You're trying to attack target in protected system (GREEN), you can use method only in (RED) system
 [OUT_OF_RANGE]
 // Distance between your ship and target should be less then [distance] modifier of your [WEAPON]
 ```
@@ -303,7 +277,12 @@ Attack the target with specified <a href="equipment">weapons</a>.
 escape()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
-Escape from the current <a href="planet">planet</a>.
+Escape from the current <a href="planet">planet</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs))
+([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
+``` typescript
+[LOCATION_SHOULD_BE_PLANET]
+// You should use this method only on planet or station
+```
 ***
 ``` javascript
 fuel()
