@@ -150,7 +150,7 @@ equip(slot: string, uuid: string)
 [ACCESS_DENIED, CANT_EQUIP]
 ```
 Method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
-> This method doesn't work for [<a href="equipment">HULL</a>] equipment, to change [<a href="equipment">HULL</a>] equipment you should use the corresponding service in the Scientific Station.
+> This method doesn't work for [<a href="equipment">HULL</a>] equipment, to change [<a href="equipment">HULL</a>] equipment you should use the corresponding service in the <a href="station">SCIENTIFIC STATION</a>.
 ``` typescript
 [CANT_EQUIP]
 // You're sending the wrong slot name or the cargo with the specified uuid does not exist
@@ -329,7 +329,7 @@ transfer(uuid: string, type: string)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, 
 CARGO_DOESNT_EXIST, CURRENTLY_EQUIPPED]
 ```
-Transfer <a href="cargo">CARGO</a> from your ship to the <a href="planet">PLANET</a> you own.
+Transfer <a href="cargo">CARGO</a> from your <a href="ship">SHIP</a> to the <a href="planet">PLANET</a> you own.
 ***
 ``` javascript
 apply(type: CommandType, payload?: any)
