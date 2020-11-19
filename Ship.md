@@ -153,7 +153,7 @@ Method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
 > This method doesn't work for [<a href="equipment">HULL</a>] equipment, to change [<a href="equipment">HULL</a>] equipment you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>.
 ``` typescript
 [CANT_EQUIP]
-// You're sending the wrong slot name or the cargo with the specified uuid does not exist
+// You're sending incorrect slot or the CARGO with the specified uuid does not exist
 ```
 ***
 ``` javascript
@@ -164,7 +164,7 @@ Method dismantles a specified slot.
 > This method doesn't work for [<a href="equipment">HULL</a>], to change [<a href="equipment">HULL</a>] you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>. 
 ``` typescript
 [CANT_UNEQUIP]
-// You're sending the wrong slot name
+// You're sending incorrect slot
 ```
 ***
 ``` javascript
@@ -174,7 +174,7 @@ landing(uuid: string)
 Method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="stations">STATION</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
 ``` typescript
 [CANT_LANDING]
-// The distance between the ship and a target should be less than 50.
+// The distance between the SHIP and a target should be less than 50.
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
 ```
@@ -201,13 +201,13 @@ Grab <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/
 [NOT_READY]
 // You should use grab only one time per 1000ms
 [NOT_CARGO]
-// The uuid is not a Cargo
+// The uuid is not a CARGO
 [OUT_OF_RANGE]
-// The distance between your ship and the cargo must be less than 100
+// The distance between your SHIP and the CARGO must be less than 100
 [GRIPPER_DOESNT_EXIST]
-// Your [GRIPPER] is not equipped, please check 'body.gripper' slot on your ship
+// Your [GRIPPER] is not equipped, please check 'body.gripper' slot on your SHIP
 [NOT_ENOUGH_POWER]
-// Your [GRIPPER] equipment must have a [traction] modifier greater than the size of the cargo
+// Your [GRIPPER] equipment must have a [traction] modifier greater than the size of the CARGO
 ``` 
 ***
 ``` javascript
@@ -217,7 +217,7 @@ drop(uuid: string)
 Drop <a href="cargo">CARGO</a> from the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
 ``` typescript
 [CANT_DROP]
-// You can't drop a cargo because it's currently equipped, please unequip and try again
+// You can't drop a CARGO because it's currently equipped, please unequip and try again
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
 ```
@@ -256,7 +256,7 @@ Attack the target with specified <a href="equipment">WEAPON</a>. ([Watch](https:
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
 [ZERO_WEAPONS]
-// You're sending incorrect array of weapons
+// You're sending incorrect array of WEAPONS
 ```
 > Why array of weapons is incorrect ? <br> You should send slot indexes -> weapon[index], for example: [1,2,3] - if you want to use slots weapon1, weapon2, weapon3. If you want attack with single weapon please send array with only one index, for example: [1] or [3].
 
@@ -264,13 +264,13 @@ Attack the target with specified <a href="equipment">WEAPON</a>. ([Watch](https:
 
 ``` typescript
 [NOT_READY]
-// You can use this weapon only once per period of time, see [countdown] modifier of your [WEAPON]
+// You can use this [WEAPON] only once per period of time, see [countdown] modifier of your [WEAPON]
 [TARGET_DOESNT_EXIST]
 // You're sending incorrect uuid of the target
 [NOT_ALLOWED]
 // You're trying to attack target in protected system (GREEN), you can use method only in (RED) system
 [OUT_OF_RANGE]
-// Distance between your ship and target should be less then [distance] modifier of your [WEAPON]
+// Distance between your [SHIP] and target should be less then [distance] modifier of your [WEAPON]
 ```
 ***
 ``` javascript
@@ -280,7 +280,7 @@ escape()
 Escape from the current <a href="planet">PLANET</a> or <a href="planet">STATION</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
-// You should use this method only on PLANET or STATION
+// You should use this method only on [PLANET] or [STATION]
 ```
 ***
 ``` javascript
@@ -291,13 +291,13 @@ NO_TANK, NOT_ENOUGH_MONEY]
 Fill a full <a href="equipment">TANK</a>. Method consumes 10 in-game coins for each unit of volume.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
-// You should use this method only on PLANET or STATION
+// You should use this method only on [PLANET] or [STATION]
 [PLANET_IS_UNINHABITED]
-// You're trying to fill-up on uninhabited PLANET
+// You're trying to fill-up on uninhabited [PLANET]
 [NO_TANK]
-// Your [TANK] equipment doesn't exist, please check 'body.tank' slot on your SHIP
+// Your [TANK] equipment doesn't exist, please check 'body.tank' slot on your [SHIP]
 [NOT_ENOUGH_MONEY]
-// Your SHIP doesn't have enough in-game coins on the balance
+// Your [SHIP] doesn't have enough in-game coins on the balance
 ```
 ***
 ``` javascript
@@ -308,13 +308,13 @@ NO_HULL, NOT_ENOUGH_MONEY]
 Repair the <a href="equipment">HULL</a>. Method consumes 1 in-game coin for each missing point.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
-// You should use this method only on PLANET or STATION
+// You should use this method only on [PLANET] or [STATION]
 [PLANET_IS_UNINHABITED]
-// You're trying to fill-up on uninhabited PLANET
+// You're trying to fill-up on uninhabited [PLANET]
 [NO_HULL]
-// Your [HULL] equipment doesn't exist, please check 'body.tank' slot on your SHIP
+// Your [HULL] equipment doesn't exist, please check 'body.tank' slot on your [SHIP]
 [NOT_ENOUGH_MONEY]
-// Your SHIP doesn't have enough in-game coins on the balance
+// Your [SHIP] doesn't have enough in-game coins on the balance
 ```
 ***
 ``` javascript
