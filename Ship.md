@@ -161,7 +161,7 @@ Method returns simple data (only necessary data, if you want to see full details
 ``` typescript
 [NO_RADAR]
 ```
-it means that your [RADAR] is not equipped please check 'body.radar' slot on your ship
+ > Your [RADAR] is not equipped please check 'body.radar' slot on your ship
 ***
 ``` javascript
 scan(uuid: string): Promise<any>
