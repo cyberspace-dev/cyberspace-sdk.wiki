@@ -288,7 +288,7 @@ fuel()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_TANK, NOT_ENOUGH_MONEY]
 ```
-Fill a full <a href="equipment">TANK</a>. Method consumes 10 credits for each unit of volume.
+Fill a full <a href="equipment">TANK</a>. Method consumes 10 in-game coins for each unit of volume.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on planet or station
@@ -297,7 +297,7 @@ Fill a full <a href="equipment">TANK</a>. Method consumes 10 credits for each un
 [NO_TANK]
 // Your [TANK] equipment doesn't exist, please check 'body.tank' slot on your ship
 [NOT_ENOUGH_MONEY]
-// Your ship doesn't have enough money on the balance
+// Your ship doesn't have enough in-game coins on the balance
 ```
 ***
 ``` javascript
@@ -305,7 +305,7 @@ repair()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_HULL, NOT_ENOUGH_MONEY]
 ```
-Repair the <a href="equipment">HULL</a>. Method consumes 1 credit for each missing point.
+Repair the <a href="equipment">HULL</a>. Method consumes 1 in-game coin for each missing point.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on planet or station
@@ -314,7 +314,7 @@ Repair the <a href="equipment">HULL</a>. Method consumes 1 credit for each missi
 [NO_HULL]
 // Your [HULL] equipment doesn't exist, please check 'body.tank' slot on your ship
 [NOT_ENOUGH_MONEY]
-// Your ship doesn't have enough money on the balance
+// Your ship doesn't have enough in-game coins on the balance
 ```
 ***
 ``` javascript
@@ -322,14 +322,14 @@ accept(uuid: string, count?: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
 ```
-Accept the deal on a <a href="planet">planet</a>, if you want to buy/sell <a href="minerals">MINERALS</a>, you can specify their quantity.
+Accept the deal on a <a href="planet">PLANET</a>, if you want to buy/sell <a href="minerals">MINERALS</a>, you can specify their quantity.
 ***
 ``` javascript
 transfer(uuid: string, type: string)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, INCORRECT_OWNERSHIP, 
 CARGO_DOESNT_EXIST, CURRENTLY_EQUIPPED]
 ```
-Transfer <a href="cargo">cargo</a> from your ship to the <a href="planet">planet</a> you own.
+Transfer <a href="cargo">CARGO</a> from your ship to the <a href="planet">PLANET</a> you own.
 ***
 ``` javascript
 apply(type: CommandType, payload?: any)
