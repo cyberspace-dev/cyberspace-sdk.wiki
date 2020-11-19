@@ -159,7 +159,8 @@ radar(): Promise<any>
 ```
 Method returns simple data (only necessary data, if you want to see full details, pls see .scan) about space objects near you.
 ``` typescript
-[NO_RADAR] // Your [RADAR] is not equipped please check 'body.radar' slot on your ship
+[NO_RADAR] 
+// Your [RADAR] is not equipped please check 'body.radar' slot on your ship
 ```
 ***
 ``` javascript
@@ -169,16 +170,12 @@ scan(uuid: string): Promise<any>
 Method returns full data about a space object if your <a href="equipment">scanner</a> is stronger than its <a href="equipment">protector</a> The distance depends on the power of <a href="equipment">radar</a>.
 ``` typescript
 [NO_TARGET]
-```
- > You're trying to scan non-existent object in space
-``` typescript
+// You're trying to scan non-existent object in space
 [NO_RADAR]
-```
- > Your [RADAR] is not equipped please check 'body.radar' slot on your ship
-``` typescript
+// Your [RADAR] is not equipped please check 'body.radar' slot on your ship
 [LOCATION_SHOULD_BE_SYSTEM]
+// You must be in space if you want to scan something
 ```
- > You must be in space if you want to scan something
 ***
 ``` javascript
 equip(slot: string, uuid: string)
