@@ -150,7 +150,7 @@ equip(slot: string, uuid: string)
 [ACCESS_DENIED, CANT_EQUIP]
 ```
 Method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
-> This method doesn't work for [<a href="equipment">HULL</a>] equipment, to change [<a href="equipment">HULL</a>] equipment you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>.
+> This method doesn't work for <a href="equipment">HULL</a> equipment, to change <a href="equipment">HULL</a> equipment you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>.
 ``` typescript
 [CANT_EQUIP]
 // You're sending incorrect slot or the [CARGO] with the specified uuid does not exist
