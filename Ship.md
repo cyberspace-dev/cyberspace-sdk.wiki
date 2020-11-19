@@ -119,7 +119,7 @@ class Ship {
 explore(): Promise<IShipDetails>
 [ACCESS_DENIED]
 ```
-Method returns ship details.
+Method returns <a href="ship">SHIP</a> details.
 ***
 ``` javascript
 radar(): Promise<any>
@@ -128,7 +128,7 @@ radar(): Promise<any>
 Method returns simple data (only necessary data, if you want to see full details, pls see .scan) about space objects near you.
 ``` typescript
 [NO_RADAR] 
-// Your [RADAR] is not equipped, please check 'body.radar' slot on your ship
+// Your [RADAR] is not equipped, please check 'body.radar' slot on your SHIP
 ```
 ***
 ``` javascript
@@ -140,7 +140,7 @@ Method returns full data about a space object if your <a href="equipment">SCANNE
 [NO_TARGET]
 // You're trying to scan non-existent object in space
 [NO_RADAR]
-// Your [RADAR] is not equipped, please check 'body.radar' slot on your ship
+// Your [RADAR] is not equipped, please check 'body.radar' slot on your SHIP
 [LOCATION_SHOULD_BE_SYSTEM]
 // You must be in space if you want to scan something
 ```
@@ -161,7 +161,7 @@ unequip(slot: string)
 [ACCESS_DENIED, CANT_UNEQUIP]
 ```
 Method dismantles a specified slot. 
-> This method doesn't work for [<a href="equipment">HULL</a>], to change [<a href="equipment">HULL</a>] you should use the corresponding service in the Scientific Station. 
+> This method doesn't work for [<a href="equipment">HULL</a>], to change [<a href="equipment">HULL</a>] you should use the corresponding service in the <a href="station">SCIENTIFIC STATION</a>. 
 ``` typescript
 [CANT_UNEQUIP]
 // You're sending the wrong slot name
@@ -183,7 +183,7 @@ Method initiates the procedure of landing on the <a href="planet">PLANET</a> or 
 move(x: number, y: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method initiates the process of moving the ship. ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))
+Method initiates the process of moving the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))
 > Affected: `Ship`  
 > Formula: `Speed = (Hull.TOTAL_HP - Hull.WEIGHT) / Hull.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
 ``` typescript
@@ -214,7 +214,7 @@ Grab <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/
 drop(uuid: string)
 [ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Drop <a href="cargo">CARGO</a> from the ship. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
+Drop <a href="cargo">CARGO</a> from the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
 ``` typescript
 [CANT_DROP]
 // You can't drop a cargo because it's currently equipped, please unequip and try again
