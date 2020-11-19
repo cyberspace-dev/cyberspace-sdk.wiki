@@ -128,7 +128,7 @@ radar(): Promise<any>
 Method returns simple data (only necessary data, if you want to see full details, pls see .scan) about space objects near you.
 ``` typescript
 [NO_RADAR] 
-// Your [RADAR] is not equipped, please check 'body.radar' slot on your SHIP
+// Your [RADAR] is not equipped, please check 'body.radar' slot on your [SHIP]
 ```
 ***
 ``` javascript
@@ -140,7 +140,7 @@ Method returns full data about a space object if your <a href="equipment">SCANNE
 [NO_TARGET]
 // You're trying to scan non-existent object in space
 [NO_RADAR]
-// Your [RADAR] is not equipped, please check 'body.radar' slot on your SHIP
+// Your [RADAR] is not equipped, please check 'body.radar' slot on your [SHIP]
 [LOCATION_SHOULD_BE_SYSTEM]
 // You must be in space if you want to scan something
 ```
@@ -153,7 +153,7 @@ Method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
 > This method doesn't work for [<a href="equipment">HULL</a>] equipment, to change [<a href="equipment">HULL</a>] equipment you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>.
 ``` typescript
 [CANT_EQUIP]
-// You're sending incorrect slot or the CARGO with the specified uuid does not exist
+// You're sending incorrect slot or the [CARGO] with the specified uuid does not exist
 ```
 ***
 ``` javascript
@@ -161,7 +161,7 @@ unequip(slot: string)
 [ACCESS_DENIED, CANT_UNEQUIP]
 ```
 Method dismantles a specified slot. 
-> This method doesn't work for [<a href="equipment">HULL</a>], to change [<a href="equipment">HULL</a>] you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>. 
+> This method doesn't work for <a href="equipment">HULL</a>, to change <a href="equipment">HULL</a> you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>. 
 ``` typescript
 [CANT_UNEQUIP]
 // You're sending incorrect slot
@@ -174,7 +174,7 @@ landing(uuid: string)
 Method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="stations">STATION</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
 ``` typescript
 [CANT_LANDING]
-// The distance between the SHIP and a target should be less than 50.
+// The distance between the [SHIP] and a target should be less than 50.
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
 ```
@@ -201,13 +201,13 @@ Grab <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/
 [NOT_READY]
 // You should use grab only one time per 1000ms
 [NOT_CARGO]
-// The uuid is not a CARGO
+// The uuid is not a [CARGO]
 [OUT_OF_RANGE]
-// The distance between your SHIP and the CARGO must be less than 100
+// The distance between your [SHIP] and the [CARGO] must be less than 100
 [GRIPPER_DOESNT_EXIST]
-// Your [GRIPPER] is not equipped, please check 'body.gripper' slot on your SHIP
+// Your [GRIPPER] is not equipped, please check 'body.gripper' slot on your [SHIP]
 [NOT_ENOUGH_POWER]
-// Your [GRIPPER] equipment must have a [traction] modifier greater than the size of the CARGO
+// Your [GRIPPER] equipment must have a [traction] modifier greater than the size of the [CARGO]
 ``` 
 ***
 ``` javascript
@@ -217,7 +217,7 @@ drop(uuid: string)
 Drop <a href="cargo">CARGO</a> from the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
 ``` typescript
 [CANT_DROP]
-// You can't drop a CARGO because it's currently equipped, please unequip and try again
+// You can't drop a [CARGO] because it's currently equipped, please unequip and try again
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
 ```
@@ -232,7 +232,7 @@ Warp to another star <a href="system">SYSTEM</a>. ([Watch](https://www.youtube.c
 [INCORRECT_DATA]
 // You're trying to warp to non-existent start
 [ENGINE_NOT_EXIST]
-// Your [ENGINE] is not equipped, please check 'body.engine' slot on your SHIP
+// Your [ENGINE] is not equipped, please check 'body.engine' slot on your [SHIP]
 [NOT_ENOUGH_POWER]
 // Your [ENGINE] equipment must have a [warp] modifier greater than the distance between stars
 [INCORRECT_POSITION]
@@ -256,7 +256,7 @@ Attack the target with specified <a href="equipment">WEAPON</a>. ([Watch](https:
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
 [ZERO_WEAPONS]
-// You're sending incorrect array of WEAPONS
+// You're sending incorrect array of [WEAPONS]
 ```
 > Why array of weapons is incorrect ? <br> You should send slot indexes -> weapon[index], for example: [1,2,3] - if you want to use slots weapon1, weapon2, weapon3. If you want attack with single weapon please send array with only one index, for example: [1] or [3].
 
