@@ -288,7 +288,7 @@ fuel()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_TANK, NOT_ENOUGH_MONEY]
 ```
-Fill a full <a href="equipment">TANK</a>. Consume 10 credits for each unit of volume.
+Fill a full <a href="equipment">TANK</a>. Method consumes 10 credits for each unit of volume.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on planet or station
@@ -305,7 +305,7 @@ repair()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_HULL, NOT_ENOUGH_MONEY]
 ```
-Repair the <a href="equipment">HULL</a>. Consumes 1 credit for each missing point.
+Repair the <a href="equipment">HULL</a>. Method consumes 1 credit for each missing point.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on planet or station
@@ -322,7 +322,7 @@ accept(uuid: string, count?: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
 ```
-Accept the deal on a <a href="planet">planet</a>, if you want to buy/sell <a href="minerals">minerals</a>, you can specify their quantity.
+Accept the deal on a <a href="planet">planet</a>, if you want to buy/sell <a href="minerals">MINERALS</a>, you can specify their quantity.
 ***
 ``` javascript
 transfer(uuid: string, type: string)
