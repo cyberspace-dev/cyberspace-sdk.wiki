@@ -135,7 +135,7 @@ Method returns simple data (only necessary data, if you want to see full details
 scan(uuid: string): Promise<any>
 [ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method returns full data about a space object if your <a href="equipment">SCANNER</a> is stronger than its <a href="equipment">PROTECTOR</a> The distance depends on the power of <a href="equipment">RADAR</a>.
+Method returns full data about a space object if your <a href="equipment">SCANNER</a> is stronger than its <a href="equipment">PROTECTOR</a>. The distance depends on the power of <a href="equipment">RADAR</a>.
 ``` typescript
 [NO_TARGET]
 // You're trying to scan non-existent object in space
