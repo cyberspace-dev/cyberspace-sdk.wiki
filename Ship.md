@@ -171,7 +171,7 @@ Method dismantles a specified slot.
 landing(uuid: string)
 [ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method initiates the procedure of landing on the <a href="planet">planet</a> or <a href="station">station</a>. 
+Method initiates the procedure of landing on the <a href="planet">planet</a> or <a href="station">station</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
 ``` typescript
 [CANT_LANDING]
 // The distance between the ship and a target should be less than 50.
@@ -277,8 +277,7 @@ Attack the target with specified <a href="equipment">weapons</a>. ([Watch](https
 escape()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
-Escape from the current <a href="planet">planet</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs))
-([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
+Escape from the current <a href="planet">planet</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on planet or station
