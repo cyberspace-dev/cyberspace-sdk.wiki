@@ -135,7 +135,7 @@ Method returns simple data (only necessary data, if you want to see full details
 scan(uuid: string): Promise<any>
 [ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method returns full data about a space object if your <a href="equipment">scanner</a> is stronger than its <a href="equipment">protector</a> The distance depends on the power of <a href="equipment">radar</a>.
+Method returns full data about a space object if your <a href="equipment">SCANNER</a> is stronger than its <a href="equipment">PROTECTOR</a> The distance depends on the power of <a href="equipment">RADAR</a>.
 ``` typescript
 [NO_TARGET]
 // You're trying to scan non-existent object in space
@@ -149,7 +149,7 @@ Method returns full data about a space object if your <a href="equipment">scanne
 equip(slot: string, uuid: string)
 [ACCESS_DENIED, CANT_EQUIP]
 ```
-Method equips specified <a href="equipment">equipment</a> to specified slot.
+Method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
 > This method doesn't work for [<a href="equipment">HULL</a>] equipment, to change [<a href="equipment">HULL</a>] equipment you should use the corresponding service in the Scientific Station.
 ``` typescript
 [CANT_EQUIP]
@@ -171,7 +171,7 @@ Method dismantles a specified slot.
 landing(uuid: string)
 [ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method initiates the procedure of landing on the <a href="planet">planet</a> or <a href="station">station</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
+Method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="station">STATION</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
 ``` typescript
 [CANT_LANDING]
 // The distance between the ship and a target should be less than 50.
@@ -196,7 +196,7 @@ grab(uuid: string)
 [ACCESS_DENIED, NOT_READY, NOT_CARGO, OUT_OF_RANGE, 
 GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 ```
-Grab <a href="cargo">cargo</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
+Grab <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
 ``` typescript 
 [NOT_READY]
 // You should use grab only one time per 1000ms
@@ -214,7 +214,7 @@ Grab <a href="cargo">cargo</a> from the space. ([Watch](https://www.youtube.com/
 drop(uuid: string)
 [ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Drop <a href="cargo">cargo</a> from the ship. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
+Drop <a href="cargo">CARGO</a> from the ship. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
 ``` typescript
 [CANT_DROP]
 // You can't drop a cargo because it's currently equipped, please unequip and try again
@@ -227,7 +227,7 @@ warp(uuid: string)
 [ACCESS_DENIED, INCORRECT_DATA, ENGINE_NOT_EXIST, NOT_ENOUGH_POWER,
 INCORRECT_POSITION, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Warp to another star <a href="system">system</a>. ([Watch](https://www.youtube.com/watch?v=qcMMSCskKZc))
+Warp to another star <a href="system">SYSTEM</a>. ([Watch](https://www.youtube.com/watch?v=qcMMSCskKZc))
 ``` typescript
 [INCORRECT_DATA]
 // You're trying to warp to non-existent start
@@ -251,7 +251,7 @@ console.log(sector);
 attack(uuid: string, weapons: Array<number>): Promise<Array<{status: boolean, reason: string}>>
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, ZERO_WEAPONS]
 ```
-Attack the target with specified <a href="equipment">weapons</a>. ([Watch](https://www.youtube.com/watch?v=XdKpRDNGOT8))
+Attack the target with specified <a href="equipment">WEAPON</a>. ([Watch](https://www.youtube.com/watch?v=XdKpRDNGOT8))
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
@@ -277,7 +277,7 @@ Attack the target with specified <a href="equipment">weapons</a>. ([Watch](https
 escape()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
-Escape from the current <a href="planet">planet</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
+Escape from the current <a href="planet">PLANET</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on planet or station
