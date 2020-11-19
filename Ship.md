@@ -171,7 +171,7 @@ Method dismantles a specified slot.
 landing(uuid: string)
 [ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="station">STATION</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
+Method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="stations">STATION</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
 ``` typescript
 [CANT_LANDING]
 // The distance between the ship and a target should be less than 50.
@@ -232,7 +232,7 @@ Warp to another star <a href="system">SYSTEM</a>. ([Watch](https://www.youtube.c
 [INCORRECT_DATA]
 // You're trying to warp to non-existent start
 [ENGINE_NOT_EXIST]
-// Your [ENGINE] is not equipped, please check 'body.engine' slot on your ship
+// Your [ENGINE] is not equipped, please check 'body.engine' slot on your SHIP
 [NOT_ENOUGH_POWER]
 // Your [ENGINE] equipment must have a [warp] modifier greater than the distance between stars
 [INCORRECT_POSITION]
@@ -277,10 +277,10 @@ Attack the target with specified <a href="equipment">WEAPON</a>. ([Watch](https:
 escape()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
-Escape from the current <a href="planet">PLANET</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
+Escape from the current <a href="planet">PLANET</a> or <a href="planet">STATION</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
-// You should use this method only on planet or station
+// You should use this method only on PLANET or STATION
 ```
 ***
 ``` javascript
@@ -291,13 +291,13 @@ NO_TANK, NOT_ENOUGH_MONEY]
 Fill a full <a href="equipment">TANK</a>. Method consumes 10 in-game coins for each unit of volume.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
-// You should use this method only on planet or station
+// You should use this method only on PLANET or STATION
 [PLANET_IS_UNINHABITED]
-// You're trying to fill-up on uninhabited planet
+// You're trying to fill-up on uninhabited PLANET
 [NO_TANK]
-// Your [TANK] equipment doesn't exist, please check 'body.tank' slot on your ship
+// Your [TANK] equipment doesn't exist, please check 'body.tank' slot on your SHIP
 [NOT_ENOUGH_MONEY]
-// Your ship doesn't have enough in-game coins on the balance
+// Your SHIP doesn't have enough in-game coins on the balance
 ```
 ***
 ``` javascript
@@ -308,13 +308,13 @@ NO_HULL, NOT_ENOUGH_MONEY]
 Repair the <a href="equipment">HULL</a>. Method consumes 1 in-game coin for each missing point.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
-// You should use this method only on planet or station
+// You should use this method only on PLANET or STATION
 [PLANET_IS_UNINHABITED]
-// You're trying to fill-up on uninhabited planet
+// You're trying to fill-up on uninhabited PLANET
 [NO_HULL]
-// Your [HULL] equipment doesn't exist, please check 'body.tank' slot on your ship
+// Your [HULL] equipment doesn't exist, please check 'body.tank' slot on your SHIP
 [NOT_ENOUGH_MONEY]
-// Your ship doesn't have enough in-game coins on the balance
+// Your SHIP doesn't have enough in-game coins on the balance
 ```
 ***
 ``` javascript
