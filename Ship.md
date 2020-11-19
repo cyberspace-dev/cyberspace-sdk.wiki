@@ -284,14 +284,9 @@ Attack the target with specified <a href="equipment">weapons</a>.
 [ZERO_WEAPONS]
 // You're sending incorrect array of weapons
 ```
-> Why array of weapons is incorrect ?
+> Why array of weapons is incorrect ? <br> You should send slot indexes -> weapon[index], for example: [1,2,3] - if you want to use slots weapon1, weapon2, weapon3 <br> If you want attack with single weapon please send array with only one index, for example: [1] or [3]
 
-You should send slot indexes -> weapon[index], for example: [1,2,3] - if you want to use slots weapon1, weapon2, weapon3
-If you want attack with single weapon please send array with only one index, for example: [1] or [3]
-
-> Which reasons can be returned from the method if status is false ?
-
-All of internal statuses described below.
+> Which reasons can be returned from the method if status is false ? <br> All of internal statuses described below.
 
 ``` typescript
 [NOT_READY]
