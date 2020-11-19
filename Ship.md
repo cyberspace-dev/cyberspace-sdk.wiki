@@ -160,7 +160,7 @@ radar(): Promise<any>
 Method returns simple data (only necessary data, if you want to see full details, pls see .scan) about space objects near you.
 ``` typescript
 [NO_RADAR] 
-// Your [RADAR] is not equipped please check 'body.radar' slot on your ship
+// Your [RADAR] is not equipped, please check 'body.radar' slot on your ship
 ```
 ***
 ``` javascript
@@ -172,7 +172,7 @@ Method returns full data about a space object if your <a href="equipment">scanne
 [NO_TARGET]
 // You're trying to scan non-existent object in space
 [NO_RADAR]
-// Your [RADAR] is not equipped please check 'body.radar' slot on your ship
+// Your [RADAR] is not equipped, please check 'body.radar' slot on your ship
 [LOCATION_SHOULD_BE_SYSTEM]
 // You must be in space if you want to scan something
 ```
@@ -185,7 +185,7 @@ Method equips specified <a href="equipment">equipment</a> to specified slot.
 > This method doesn't work for [<a href="equipment">HULL</a>] equipment, to change [<a href="equipment">HULL</a>] equipment you should use the corresponding service in the Scientific Station.
 ``` typescript
 [CANT_EQUIP]
-// it means you're sending the wrong slot name or the cargo with the specified id does not exist
+// You're sending the wrong slot name or the cargo with the specified uuid does not exist
 ```
 ***
 ``` javascript
@@ -196,7 +196,7 @@ Method dismantles a specified slot.
 > This method doesn't work for [<a href="equipment">HULL</a>], to change [<a href="equipment">HULL</a>] you should use the corresponding service in the Scientific Station. 
 ``` typescript
 [CANT_UNEQUIP]
-// it means you're sending the wrong slot name
+// You're sending the wrong slot name
 ```
 ***
 ``` javascript
@@ -206,9 +206,9 @@ landing(uuid: string)
 Method initiates the procedure of landing on the <a href="planet">planet</a> or <a href="station">station</a>. 
 ``` typescript
 [CANT_LANDING]
-// it means that the distance between the ship and a target should be less than 50.
+// The distance between the ship and a target should be less than 50.
 [LOCATION_SHOULD_BE_SYSTEM]
-// it means that you should use this method only in space
+// You should use this method only in space
 ```
 ***
 ``` javascript
@@ -220,7 +220,7 @@ Method initiates the process of moving the ship. ([Watch](https://www.youtube.co
 > Formula: `Speed = (Hull.TOTAL_HP - Hull.WEIGHT) / Hull.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
-// it means that you should use this method only in space
+// You should use this method only in space
 ```
 ***
 ``` javascript
@@ -231,18 +231,15 @@ GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 Grab <a href="cargo">cargo</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
 ``` typescript 
 [NOT_READY]
-// it means that you should use grab only one time per 1000ms
+// You should use grab only one time per 1000ms
 [NOT_CARGO]
-// it means that the uuid is not a Cargo
+// The uuid is not a Cargo
 [OUT_OF_RANGE]
-// it means that the distance between your ship and the cargo 
-// must be less than 100
+// The distance between your ship and the cargo must be less than 100
 [GRIPPER_DOESNT_EXIST]
-// it means that your [GRIPPER] is not euqipped,
-// please check 'body.gripper' slot on your ship
+// Your [GRIPPER] is not equipped, please check 'body.gripper' slot on your ship
 [NOT_ENOUGH_POWER]
-// it means that your [GRIPPER] equipment must have a [traction]
-// modifier greater than the size of the cargo you want to grab
+// Your [GRIPPER] equipment must have a [traction] modifier greater than the size of the cargo you want to grab
 ``` 
 ***
 ``` javascript
@@ -250,6 +247,12 @@ drop(uuid: string)
 [ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Drop <a href="cargo">cargo</a> from the ship.
+``` typescript
+[CANT_DROP]
+// You can't drop a cargo because it's currently equipped, please unequip and try again
+[LOCATION_SHOULD_BE_SYSTEM]
+// You should use this method only in space
+```
 ***
 ``` javascript
 warp(uuid: string)
@@ -257,6 +260,24 @@ warp(uuid: string)
 INCORRECT_POSITION, LOCATION_SHOULD_BE_SYSTEM]
 ```
 Warp to another star <a href="system">system</a>.
+``` typescript
+[INCORRECT_DATA]
+// You're trying to warp to non-existent start
+[ENGINE_NOT_EXIST]
+// Your [ENGINE] is not equipped, please check 'body.engine' slot on your ship
+[NOT_ENOUGH_POWER]
+// Your [ENGINE] equipment must have a [warp] modifier greater than the distance between stars
+[INCORRECT_POSITION]
+// You must be in the correct position to warp, see error description
+[LOCATION_SHOULD_BE_SYSTEM]
+// You should use this method only in space
+```
+> How can I get the coordinates of star systems? Please see code below
+``` typescript
+const quadrant = await Sector.connect(Quadrants.FEDERATION);
+const sector = await quadrant.sector('<your sector>, for example: PEGASUS');
+console.log(sector);
+```
 ***
 ``` javascript
 attack(target: string, weapons: Array<number>)
