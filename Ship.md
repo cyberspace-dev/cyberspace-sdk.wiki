@@ -239,7 +239,7 @@ Grab <a href="cargo">cargo</a> from the space. ([Watch](https://www.youtube.com/
 [GRIPPER_DOESNT_EXIST]
 // Your [GRIPPER] is not equipped, please check 'body.gripper' slot on your ship
 [NOT_ENOUGH_POWER]
-// Your [GRIPPER] equipment must have a [traction] modifier greater than the size of the cargo you want to grab
+// Your [GRIPPER] equipment must have a [traction] modifier greater than the size of the cargo
 ``` 
 ***
 ``` javascript
@@ -280,10 +280,16 @@ console.log(sector);
 ```
 ***
 ``` javascript
-attack(target: string, weapons: Array<number>)
-[ACCESS_DENIED, CANT_ATTACK, ZERO_WEAPONS, LOCATION_SHOULD_BE_SYSTEM]
+attack(uuid: string, weapons: Array<number>): Promise<Array<{status: boolean, reason: string}>>
+[ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, ZERO_WEAPONS]
 ```
 Attack the target with specified <a href="equipment">weapons</a>.
+``` typescript
+[LOCATION_SHOULD_BE_SYSTEM]
+// You should use this method only in space
+[ZERO_WEAPONS]
+// You're sending incorrect array of weapons
+```
 ***
 ``` javascript
 escape()
