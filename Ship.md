@@ -160,8 +160,8 @@ radar(): Promise<any>
 Method returns simple data (only necessary data, if you want to see full details, pls see .scan) about space objects near you.
 ``` typescript
 [NO_RADAR]
-it means that your [RADAR] is not equipped please check 'body.radar' slot on your ship
 ```
+it means that your [RADAR] is not equipped please check 'body.radar' slot on your ship
 ***
 ``` javascript
 scan(uuid: string): Promise<any>
