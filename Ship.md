@@ -288,14 +288,34 @@ fuel()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_TANK, NOT_ENOUGH_MONEY]
 ```
-Fill a full <a href="equipment">tank</a>. Consume 10 credits for each unit of volume.
+Fill a full <a href="equipment">TANK</a>. Consume 10 credits for each unit of volume.
+``` typescript
+[LOCATION_SHOULD_BE_PLANET]
+// You should use this method only on planet or station
+[PLANET_IS_UNINHABITED]
+// You're trying to fill-up on uninhabited planet
+[NO_TANK]
+// Your [TANK] equipment doesn't exist, please check 'body.tank' slot on your ship
+[NOT_ENOUGH_MONEY]
+// Your ship doesn't have enough money on the balance
+```
 ***
 ``` javascript
 repair()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_HULL, NOT_ENOUGH_MONEY]
 ```
-Repair the <a href="equipment">hull</a>. Consumes 1 credit for each missing point. 
+Repair the <a href="equipment">HULL</a>. Consumes 1 credit for each missing point.
+``` typescript
+[LOCATION_SHOULD_BE_PLANET]
+// You should use this method only on planet or station
+[PLANET_IS_UNINHABITED]
+// You're trying to fill-up on uninhabited planet
+[NO_HULL]
+// Your [HULL] equipment doesn't exist, please check 'body.tank' slot on your ship
+[NOT_ENOUGH_MONEY]
+// Your ship doesn't have enough money on the balance
+```
 ***
 ``` javascript
 accept(uuid: string, count?: number)
