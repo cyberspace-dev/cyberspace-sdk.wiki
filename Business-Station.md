@@ -17,12 +17,12 @@ Open a deposit position, you will receive +0% every day.
 ```typescript 
 ship.apply(CommandType.DEPOSIT_CLOSE);
 ```
-Close a deposit position, in-game coins will be transferred to the balance of the ship.
+Close a deposit position, in-game coins will be transferred to the balance of the <a href="ship">SHIP</a>.
 ***
 ```typescript 
 ship.apply(CommandType.CREDIT);
 ```
-Open a credit position, 10,000 in-game coins will be transferred to the balance of the ship.
+Open a credit position, 10,000 in-game coins will be transferred to the balance of the <a href="ship">SHIP</a>.
 ***
 ```typescript 
 ship.apply(CommandType.CREDIT_REPAY, amount: number);
