@@ -116,22 +116,36 @@ Method initiates the procedure of creating a <a href="cargo">CARGO</a> with the 
 ```
 ***
 ``` javascript
-sell(target: string, price: number): Promise<string>
+sell(uuid: string, price: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_DATA, CARGO_DOESNT_EXIST]
 ```
-Method creates a deal for the sale of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
+Method creates a deal for the sale of <a href="cargo">CARGO</a> on the <a href="cargo">PLANET</a> with the specified uuid and price. Returns uuid of the deal.
+``` typescript
+[INCORRECT_DATA]
+// You're sending incorrect uuid or price, the price must be a positive integer
+[CARGO_DOESNT_EXIST]
+// The [CARGO] with this uuid doesn't exist on the [PLANET]
+```
 ***
 ``` javascript
-buy(expected: CargoType, price: number, count?: number): Promise<string>
+buy(type: CargoType, price: number, count?: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_DATA]
 ```
-Method creates a deal for the purchase of <a href="cargo">cargo</a> on the planet with the specified uuid (target) and price. Returns uuid of the deal.
+Method creates a deal for the purchase of <a href="cargo">CARGO</a> on the <a href="planet">PLANET</a> with the specified uuid and price. Returns uuid of the deal.
+``` typescript
+[INCORRECT_DATA]
+// You're sending incorrect type, price or count
+```
 ***
 ``` javascript
 close(uuid: string)
 [ACCESS_DENIED, DEAL_DOESNT_EXIST]
 ```
 Method closes a deal by uuid.
+``` typescript
+[DEAL_DOESNT_EXIST]
+// The deal with this uuid does not exist on [PLANET]
+```
 
 ### **Commands (can be executed by ship.apply)**
 
