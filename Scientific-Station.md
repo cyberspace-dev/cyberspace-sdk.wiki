@@ -1,6 +1,6 @@
 ### **Description**
 
-Scientific station provides research services, a list of which you can see in the table below.
+<a href="scientific-station">SCIENTIFIC STATION</a> provides research services, a list of which you can see in the table below.
 
 ### **Commands (can be executed by ship.apply)**
 
