@@ -5,7 +5,7 @@ Minerals are fragments of celestial bodies that are used to make equipment. <a h
 * during the destruction of the <a href="asteroid">ASTEROID</a>
 * produced by the inhabitants of an inhabited <a href="planet">PLANET</a>
 
-The table below shows the ratio of the number of <a href="minerals">ASTEROIDS</a> to the quality of the <a href="equipment">EQUIPMENT</a> produced.
+The table below shows the ratio of the number of <a href="asteroid">ASTEROIDS</a> to the quality of the <a href="equipment">EQUIPMENT</a> produced.
 
 | Quality  | Level | Amount |
 | - | - | - |
