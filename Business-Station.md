@@ -12,7 +12,7 @@ Get info about your bank account, where you can see opened positions and their s
 ```typescript 
 ship.apply(CommandType.DEPOSIT, amount: number);
 ```
-Open a deposit position, you will receive +1% every day.
+Open a deposit position, you will receive bonus when deposit will be closed. Bonus: +1% per day.
 ***
 ```typescript 
 ship.apply(CommandType.DEPOSIT_CLOSE);
