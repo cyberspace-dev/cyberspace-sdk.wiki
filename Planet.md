@@ -162,7 +162,7 @@ Consumes <a href="artifact">ARTIFACT</a> Embryo and makes the <a href="planet">P
 [REQUIRED_EMBRYO]
 // You don't have [ARTIFACT] Embryo on your [SHIP]
 ```
-
+***
 ```typescript 
 CommandType.EXTERMINATION
 [PLANET_IS_UNINHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_VIRUS]
