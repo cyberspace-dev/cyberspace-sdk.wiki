@@ -88,13 +88,13 @@ class Planet {
 explore(): Promise<IPlanetDetails>
 [ACCESS_DENIED]
 ```
-Method returns planet details.
+Method returns <a href="planet">PLANET</a> details.
 ***
 ``` javascript
 make(type: CargoType, level: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_PAYLOAD, MINERALS_ARE_MISSING, NOT_ENOUGH_MINERALS]
 ```
-Method initiates the procedure of creating a <a href="cargo">cargo</a> with the specified type and generation and returns uuid of the <a href="cargo">cargo</a>. Consumes <a href="minerals">minerals</a>. Declared amount of <a href="minerals">minerals</a> must be on the planet at the time the method is called. The quantity is shown in the table below.
+Method initiates the procedure of creating a <a href="cargo">CARGO</a> with the specified type and generation and returns uuid of the <a href="cargo">CARGO</a>. It consumes <a href="minerals">MINERALS</a>. Declared amount of <a href="minerals">MINERALS</a> must be on the <a href="cargo">PLANET</a> at the time the method is called. The quantity is shown in the table below.
 
 | Quality  | Level | Amount |
 | - | - | - |
@@ -106,6 +106,14 @@ Method initiates the procedure of creating a <a href="cargo">cargo</a> with the 
 | Perfect | 6 | 6400 |
 | Ultra | 7 | 12800 |
 | Incredible | 8 | 25600 |
+``` typescript
+[INCORRECT_PAYLOAD]
+// You're sending incorrect type or level
+[MINERALS_ARE_MISSING]
+// [MINERAL] doesn't exist on the [PLANET]
+[NOT_ENOUGH_MINERALS]
+// [MINERAL] counts are not as expected for this level
+```
 ***
 ``` javascript
 sell(target: string, price: number): Promise<string>
