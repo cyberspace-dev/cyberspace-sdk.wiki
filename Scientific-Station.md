@@ -19,4 +19,4 @@ The Virus is needed to rid the <a href="planet">PLANET</a> of the previous owner
 ```typescript 
 ship.apply(CommandType.CHANGE_HULL);
 ```
-Consumes 1,000 in-game coins and your hull will be changed.
+Consumes 1,000 in-game coins and your <a href="equipment">HULL</a> will be changed.
