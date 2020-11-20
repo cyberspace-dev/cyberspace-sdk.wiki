@@ -99,13 +99,13 @@ Method initiates the procedure of creating a <a href="cargo">CARGO</a> with the 
 | Quality  | Level | Amount |
 | - | - | - |
 | Trash  | 1 | 100 |
-| Low  | 2  | 400 |
-| Medium | 3 | 800 |
-| High | 4 | 1600 |
-| Best | 5 | 3200 |
-| Perfect | 6 | 6400 |
-| Ultra | 7 | 12800 |
-| Incredible | 8 | 25600 |
+| Low  | 2  | 200 |
+| Medium | 3 | 400 |
+| High | 4 | 800 |
+| Best | 5 | 1600 |
+| Perfect | 6 | 3200 |
+| Ultra | 7 | 6400 |
+| Incredible | 8 | 12800 |
 ``` typescript
 [INCORRECT_PAYLOAD]
 // You're sending incorrect type or level
