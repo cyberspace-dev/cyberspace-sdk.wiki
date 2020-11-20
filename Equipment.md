@@ -1,13 +1,13 @@
 ### **Description**
 
-Equipment can improve spacecraft characteristics. Each type of equipment features specific modifiers. The table below shows possible values of modifiers for each type of equipment.
+<a href="equipment">EQUIPMENT</a> can improve spacecraft characteristics. Each type of <a href="equipment">EQUIPMENT</a> features specific modifiers. The table below shows possible values of modifiers for each type of <a href="equipment">EQUIPMENT</a>.
 
 ***
 
 ```typescript
 CargoType.HULL
 ```
-Hull is the main carrier of the ship's skin, it has connectors for equipment
+Hull is the main carrier of the <a href="ship">SHIP</a>'s skin, it has connectors for equipment
 
 | Quality  | Level | Durability | Defense |
 | - | - | - | - |
@@ -39,7 +39,7 @@ Table of slots:
 ```typescript
 CargoType.ENGINE
 ```
-Engine is the main element of the ship, which gives it the ability to move.
+Engine is the main element of the <a href="ship">SHIP</a>, which gives it the ability to move.
 
 | Quality  | Level | Speed | Warp distance |
 | - | - | - | - |
@@ -95,7 +95,7 @@ Radar is needed to detect nearby objects
 CargoType.SCANNER
 ```
 
-Scanner is needed to get details about a ship or a planet
+Scanner is needed to get details about a <a href="ship">SHIP</a> or a <a href="planet">PLANET</a>
 
 | Quality  | Level | Power |
 | - | - | - |
@@ -113,7 +113,7 @@ Scanner is needed to get details about a ship or a planet
 ```typescript
 CargoType.DROID
 ```
-Droid is needed for offline maintenance of a ship in space.
+Droid is needed for offline maintenance of a <a href="ship">SHIP</a> in space.
 
 | Quality  | Level | Recovery |
 | - | - | - |
@@ -131,7 +131,7 @@ Droid is needed for offline maintenance of a ship in space.
 ```typescript
 CargoType.GRIPPER
 ```
-Gripper is necessary for lifting cargoes from space to the ship.
+Gripper is necessary for lifting cargoes from space to the <a href="ship">SHIP</a>.
 
 | Quality  | Level | Traction |
 | - | - | - |
@@ -167,7 +167,7 @@ Protector is needed to reduce the amount of incoming damage
 ```typescript
 CargoType.WEAPON
 ```
-Weapons are needed to attack enemy ships.
+Weapons are needed to attack enemy <a href="ship">SHIP</a>.
 
 | Quality  | Level | Damage | Distance |
 | - | - | - | - |
