@@ -1,6 +1,6 @@
 ### **Description**
 
-Business Station provides banking services, a list of which you can see in the table below.
+<a href="business-station">BUSINESS STATION</a> provides banking services, a list of which you can see in the table below.
 
 ### **Commands (can be executed by ship.apply)**
 
