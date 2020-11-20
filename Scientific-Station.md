@@ -7,14 +7,14 @@ Scientific station provides research services, a list of which you can see in th
 ```typescript 
 ship.apply(CommandType.GET_EMBRYO);
 ```
-Consumes 10,000 in-game coins and you get an <a href="equipment">ARTIFACT</a> Embryo. <br />
-The Embryo is necessary to colonize the <a href="planet">PLANET</a> and gain control over it.
+Consumes 10,000 in-game coins and you get an <a href="artifact">ARTIFACT</a>. <br />
+The <a href="equipment">EMBRYO</a> is necessary to colonize the <a href="planet">PLANET</a> and gain control over it.
 ***
 ```typescript 
 ship.apply(CommandType.GET_VIRUS);
 ```
-Consumes 10,000 in-game coins and you get an <a href="equipment">ARTIFACT</a> Virus. <br />
-The Virus is needed to rid the <a href="planet">PLANET</a> of the previous owner and his civilization.
+Consumes 10,000 in-game coins and you get an <a href="equipment">ARTIFACT</a>. <br />
+The <a href="equipment">VIRUS</a> is needed to rid the <a href="planet">PLANET</a> of the previous owner and his civilization.
 ***
 ```typescript 
 ship.apply(CommandType.CHANGE_HULL);
