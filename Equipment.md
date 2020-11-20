@@ -131,7 +131,7 @@ Droid is needed for offline maintenance of a <a href="ship">SHIP</a> in space.
 ```typescript
 CargoType.GRIPPER
 ```
-Gripper is necessary for lifting cargoes from space to the <a href="ship">SHIP</a>.
+Gripper is necessary for lifting <a href="cargo">CARGOES</a> from space to the <a href="ship">SHIP</a>.
 
 | Quality  | Level | Traction |
 | - | - | - |
