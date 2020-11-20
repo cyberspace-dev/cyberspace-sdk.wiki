@@ -153,10 +153,26 @@ Method closes a deal by uuid.
 CommandType.COLONIZATION
 [PLANET_IS_INHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_EMBRYO]
 ```
-Consumes artifact Embryo and makes the planet habitable. In addition, you get full control of the planet.
+Consumes <a href="artifact">ARTIFACT</a> Embryo and makes the <a href="planet">PLANET</a> habitable. In addition, you get full control of the <a href="planet">PLANET</a>.
+``` typescript
+[PLANET_IS_INHABITED]
+// You cannot colonize an already inhabited [PLANET]
+[SYSTEM_SHOULD_BE_RED]
+// You cannot colonize a [PLANET] that is in a protected [SYSTEM]
+[REQUIRED_EMBRYO]
+// You don't have [ARTIFACT] Embryo on your [SHIP]
+```
 
 ```typescript 
 CommandType.EXTERMINATION
 [PLANET_IS_UNINHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_VIRUS]
 ```
-Consumes artifact Virus and makes the planet uninhabited. In addition, the previous owner of the planet loses control over it.
+Consumes <a href="artifact">ARTIFACT</a> Virus and makes the <a href="planet">PLANET</a> uninhabited. In addition, the previous owner of the <a href="planet">PLANET</a> loses control over it.
+``` typescript
+[PLANET_IS_UNINHABITED]
+// You cannot exterminate an already uninhabited [PLANET]
+[SYSTEM_SHOULD_BE_RED]
+// You cannot colonize a [PLANET] that is in a protected [SYSTEM]
+[REQUIRED_VIRUS]
+// You don't have [ARTIFACT] Virus on your [SHIP]
+```
