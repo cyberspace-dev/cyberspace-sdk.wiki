@@ -6,5 +6,5 @@ Artifact is a rare item that provides special gaming features.
 
 | Name  | Generation | Specification | Where to get |
 | - | - | - | - |
-| Embryo  | 100 | Provides the ability to colonize an uninhabited planet | <a href="scientific-station">Scientific Station</a> (buy for 10,000 in-game coins) |
-| Virus  | 101 | Provides the ability to make a planet uninhabited again | <a href="scientific-station">Scientific Station</a> (buy for 10,000 in-game coins) |
+| Embryo  | 100 | Provides the ability to colonize an uninhabited <a href="planet">PLANET</a> | <a href="scientific-station">SCIENTIFIC STATION</a> (buy for 10,000 in-game coins) |
+| Virus  | 101 | Provides the ability to make a <a href="planet">PLANET</a> uninhabited again | <a href="scientific-station">SCIENTIFIC STATION</a> (buy for 10,000 in-game coins) |
