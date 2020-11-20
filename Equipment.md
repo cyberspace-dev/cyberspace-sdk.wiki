@@ -43,14 +43,14 @@ Engine is the main element of the ship, which gives it the ability to move.
 
 | Quality  | Level | Speed | Warp distance |
 | - | - | - | - |
-| Trash  | 1 | 8 | 5 |
-| Low  | 2  | 10 | 9 |
-| Medium | 3 | 12 | 12 |
-| High | 4 | 14 | 15 |
-| Best | 5 | 17 | 18 |
-| Perfect | 6 | 20 | 21 |
-| Ultra | 7 | 23 | 23 |
-| Incredible | 8 | 27 | 25 |
+| Trash  | 1 | 8 | 10 |
+| Low  | 2  | 10 | 12-14 |
+| Medium | 3 | 12 | 16-18 |
+| High | 4 | 14 | 20-22 |
+| Best | 5 | 17 | 24-26 |
+| Perfect | 6 | 20 | 28-30 |
+| Ultra | 7 | 23 | 32-34 |
+| Incredible | 8 | 27 | 36-38 |
 
 ***
 
