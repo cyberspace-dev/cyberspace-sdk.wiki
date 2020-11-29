@@ -124,7 +124,7 @@ Updates user settings or changes password if newpassw? is specified.
 objects(count?: number, offset?: number): Array<IObject>
 [ACCESS_DENIED, USER_DOESNT_EXIST]
 ```
-Returns an array of your own objects.
+Returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
 ***
 ``` javascript
 assemble()
