@@ -75,18 +75,15 @@ INCORRECT_PASSWORD, INCORRECT_CUSTOMER]
 Validates the user and upgrade connection.
 ``` typescript
 [INCORRECT_EMAIL]
-// it means that email has incorrect format
+// Email has incorrect format
 [INCORRECT_PASSWORD_FORMAT]
-// it means that password has incorrect format
+// Password has incorrect format
 [CUSTOMER_NOT_ACTIVATED]
-// it means that your account is not activated yet
-// please check your email
+// Your account is not activated yet please check your email
 [INCORRECT_PASSWORD]
-// it means that you're trying to login with
-// incorrect password
+// You're trying to login with incorrect password
 [INCORRECT_CUSTOMER]
-// it means that there is no account with this 
-// email address
+// There is no account with this email address
 ```
 ***
 ``` javascript
@@ -110,13 +107,13 @@ Updates user settings or changes password if newpassw? is specified.
 
 ``` typescript
 [INCORRECT_EMAIL]
-// it means that email has incorrect format
+// Email has incorrect format
 [INCORRECT_PASSWORD_FORMAT]
-// it means that password has incorrect format
+// Password has incorrect format
 [USER_ALREADY_EXIST]
-// it means that a user with this email already exists
+// User with this email already exists
 [USER_IN_PROGRESS]
-// it means that the user creation process is not complete
+// User creation process not completed
 ```
 
 ***
@@ -134,7 +131,7 @@ Builds a new ship as a starter pack.
 
 ``` typescript
 [INCORRECT_TIMERANGE]
-// it means that 6 hours have not passed since the last call
+// 6 hours have not passed since the last call
 ```
 ***
 ``` javascript
