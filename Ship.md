@@ -197,6 +197,11 @@ grab(uuid: string)
 GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 ```
 Grab <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
+
+> if you want to grab minerals at the power of your capture is not enough, 
+> you can use the method .attack to split them into smaller pieces
+> example: ship.attack('uuid', [1]);
+
 ``` typescript 
 [NOT_READY]
 // You should use grab only one time per 1000ms
