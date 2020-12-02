@@ -198,8 +198,7 @@ GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 ```
 Grab <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
 
-> If you want to grab [MINERALS] but the power (traction) of your [GRIPPER] is not enough, you can use the method .attack to split them into smaller pieces
-> Example: ship.attack('uuid', [1]);
+> If you want to grab [MINERALS] but the power (traction) of your [GRIPPER] is not enough then you can use the .attack method to split them into smaller pieces. Example: ship.attack('uuid', [1]);
 
 ``` typescript 
 [NOT_READY]
