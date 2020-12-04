@@ -181,7 +181,7 @@ Method initiates the procedure of landing on the <a href="planet">PLANET</a> or 
 ***
 ``` javascript
 move(x: number, y: number)
-[ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, CARGO_TOO_HEAVY]
 ```
 Method initiates the process of moving the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))
 > Affected: `Ship`  
@@ -189,6 +189,8 @@ Method initiates the process of moving the <a href="ship">SHIP</a>. ([Watch](htt
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
+[CARGO_TOO_HEAVY]
+// The sum of the sizes of the <a href="equipment">EQUIPMENT</a> on the <a href="ship">SHIP</a> should not exceed the indicator [TOTAL_HP] of your [HULL] (see body.mods of your [HULL])
 ```
 ***
 ``` javascript
