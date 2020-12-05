@@ -264,7 +264,7 @@ Attack the target with specified <a href="equipment">WEAPON</a>. ([Watch](https:
 [ZERO_WEAPONS]
 // You're sending incorrect array of [WEAPONS]
 ```
-> Why array of weapons is incorrect ? <br> You should send slot indexes -> weapon[index], for example: [1,2,3] - if you want to use slots weapon1, weapon2, weapon3. If you want attack with single weapon please send array with only one index, for example: [1] or [3].
+> Why array of weapons is incorrect ? <br> You should send slot indexes -> weapon[index], for example: [1,2,3] - if you want to use slots weapon1, weapon2, weapon3. If you want to attack with a single weapon please send array with only one index, for example: [1] or [3].
 
 > Which reasons can be returned from the method if status is false ? <br> All of internal statuses described below.
 
