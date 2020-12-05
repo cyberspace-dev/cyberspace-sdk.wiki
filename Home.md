@@ -30,6 +30,7 @@ import {Account} from "@cyberspace-dev/sdk";
 ```
 
 If you are trying to connect from the frontend side then use the following code to disable CORS
+
 ```typescript
 Account.skip = true;
 ```
