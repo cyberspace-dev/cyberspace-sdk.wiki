@@ -4,7 +4,7 @@ Game account provides storage of space objects owned by user. It also contains s
 
 ### **Attention**
 
-If you want to develop your combat bot on the front end, use the following code to disable the CORS ERROR.
+If you want to develop your combat bot on the front-end side please use the following code to disable the CORS ERROR.
 ```typescript
 Account.skip = true;
 ```
