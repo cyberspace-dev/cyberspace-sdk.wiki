@@ -65,6 +65,12 @@ class Account {
 
 }
 ```
+# **Attention**
+
+If you want to develop your combat bot on the front end, use the following code to disable the CORS ERROR.
+```typescript
+Account.skip = true;
+```
 
 ### **Methods**
 ``` javascript
