@@ -96,7 +96,7 @@ class Ship {
 
     async warp(uuid: string);
 
-    async attack(target: string, weapons: Array<number>);   
+    async attack(target: string, weapons: Array<number>): Promise<Array<{status: boolean, reason: string}>>;   
 
     async escape();
 
