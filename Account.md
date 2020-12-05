@@ -94,6 +94,18 @@ Validates the user and upgrade connection.
 // There is no account with this email address
 ```
 ***
+```javascript
+getShip(uuid: string, quadrant: Quadrants): Promise<Ship>;
+[ACCESS_DENIED]
+```
+Returns an instance of your <a href="ship">SHIP</a>
+***
+```javascript
+getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>;
+[ACCESS_DENIED]
+```
+Returns an instance of your <a href="planet">PLANET</a>
+***
 ``` javascript
 search(uuid: string, name: string)
 ```
