@@ -80,7 +80,7 @@ class Ship {
 
     async radar(): Promise<any>;
 
-    async scan(uuid: string): Promise<any>;
+    async scan(uuid: string): Promise<IShipDetails | IPlanetDetails | ICargoDetails | IStationDetails>;
 
     async equip(slot: string, uuid: string);
 
