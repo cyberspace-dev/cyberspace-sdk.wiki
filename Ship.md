@@ -42,6 +42,11 @@ interface ISlot {
     type: CargoType
 }
 
+interface IAttackResult {
+    status: boolean, 
+    reason: string
+}
+
 interface IShipDetails {
     uuid  : string,
     type  : string,
@@ -96,7 +101,7 @@ class Ship {
 
     async warp(uuid: string);
 
-    async attack(uuid: string, weapons: Array<number>): Promise<Array<{status: boolean, reason: string}>>;   
+    async attack(uuid: string, weapons: Array<number>): Promise<Array<IAttackResult>>;   
 
     async escape();
 
