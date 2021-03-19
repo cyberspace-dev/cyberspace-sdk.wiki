@@ -112,12 +112,6 @@ search(uuid: string, name: string)
 Returns a details by owner’s uuid or by name.
 ***
 ``` javascript
-profile()
-[ACCESS_DENIED, USER_DOESNT_EXIST]
-```
-Returns the profile by owner’s uuid.
-***
-``` javascript
 update(email: string, name: string, role: number, twitter: string, selected: number, 
 password: string, newPassword?: string)
 [ACCESS_DENIED, INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
@@ -142,6 +136,12 @@ objects(count?: number, offset?: number): Array<IObject>
 [ACCESS_DENIED, USER_DOESNT_EXIST]
 ```
 Returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
+***
+``` javascript
+profile()
+[ACCESS_DENIED, USER_DOESNT_EXIST]
+```
+Returns the profile by owner’s uuid.
 ***
 ``` javascript
 assemble()
