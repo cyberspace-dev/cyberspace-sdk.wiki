@@ -58,16 +58,16 @@ class Account {
 
     async search(uuid: string, name: string): Promise<IProfile>;
 
-    async profile(): Promise<IProfile>;
-
     async rankings(count: number, offset: number): Promise<Array<IProfile>>;
 
     async objects(count?: number, offset?: number): Promise<Array<IObject>>;
 
-    async assemble();
-
     async update(email: string, name: string, role: number, twitter: string, selected: number, 
     password: string, newPassword?: string);
+
+    async profile(): Promise<IProfile>;
+
+    async assemble();
 
     static async connect(): Promise<Account>;
 
