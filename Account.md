@@ -112,6 +112,12 @@ search(uuid: string, name: string)
 Returns a details by owner’s uuid or by name.
 ***
 ``` javascript
+objects(count?: number, offset?: number): Array<IObject>
+[ACCESS_DENIED, USER_DOESNT_EXIST]
+```
+Returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
+***
+``` javascript
 update(email: string, name: string, role: number, twitter: string, selected: number, 
 password: string, newPassword?: string)
 [ACCESS_DENIED, INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
@@ -130,12 +136,6 @@ Updates user settings or changes password if newpassw? is specified.
 // User creation process not completed
 ```
 
-***
-``` javascript
-objects(count?: number, offset?: number): Array<IObject>
-[ACCESS_DENIED, USER_DOESNT_EXIST]
-```
-Returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
 ***
 ``` javascript
 profile()
