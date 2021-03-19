@@ -95,19 +95,19 @@ Validates the user and upgrade connection.
 ```
 ***
 ```javascript
-getShip(uuid: string, quadrant: Quadrants): Promise<Ship>;
+getShip(uuid: string, quadrant: Quadrants): Promise<Ship>
 [ACCESS_DENIED]
 ```
 Returns an instance of your <a href="ship">SHIP</a>
 ***
 ```javascript
-getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>;
+getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>
 [ACCESS_DENIED]
 ```
 Returns an instance of your <a href="planet">PLANET</a>
 ***
 ``` javascript
-search(uuid: string, name: string)
+search(uuid: string, name?: string): Promise<IProfile>
 ```
 Returns a details by owner’s uuid or by name.
 ***
@@ -138,7 +138,7 @@ Updates user settings or changes password if newpassw? is specified.
 
 ***
 ``` javascript
-profile()
+profile(): Promise<IProfile>
 [ACCESS_DENIED, USER_DOESNT_EXIST]
 ```
 Returns the profile by owner’s uuid.
