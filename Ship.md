@@ -271,7 +271,7 @@ console.log(sector);
 ```
 ***
 ``` javascript
-attack(uuid: string, weapons: Array<number>): Promise<Array<{status: boolean, reason: string}>>
+attack(uuid: string, weapons: Array<number>): Promise<Array<IAttackResult>>
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, ZERO_WEAPONS]
 ```
 The method attacks the target with specified <a href="equipment">WEAPON</a>. ([Watch](https://www.youtube.com/watch?v=XdKpRDNGOT8))
