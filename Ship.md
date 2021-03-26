@@ -213,16 +213,14 @@ The method initiates the process of moving the <a href="ship">SHIP</a>. ([Watch]
 ***
 ``` javascript
 grab(uuid: string)
-[ACCESS_DENIED, NOT_READY, NOT_CARGO, OUT_OF_RANGE, 
-GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
+[ACCESS_DENIED, NOT_CARGO, OUT_OF_RANGE, GRIPPER_DOESNT_EXIST, 
+NOT_ENOUGH_POWER]
 ```
 The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
 
 > If you want to grab [MINERALS] but the power (traction) of your [GRIPPER] is not enough then you can use the .attack method to split them into smaller pieces. Example: ship.attack('uuid', [1]);
 
 ``` typescript 
-[NOT_READY]
-// You should use grab only one time per 1000ms
 [NOT_CARGO]
 // The uuid is not a [CARGO]
 [OUT_OF_RANGE]
