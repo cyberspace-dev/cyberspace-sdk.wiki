@@ -186,14 +186,14 @@ The method dismantles a specified slot.
 ***
 ``` javascript
 landing(uuid: string)
-[ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, CANT_LANDING]
 ```
 The method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="stations">STATION</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
 ``` typescript
-[CANT_LANDING]
-// The distance between the [SHIP] and a target should be less than 50.
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
+[CANT_LANDING]
+// The distance between the [SHIP] and a target should be less than 50.
 ```
 ***
 ``` javascript
