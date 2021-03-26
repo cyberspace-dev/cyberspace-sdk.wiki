@@ -233,14 +233,14 @@ The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://www.
 ***
 ``` javascript
 drop(uuid: string)
-[ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, CANT_DROP]
 ```
 The method drops <a href="cargo">CARGO</a> from the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
 ``` typescript
-[CANT_DROP]
-// You can't drop a [CARGO] because it's currently equipped, please unequip and try again
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
+[CANT_DROP]
+// You can't drop a [CARGO] because it's currently equipped, please unequip and try again
 ```
 ***
 ``` javascript
