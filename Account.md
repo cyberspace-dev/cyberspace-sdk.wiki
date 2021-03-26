@@ -7,7 +7,7 @@ Game account provides storage of space objects owned by user. It also contains s
 If you are trying to connect from the frontend side then use the following code to disable CORS.
 
 ```typescript
-Account.skip = true;
+Utils.disableCORS = true;
 ```
 
 ### **Types**
