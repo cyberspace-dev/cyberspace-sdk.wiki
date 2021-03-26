@@ -377,6 +377,8 @@ Transfer <a href="cargo">CARGO</a> from your <a href="ship">SHIP</a> to the <a h
 // You can transfer equipment only to your own [PLANET].
 [CARGO_DOESNT_EXIST]
 // You are trying to transfer a non-existent [CARGO].
+[CURRENTLY_EQUIPPED]
+// You should unequip [CARGO] before you will be able to transfer it.
 ```
 ***
 ``` javascript
