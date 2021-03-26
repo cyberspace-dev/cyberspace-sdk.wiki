@@ -107,7 +107,7 @@ getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>
 Returns an instance of your <a href="planet">PLANET</a>
 ***
 ``` javascript
-search(uuid: string, name?: string): Promise<IProfile>
+search(uuidOrName: string): Promise<IProfile>
 ```
 Returns a details by owner’s uuid or by name.
 ***
