@@ -93,7 +93,6 @@ This method validates the user and upgrades the connection.
 [CUSTOMER_NOT_ACTIVATED]
 // Your account is not activated yet please check your email
 ```
-
 ***
 ```javascript
 getShip(uuid: string, quadrant: Quadrants): Promise<Ship>
@@ -130,7 +129,6 @@ password: string, newPassword?: string)
 INCORRECT_PASSWORD, EMAIL_ALREADY_USED]
 ```
 This method updates user settings or changes password if newpassw? is specified.
-
 ``` typescript
 [INCORRECT_EMAIL]
 // Email has incorrect format
@@ -141,7 +139,6 @@ This method updates user settings or changes password if newpassw? is specified.
 [EMAIL_ALREADY_USED]
 // User with this email already exists
 ```
-
 ***
 ``` javascript
 profile(): Promise<IProfile>
@@ -154,7 +151,6 @@ assemble()
 [ACCESS_DENIED, INCORRECT_TIMERANGE]
 ```
 The method builds a new ship as a starter pack.
-
 ``` typescript
 [INCORRECT_TIMERANGE]
 // 6 hours have not passed since the last call
