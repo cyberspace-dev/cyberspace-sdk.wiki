@@ -298,12 +298,15 @@ The method attacks the target with specified <a href="equipment">WEAPON</a>. ([W
 ***
 ``` javascript
 escape()
-[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, CARGO_TOO_HEAVY]
 ```
 The method escapes from the current <a href="planet">PLANET</a> or <a href="planet">STATION</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on [PLANET] or [STATION]
+[CARGO_TOO_HEAVY]
+// The sum of the sizes of the [EQUIPMENT] on the [SHIP] should not exceed the [TOTAL_HP] of your [HULL]
+// Check body.mods of your [HULL]
 ```
 ***
 ``` javascript
