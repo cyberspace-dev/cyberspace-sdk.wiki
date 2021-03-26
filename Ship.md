@@ -137,7 +137,7 @@ explore(): Promise<IShipDetails>
 The method returns <a href="ship">SHIP</a> details.
 ***
 ``` javascript
-radar(): Promise<any>
+radar(): Promise<IEntityModel>
 [ACCESS_DENIED, NO_RADAR]
 ```
 The method returns simple data (only necessary data, if you want to see full details, pls see .scan) about space objects near you.
@@ -147,17 +147,17 @@ The method returns simple data (only necessary data, if you want to see full det
 ```
 ***
 ``` javascript
-scan(uuid: string): Promise<IShipDetails | IPlanetDetails | ICargoDetails | IStationDetails>
-[ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
+scan(uuid: string): Promise<IEntityModel>
+[ACCESS_DENIED, NO_RADAR, NO_TARGET, NOT_ENOUGH_POWER_OR_DISTANCE]
 ```
 The method returns full data about a space object if your <a href="equipment">SCANNER</a> is stronger than its <a href="equipment">PROTECTOR</a>. The distance depends on the power of <a href="equipment">RADAR</a>.
 ``` typescript
-[NO_TARGET]
-// You're trying to scan non-existent object in space
 [NO_RADAR]
 // Your [RADAR] is not equipped, please check 'body.radar' slot on your [SHIP]
-[LOCATION_SHOULD_BE_SYSTEM]
-// You must be in space if you want to scan something
+[NO_TARGET]
+// You're trying to scan non-existent object in space
+[NOT_ENOUGH_POWER_OR_DISTANCE]
+// Your [RADAR] doesn't have enough power or distance
 ```
 ***
 ``` javascript
