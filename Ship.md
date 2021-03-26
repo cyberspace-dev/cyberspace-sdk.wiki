@@ -95,7 +95,7 @@ class Ship {
 
     async radar(): Promise<IEntityModel>;
 
-    async scan(uuid: string): Promise<IShipDetails | IPlanetDetails | ICargoDetails | IStationDetails>;
+    async scan(uuid: string): Promise<IEntityModel>;
 
     async equip(slot: string, uuid: string);
 
