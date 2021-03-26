@@ -1,166 +1,78 @@
+### **Cyberspace.dev - Online Game For Developers**
+
+![alt text](https://cyberspace.dev/assets/img/pages/master/social.png)
+
 ### **Description**
 
-Game account provides storage of space objects owned by user. It also contains some personal information about the user, his email address, nickname or amount of money in usdc (stablecoin).
+Hi Pilot !
 
-### **Attention**
+Cyberspace.dev - online game for developers! The game has a fairly simple game model and does not require much time to start. This is an excellent platform for both manned control and for the development of automation scripts and even artificial intelligence!
 
-If you are trying to connect from the frontend side then use the following code to disable CORS.
+Our website: https://cyberspace.dev
+
+### **Quotas**
+
+Max requests: <b>5</b> p/s <br/>
+Max connections: <b>20</b> p/ip
+
+### **Quick start**
+
+Install module as npm package
+
+```typescript
+npm install @cyberspace-dev/sdk
+```
+
+Import type from package
+
+```typescript
+import {Account} from "@cyberspace-dev/sdk";
+```
+
+If you are trying to connect from the frontend side then use the following code to disable CORS
 
 ```typescript
 Utils.disableCORS = true;
 ```
 
-### **Types**
+Connect to account service and signin
 
-```javascript
-enum Quadrants {
-   FEDERATION = 'FEDERATION'
-}
-
-interface IObject {
-    uuid     : string,
-    type     : string,
-    parent   : string,
-    quadrant : Quadrants,
-    body: {
-        view   : string
-        vector : {
-            x: number,
-            y: number,
-            a: number
-        }
-    }
-}
-
-interface IProfile {
-    isActive?   : boolean;
-    bonus?      : boolean;
-    assembly?   : number;
-    role?       : number;
-    place?      : number;
-    balance?    : number;
-    score?      : number;
-    uuid        : string;
-    email?      : string;
-    name        : string,
-    avatar?     : string;
-    country?    : string;
-    twitter?    : string;
-}
-
-class Account {
-
-    async signin(email: string, password: string);
-
-    async getShip(uuid: string, quadrant: Quadrants): Promise<Ship>;
-
-    async getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>;
-
-    async search(uuidOrName: string): Promise<IProfile>;
-
-    async rankings(count: number, offset: number): Promise<Array<IProfile>>;
-
-    async objects(count?: number, offset?: number): Promise<Array<IObject>>;
-
-    async update(email: string, name: string, role: number, twitter: string, selected: number, 
-    password: string, newPassword?: string);
-
-    async profile(): Promise<IProfile>;
-
-    async assemble();
-
-    static async connect(): Promise<Account>;
-
-}
+```typescript
+const account = await Account.connect();
+await account.signin('your@email.com', 'password');
 ```
 
-### **Methods**
-``` javascript
-signin(email: string, password: string)
-[INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, INCORRECT_CUSTOMER,
-INCORRECT_PASSWORD, CUSTOMER_NOT_ACTIVATED]
-```
-This method validates the user and upgrades the connection.
-``` typescript
-[INCORRECT_EMAIL]
-// Email has incorrect format
-[INCORRECT_PASSWORD_FORMAT]
-// Password has incorrect format
-[INCORRECT_CUSTOMER]
-// There is no account with this email address
-[INCORRECT_PASSWORD]
-// You're trying to login with incorrect password
-[CUSTOMER_NOT_ACTIVATED]
-// Your account is not activated yet please check your email
+Look at objects you own and select any ship
+
+```typescript
+const objects = await account.objects();
+const instance = objects.find((object: any) => object.type === 'Ship');
 ```
 
-***
-```javascript
-getShip(uuid: string, quadrant: Quadrants): Promise<Ship>
-[ACCESS_DENIED]
-```
-This method returns an instance of your <a href="ship">SHIP</a>
-***
-```javascript
-getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>
-[ACCESS_DENIED]
-```
-This method returns an instance of your <a href="planet">PLANET</a>
-***
-``` javascript
-search(uuidOrName: string): Promise<IProfile>
-```
-This method returns a details by owner’s uuid or by name.
-***
-``` javascript
-rankings(count: number, offset: number): Promise<Array<IProfile>>
-```
-This method returns the array of users who are competing in the rating table.
-***
-``` javascript
-objects(count?: number, offset?: number): Promise<Array<IObject>>
-[ACCESS_DENIED]
-```
-This method returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
-***
-``` javascript
-update(email: string, name: string, role: number, twitter: string, selected: number, 
-password: string, newPassword?: string)
-[ACCESS_DENIED, INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
-INCORRECT_PASSWORD, EMAIL_ALREADY_USED]
-```
-This method updates user settings or changes password if newpassw? is specified.
+If you don't have a ship yet, use the following method to create a new one.
 
-``` typescript
-[INCORRECT_EMAIL]
-// Email has incorrect format
-[INCORRECT_PASSWORD_FORMAT]
-// Password has incorrect format
-[INCORRECT_PASSWORD]
-// Password has incorrect value
-[EMAIL_ALREADY_USED]
-// User with this email already exists
+```typescript
+await account.assemble();
 ```
 
-***
-``` javascript
-profile(): Promise<IProfile>
-[ACCESS_DENIED]
-```
-The method returns the profile by owner’s uuid.
-***
-``` javascript
-assemble()
-[ACCESS_DENIED, INCORRECT_TIMERANGE]
-```
-The method builds a new ship as a starter pack.
+Take control over your ship
 
-``` typescript
-[INCORRECT_TIMERANGE]
-// 6 hours have not passed since the last call
+```typescript
+const {uuid, quadrant} = instance;
+const ship = await account.getShip(uuid, quadrant);
 ```
-***
-``` javascript
-connect(): Promise<Account>
+
+Escape from the planet and explore other commands in our wiki
+
+```typescript
+await ship.escape();
 ```
-The method creates an instance of connection to the account service.
+
+You can dispose the ship if you no longer need it because it consumes 1 connection
+
+```typescript
+ship.dispose();
+```
+
+Congratulations!<br /> Please read our wiki: https://github.com/cyberspace-dev/cyberspace-sdk/wiki<br />
+You also can download the starter project from https://cyberspace.dev/assets/starters/starter.zip
