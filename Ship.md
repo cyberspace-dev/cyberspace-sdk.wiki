@@ -79,11 +79,21 @@ interface IShipDetails {
     nodes : Array<Cargo>
 }
 
+interface IEntityModel {
+    uuid    : string,
+    type    : string,
+    owner   : string,
+    body    : IShipStructure | IPlanetStructure | IAsteroidStructure |
+        ICargoStructure | IBusinessStationStructure | IScientificStationStructure,
+    nodes?  : Array<IEntityModel>,
+    parent? : {uuid: string, type: string}
+}
+
 class Ship {
 
     async explore(): Promise<IShipDetails>;
 
-    async radar(): Promise<any>;
+    async radar(): Promise<IEntityModel>;
 
     async scan(uuid: string): Promise<IShipDetails | IPlanetDetails | ICargoDetails | IStationDetails>;
 
