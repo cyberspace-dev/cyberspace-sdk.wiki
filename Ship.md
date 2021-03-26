@@ -349,6 +349,20 @@ accept(uuid: string, count?: number)
 DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
 ```
 The method accepts the deal on a <a href="planet">PLANET</a>, if you want to buy/sell <a href="minerals">MINERALS</a>, you can specify their quantity.
+``` typescript
+[LOCATION_SHOULD_BE_PLANET]
+// You should use this method only on [PLANET] or [STATION]
+[PLANET_IS_UNINHABITED]
+// You're trying to fill-up on uninhabited [PLANET]
+[DEAL_DOESNT_EXIST]
+// The specified deal does not exist
+[NO_REQUIRED_ITEM]
+// You do not have an item as expected for this deal
+[INCORRECT_COUNT]
+// You specified incorrect count
+[NOT_ENOUGH_MONEY]
+// You don't have enough money
+```
 ***
 ``` javascript
 transfer(uuid: string, type: string)
