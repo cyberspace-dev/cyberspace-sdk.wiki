@@ -77,8 +77,8 @@ class Account {
 ### **Methods**
 ``` javascript
 signin(email: string, password: string)
-[INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, CUSTOMER_NOT_ACTIVATED, 
-INCORRECT_PASSWORD, INCORRECT_CUSTOMER]
+[INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, INCORRECT_CUSTOMER,
+INCORRECT_PASSWORD, CUSTOMER_NOT_ACTIVATED]
 ```
 Validates the user and upgrade connection.
 ``` typescript
@@ -86,13 +86,14 @@ Validates the user and upgrade connection.
 // Email has incorrect format
 [INCORRECT_PASSWORD_FORMAT]
 // Password has incorrect format
-[CUSTOMER_NOT_ACTIVATED]
-// Your account is not activated yet please check your email
-[INCORRECT_PASSWORD]
-// You're trying to login with incorrect password
 [INCORRECT_CUSTOMER]
 // There is no account with this email address
+[INCORRECT_PASSWORD]
+// You're trying to login with incorrect password
+[CUSTOMER_NOT_ACTIVATED]
+// Your account is not activated yet please check your email
 ```
+
 ***
 ```javascript
 getShip(uuid: string, quadrant: Quadrants): Promise<Ship>
