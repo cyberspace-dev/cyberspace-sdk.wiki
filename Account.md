@@ -145,13 +145,13 @@ This method updates user settings or changes password if newpassw? is specified.
 ***
 ``` javascript
 profile(): Promise<IProfile>
-[ACCESS_DENIED, USER_DOESNT_EXIST]
+[ACCESS_DENIED]
 ```
 The method returns the profile by owner’s uuid.
 ***
 ``` javascript
 assemble()
-[ACCESS_DENIED, USER_DOESNT_EXIST, INCORRECT_TIMERANGE]
+[ACCESS_DENIED, INCORRECT_TIMERANGE]
 ```
 The method builds a new ship as a starter pack.
 
