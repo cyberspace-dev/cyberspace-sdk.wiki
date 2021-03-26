@@ -245,11 +245,13 @@ The method drops <a href="cargo">CARGO</a> from the <a href="ship">SHIP</a>. ([W
 ***
 ``` javascript
 warp(uuid: string)
-[ACCESS_DENIED, INCORRECT_DATA, ENGINE_NOT_EXIST, NOT_ENOUGH_POWER,
-INCORRECT_POSITION, LOCATION_SHOULD_BE_SYSTEM]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, INCORRECT_DATA, 
+ENGINE_NOT_EXIST, NOT_ENOUGH_POWER, INCORRECT_POSITION]
 ```
 The method warps to another star <a href="system">SYSTEM</a>. ([Watch](https://www.youtube.com/watch?v=qcMMSCskKZc))
 ``` typescript
+[LOCATION_SHOULD_BE_SYSTEM]
+// You should use this method only in space
 [INCORRECT_DATA]
 // You're trying to warp to non-existent start
 [ENGINE_NOT_EXIST]
@@ -258,8 +260,6 @@ The method warps to another star <a href="system">SYSTEM</a>. ([Watch](https://w
 // Your [ENGINE] equipment must have a [warp] modifier greater than the distance between stars
 [INCORRECT_POSITION]
 // You must be in the correct position to warp, see error description
-[LOCATION_SHOULD_BE_SYSTEM]
-// You should use this method only in space
 ```
 > How can I get the coordinates of star systems? Please see code below
 ``` typescript
