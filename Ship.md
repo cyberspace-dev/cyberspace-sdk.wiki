@@ -361,7 +361,7 @@ The method accepts the deal on a <a href="planet">PLANET</a>, if you want to buy
 [INCORRECT_COUNT]
 // You specified incorrect count
 [NOT_ENOUGH_MONEY]
-// You don't have enough money
+// Your [SHIP] doesn't have enough in-game coins on the balance
 ```
 ***
 ``` javascript
