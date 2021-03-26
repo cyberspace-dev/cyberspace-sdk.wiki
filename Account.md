@@ -80,7 +80,7 @@ signin(email: string, password: string)
 [INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, INCORRECT_CUSTOMER,
 INCORRECT_PASSWORD, CUSTOMER_NOT_ACTIVATED]
 ```
-The method validates the user and upgrades the connection.
+This method validates the user and upgrades the connection.
 ``` typescript
 [INCORRECT_EMAIL]
 // Email has incorrect format
@@ -99,24 +99,24 @@ The method validates the user and upgrades the connection.
 getShip(uuid: string, quadrant: Quadrants): Promise<Ship>
 [ACCESS_DENIED]
 ```
-Returns an instance of your <a href="ship">SHIP</a>
+This method returns an instance of your <a href="ship">SHIP</a>
 ***
 ```javascript
 getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>
 [ACCESS_DENIED]
 ```
-Returns an instance of your <a href="planet">PLANET</a>
+This method returns an instance of your <a href="planet">PLANET</a>
 ***
 ``` javascript
 search(uuidOrName: string): Promise<IProfile>
 ```
-Returns a details by owner’s uuid or by name.
+This method returns a details by owner’s uuid or by name.
 ***
 ``` javascript
 objects(count?: number, offset?: number): Array<IObject>
 [ACCESS_DENIED, USER_DOESNT_EXIST]
 ```
-Returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
+This method returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
 ***
 ``` javascript
 update(email: string, name: string, role: number, twitter: string, selected: number, 
@@ -124,7 +124,7 @@ password: string, newPassword?: string)
 [ACCESS_DENIED, INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
 USER_ALREADY_EXIST, USER_IN_PROGRESS]
 ```
-Updates user settings or changes password if newpassw? is specified.
+This method updates user settings or changes password if newpassw? is specified.
 
 ``` typescript
 [INCORRECT_EMAIL]
@@ -142,13 +142,13 @@ Updates user settings or changes password if newpassw? is specified.
 profile(): Promise<IProfile>
 [ACCESS_DENIED, USER_DOESNT_EXIST]
 ```
-Returns the profile by owner’s uuid.
+The method returns the profile by owner’s uuid.
 ***
 ``` javascript
 assemble()
 [ACCESS_DENIED, USER_DOESNT_EXIST, INCORRECT_TIMERANGE]
 ```
-Builds a new ship as a starter pack.
+The method builds a new ship as a starter pack.
 
 ``` typescript
 [INCORRECT_TIMERANGE]
@@ -158,4 +158,4 @@ Builds a new ship as a starter pack.
 ``` javascript
 connect(): Promise<Account>
 ```
-Creates an instance of connection to the account service.
+The method creates an instance of connection to the account service.
