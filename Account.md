@@ -56,7 +56,7 @@ class Account {
 
     async getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>;
 
-    async search(uuid: string, name: string): Promise<IProfile>;
+    async search(uuidOrName: string): Promise<IProfile>;
 
     async rankings(count: number, offset: number): Promise<Array<IProfile>>;
 
