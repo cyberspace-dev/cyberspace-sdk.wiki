@@ -72,9 +72,9 @@ class Planet {
 
     async make(type: CargoType, level: number): Promise<string>;
 
-    async sell(price: number, target: string): Promise<string>;
+    async sell(uuid: string, price: number): Promise<string>;
 
-    async buy(price: number, expected: string, count: number): Promise<string>;
+    async buy(expected: CargoType, price: number, count?: number): Promise<string>;
 
     async close(uuid: string);
 
@@ -94,7 +94,7 @@ Method returns <a href="planet">PLANET</a> details.
 make(type: CargoType, level: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_PAYLOAD, MINERALS_ARE_MISSING, NOT_ENOUGH_MINERALS]
 ```
-Method initiates the procedure of creating a <a href="cargo">CARGO</a> with the specified type and generation and returns uuid of the <a href="cargo">CARGO</a>. It consumes <a href="minerals">MINERALS</a>. Declared amount of <a href="minerals">MINERALS</a> must be on the <a href="cargo">PLANET</a> at the time the method is called. The quantity is shown in the table below.
+This method initiates the procedure of creating a <a href="cargo">CARGO</a> with the specified type and generation and returns uuid of the <a href="cargo">CARGO</a>. It consumes <a href="minerals">MINERALS</a>. Declared amount of <a href="minerals">MINERALS</a> must be on the <a href="cargo">PLANET</a> at the time the method is called. The quantity is shown in the table below.
 
 | Quality  | Level | Amount |
 | - | - | - |
@@ -119,7 +119,7 @@ Method initiates the procedure of creating a <a href="cargo">CARGO</a> with the 
 sell(uuid: string, price: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_DATA, CARGO_DOESNT_EXIST]
 ```
-Method creates a deal for the sale of <a href="cargo">CARGO</a> on the <a href="cargo">PLANET</a> with the specified uuid and price. Returns uuid of the deal.
+This method creates a deal for the sale of <a href="cargo">CARGO</a> on the <a href="cargo">PLANET</a> with the specified uuid and price. Returns uuid of the deal.
 ``` typescript
 [INCORRECT_DATA]
 // You're sending incorrect uuid or price, the price must be a positive integer
@@ -128,10 +128,10 @@ Method creates a deal for the sale of <a href="cargo">CARGO</a> on the <a href="
 ```
 ***
 ``` javascript
-buy(type: CargoType, price: number, count?: number): Promise<string>
+buy(expected: CargoType, price: number, count?: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_DATA]
 ```
-Method creates a deal for the purchase of <a href="cargo">CARGO</a> on the <a href="planet">PLANET</a> with the specified uuid and price. Returns uuid of the deal.
+This method creates a deal for the purchase of <a href="cargo">CARGO</a> on the <a href="planet">PLANET</a> with the specified type and price. Returns uuid of the deal.
 ``` typescript
 [INCORRECT_DATA]
 // You're sending incorrect type, price or count
@@ -141,7 +141,7 @@ Method creates a deal for the purchase of <a href="cargo">CARGO</a> on the <a hr
 close(uuid: string)
 [ACCESS_DENIED, DEAL_DOESNT_EXIST]
 ```
-Method closes a deal by uuid.
+This method closes a deal by uuid.
 ``` typescript
 [DEAL_DOESNT_EXIST]
 // The deal with this uuid does not exist on [PLANET]
