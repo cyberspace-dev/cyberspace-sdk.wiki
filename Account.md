@@ -127,7 +127,7 @@ This method returns an array of your own objects. You can create a new <a href="
 update(email: string, name: string, role: number, twitter: string, selected: number, 
 password: string, newPassword?: string)
 [ACCESS_DENIED, INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, 
-USER_ALREADY_EXIST, USER_IN_PROGRESS]
+INCORRECT_PASSWORD, EMAIL_ALREADY_USED]
 ```
 This method updates user settings or changes password if newpassw? is specified.
 
@@ -136,10 +136,10 @@ This method updates user settings or changes password if newpassw? is specified.
 // Email has incorrect format
 [INCORRECT_PASSWORD_FORMAT]
 // Password has incorrect format
-[USER_ALREADY_EXIST]
+[INCORRECT_PASSWORD]
+// Password has incorrect value
+[EMAIL_ALREADY_USED]
 // User with this email already exists
-[USER_IN_PROGRESS]
-// User creation process not completed
 ```
 
 ***
