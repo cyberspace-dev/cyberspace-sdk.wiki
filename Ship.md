@@ -134,13 +134,13 @@ class Ship {
 explore(): Promise<IShipDetails>
 [ACCESS_DENIED]
 ```
-Method returns <a href="ship">SHIP</a> details.
+The method returns <a href="ship">SHIP</a> details.
 ***
 ``` javascript
 radar(): Promise<any>
 [ACCESS_DENIED, NO_RADAR]
 ```
-Method returns simple data (only necessary data, if you want to see full details, pls see .scan) about space objects near you.
+The method returns simple data (only necessary data, if you want to see full details, pls see .scan) about space objects near you.
 ``` typescript
 [NO_RADAR] 
 // Your [RADAR] is not equipped, please check 'body.radar' slot on your [SHIP]
@@ -150,7 +150,7 @@ Method returns simple data (only necessary data, if you want to see full details
 scan(uuid: string): Promise<IShipDetails | IPlanetDetails | ICargoDetails | IStationDetails>
 [ACCESS_DENIED, NO_TARGET, NO_RADAR, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method returns full data about a space object if your <a href="equipment">SCANNER</a> is stronger than its <a href="equipment">PROTECTOR</a>. The distance depends on the power of <a href="equipment">RADAR</a>.
+The method returns full data about a space object if your <a href="equipment">SCANNER</a> is stronger than its <a href="equipment">PROTECTOR</a>. The distance depends on the power of <a href="equipment">RADAR</a>.
 ``` typescript
 [NO_TARGET]
 // You're trying to scan non-existent object in space
@@ -164,7 +164,7 @@ Method returns full data about a space object if your <a href="equipment">SCANNE
 equip(slot: string, uuid: string)
 [ACCESS_DENIED, CANT_EQUIP]
 ```
-Method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
+The method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
 > This method doesn't work for <a href="equipment">HULL</a> equipment, to change <a href="equipment">HULL</a> equipment you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>.
 ``` typescript
 [CANT_EQUIP]
@@ -175,7 +175,7 @@ Method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
 unequip(slot: string)
 [ACCESS_DENIED, CANT_UNEQUIP]
 ```
-Method dismantles a specified slot. 
+The method dismantles a specified slot. 
 > This method doesn't work for <a href="equipment">HULL</a>, to change <a href="equipment">HULL</a> you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>. 
 ``` typescript
 [CANT_UNEQUIP]
@@ -186,7 +186,7 @@ Method dismantles a specified slot.
 landing(uuid: string)
 [ACCESS_DENIED, CANT_LANDING, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="stations">STATION</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
+The method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="stations">STATION</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
 ``` typescript
 [CANT_LANDING]
 // The distance between the [SHIP] and a target should be less than 50.
@@ -198,7 +198,7 @@ Method initiates the procedure of landing on the <a href="planet">PLANET</a> or 
 move(x: number, y: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, CARGO_TOO_HEAVY]
 ```
-Method initiates the process of moving the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))
+The method initiates the process of moving the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))
 > Affected: `Ship`  
 > Formula: `Speed = (Hull.TOTAL_HP - Hull.WEIGHT) / Hull.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
 ``` typescript
@@ -214,7 +214,7 @@ grab(uuid: string)
 [ACCESS_DENIED, NOT_READY, NOT_CARGO, OUT_OF_RANGE, 
 GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 ```
-Grab <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
+The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
 
 > If you want to grab [MINERALS] but the power (traction) of your [GRIPPER] is not enough then you can use the .attack method to split them into smaller pieces. Example: ship.attack('uuid', [1]);
 
@@ -235,7 +235,7 @@ Grab <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/
 drop(uuid: string)
 [ACCESS_DENIED, CANT_DROP, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Drop <a href="cargo">CARGO</a> from the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
+The method drops <a href="cargo">CARGO</a> from the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
 ``` typescript
 [CANT_DROP]
 // You can't drop a [CARGO] because it's currently equipped, please unequip and try again
@@ -248,7 +248,7 @@ warp(uuid: string)
 [ACCESS_DENIED, INCORRECT_DATA, ENGINE_NOT_EXIST, NOT_ENOUGH_POWER,
 INCORRECT_POSITION, LOCATION_SHOULD_BE_SYSTEM]
 ```
-Warp to another star <a href="system">SYSTEM</a>. ([Watch](https://www.youtube.com/watch?v=qcMMSCskKZc))
+The method warps to another star <a href="system">SYSTEM</a>. ([Watch](https://www.youtube.com/watch?v=qcMMSCskKZc))
 ``` typescript
 [INCORRECT_DATA]
 // You're trying to warp to non-existent start
@@ -272,7 +272,7 @@ console.log(sector);
 attack(uuid: string, weapons: Array<number>): Promise<Array<{status: boolean, reason: string}>>
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, ZERO_WEAPONS]
 ```
-Attack the target with specified <a href="equipment">WEAPON</a>. ([Watch](https://www.youtube.com/watch?v=XdKpRDNGOT8))
+The method attacks the target with specified <a href="equipment">WEAPON</a>. ([Watch](https://www.youtube.com/watch?v=XdKpRDNGOT8))
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
@@ -298,7 +298,7 @@ Attack the target with specified <a href="equipment">WEAPON</a>. ([Watch](https:
 escape()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
-Escape from the current <a href="planet">PLANET</a> or <a href="planet">STATION</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
+The method escapes from the current <a href="planet">PLANET</a> or <a href="planet">STATION</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on [PLANET] or [STATION]
@@ -309,7 +309,7 @@ fuel()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_TANK, NOT_ENOUGH_MONEY]
 ```
-Fill a full <a href="equipment">TANK</a>. Method consumes 10 in-game coins for each unit of volume.
+The method fills a full <a href="equipment">TANK</a>. Method consumes 10 in-game coins for each unit of volume.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on [PLANET] or [STATION]
@@ -326,7 +326,7 @@ repair()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_HULL, NOT_ENOUGH_MONEY]
 ```
-Repair the <a href="equipment">HULL</a>. Method consumes 1 in-game coin for each missing point.
+The method repairs the <a href="equipment">HULL</a>. Method consumes 1 in-game coin for each missing point.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on [PLANET] or [STATION]
@@ -343,7 +343,7 @@ accept(uuid: string, count?: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
 ```
-Accept the deal on a <a href="planet">PLANET</a>, if you want to buy/sell <a href="minerals">MINERALS</a>, you can specify their quantity.
+The method accepts the deal on a <a href="planet">PLANET</a>, if you want to buy/sell <a href="minerals">MINERALS</a>, you can specify their quantity.
 ***
 ``` javascript
 transfer(uuid: string, type: string)
@@ -356,7 +356,7 @@ Transfer <a href="cargo">CARGO</a> from your <a href="ship">SHIP</a> to the <a h
 apply(type: CommandType, payload?: any)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET]
 ```
-Apply a specific command in a specific place.
+The method applies a specific command in a specific place.
 
 ```typescript
 export enum CommandType {
