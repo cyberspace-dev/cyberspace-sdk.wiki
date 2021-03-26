@@ -370,6 +370,14 @@ transfer(uuid: string, type: string)
 CARGO_DOESNT_EXIST, CURRENTLY_EQUIPPED]
 ```
 Transfer <a href="cargo">CARGO</a> from your <a href="ship">SHIP</a> to the <a href="planet">PLANET</a> you own.
+``` typescript
+[LOCATION_SHOULD_BE_PLANET]
+// You should use this method only on [PLANET] or [STATION]
+[INCORRECT_OWNERSHIP]
+// You can transfer equipment only to your own [PLANET].
+[CARGO_DOESNT_EXIST]
+// You are trying to transfer a non-existent [CARGO].
+```
 ***
 ``` javascript
 apply(type: CommandType, payload?: any)
