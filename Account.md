@@ -80,7 +80,7 @@ signin(email: string, password: string)
 [INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, INCORRECT_CUSTOMER,
 INCORRECT_PASSWORD, CUSTOMER_NOT_ACTIVATED]
 ```
-Validates the user and upgrade connection.
+The method validates the user and upgrades the connection.
 ``` typescript
 [INCORRECT_EMAIL]
 // Email has incorrect format
