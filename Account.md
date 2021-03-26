@@ -114,8 +114,8 @@ This method returns a details by owner’s uuid or by name.
 ***
 ``` javascript
 rankings(count: number, offset: number): Promise<Array<IProfile>>
+```
 This method returns the array of users who are competing in the rating table.
-
 ***
 ``` javascript
 objects(count?: number, offset?: number): Array<IObject>
