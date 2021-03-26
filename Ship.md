@@ -162,24 +162,26 @@ The method returns full data about a space object if your <a href="equipment">SC
 ***
 ``` javascript
 equip(slot: string, uuid: string)
-[ACCESS_DENIED, CANT_EQUIP]
+[ACCESS_DENIED, INCORRECT_CARGO_TYPE]
 ```
 The method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
 > This method doesn't work for <a href="equipment">HULL</a> equipment, to change <a href="equipment">HULL</a> equipment you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>.
 ``` typescript
-[CANT_EQUIP]
+[INCORRECT_CARGO_TYPE]
 // You're sending incorrect slot or the [CARGO] with the specified uuid does not exist
 ```
 ***
 ``` javascript
 unequip(slot: string)
-[ACCESS_DENIED, CANT_UNEQUIP]
+[ACCESS_DENIED, CANT_UNEQUIP_HULL, SLOT_IS_EMPTY]
 ```
 The method dismantles a specified slot. 
 > This method doesn't work for <a href="equipment">HULL</a>, to change <a href="equipment">HULL</a> you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>. 
 ``` typescript
-[CANT_UNEQUIP]
-// You're sending incorrect slot
+[CANT_UNEQUIP_HULL]
+// You're trying to unequip [HULL] please see the corresponding service in the [SCIENTIFIC STATION]
+[SLOT_IS_EMPTY]
+// You're trying to unequip empty slot.
 ```
 ***
 ``` javascript
