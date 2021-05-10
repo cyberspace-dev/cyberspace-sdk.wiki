@@ -154,13 +154,13 @@ Protector is needed to reduce the amount of incoming damage
 | Quality  | Level | Reduce |
 | - | - | - |
 | Trash  | 1 | 1 |
-| Low  | 2-6 | 2-6 |
-| Medium | 7-11 | 7-11 |
-| High | 12-15 | 12-15 |
-| Best | 16-20 | 16-20 |
-| Perfect | 21-25 | 21-25 |
-| Ultra | 26-30 | 26-30 |
-| Incredible | 31-40 | 31-40 |
+| Low  | 2 | 2-6 |
+| Medium | 3 | 7-11 |
+| High | 4 | 12-15 |
+| Best | 5 | 16-20 |
+| Perfect | 6 | 21-25 |
+| Ultra | 7 | 26-30 |
+| Incredible | 8 | 31-40 |
 
 ***
 
