@@ -136,13 +136,13 @@ Gripper is necessary for lifting <a href="cargo">CARGOES</a> from space to the <
 | Quality  | Level | Traction | Distance |
 | - | - | - | - |
 | Trash  | 1 | 10 | 100 |
-| Low  | 2  | 20 | 100 |
-| Medium | 3 | 30 | 100 |
-| High | 4 | 40 | 100 |
-| Best | 5 | 50 | 100 |
-| Perfect | 6 | 60 | 100 |
-| Ultra | 7 | 70 | 100 |
-| Incredible | 8 | 80 | 100 |
+| Low  | 2  | 25 | 100 |
+| Medium | 3 | 50 | 100 |
+| High | 4 | 75 | 100 |
+| Best | 5 | 125 | 100 |
+| Perfect | 6 | 150 | 100 |
+| Ultra | 7 | 175 | 100 |
+| Incredible | 8 | 200 | 100 |
 
 ***
 
