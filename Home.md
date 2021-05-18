@@ -10,6 +10,9 @@ Cyberspace.dev - online game for developers! The game has a fairly simple game m
 
 Our website: https://cyberspace.dev
 
+### **Support**
+If you need help please join our Discord channel: https://discord.com/invite/VczuqxPP2W
+
 ### **Quotas**
 
 Max requests: <b>5</b> p/s <br/>
@@ -76,6 +79,3 @@ ship.dispose();
 
 Congratulations!<br /> Please read our wiki: https://github.com/cyberspace-dev/cyberspace-sdk/wiki<br />
 You also can download the starter project from https://cyberspace.dev/assets/starters/starter.zip
-
-### **Support**
-If you need help please join our Discord channel: https://discord.com/invite/VczuqxPP2W
