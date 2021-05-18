@@ -74,5 +74,9 @@ You can dispose the ship if you no longer need it because it consumes 1 connecti
 ship.dispose();
 ```
 
+### **SUPPORT**
+If you need help please join our Discord channel: https://discord.com/invite/VczuqxPP2W
+
+
 Congratulations!<br /> Please read our wiki: https://github.com/cyberspace-dev/cyberspace-sdk/wiki<br />
 You also can download the starter project from https://cyberspace.dev/assets/starters/starter.zip
