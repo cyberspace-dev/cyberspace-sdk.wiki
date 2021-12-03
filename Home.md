@@ -16,7 +16,6 @@ If you need help please join our Discord channel: https://discord.com/invite/Vcz
 ### **Quotas**
 
 Max requests: <b>5</b> p/s <br/>
-Max connections: <b>20</b> p/ip
 
 ### **Quick start**
 
