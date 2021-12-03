@@ -52,9 +52,9 @@ class Account {
 
     async signin(email: string, password: string);
 
-    async getShip(uuid: string, quadrant: Quadrants): Promise<Ship>;
+    async getShip(uuid: string, system: string): Promise<Ship>;
 
-    async getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>;
+    async getPlanet(uuid: string, system: string): Promise<Planet>;
 
     async search(uuidOrName: string): Promise<IProfile>;
 
