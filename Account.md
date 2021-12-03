@@ -7,7 +7,7 @@ Game account provides storage of space objects owned by user. It also contains s
 If you are trying to connect from the frontend side then use the following code to disable CORS.
 
 ```typescript
-Utils.disableCORS = true;
+Utils.disableCheck = true;
 ```
 
 ### **Types**
@@ -21,7 +21,7 @@ interface IObject {
     uuid     : string,
     type     : string,
     parent   : string,
-    quadrant : Quadrants,
+    system   : string,
     body: {
         view   : string
         vector : {
