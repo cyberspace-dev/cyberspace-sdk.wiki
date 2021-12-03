@@ -95,13 +95,13 @@ This method validates the user and upgrades the connection.
 ```
 ***
 ```javascript
-getShip(uuid: string, quadrant: Quadrants): Promise<Ship>
+getShip(uuid: string, system: string): Promise<Ship>
 [ACCESS_DENIED]
 ```
 This method returns an instance of your <a href="ship">SHIP</a>
 ***
 ```javascript
-getPlanet(uuid: string, quadrant: Quadrants): Promise<Planet>
+getPlanet(uuid: string, system: string): Promise<Planet>
 [ACCESS_DENIED]
 ```
 This method returns an instance of your <a href="planet">PLANET</a>
