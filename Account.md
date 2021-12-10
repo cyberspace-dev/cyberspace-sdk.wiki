@@ -117,7 +117,7 @@ rankings(count: number, offset: number): Promise<Array<IProfile>>
 This method returns the array of users who are competing in the rating table.
 ***
 ``` javascript
-objects(count?: number, offset?: number): Promise<Array<IObject>>
+objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>
 [ACCESS_DENIED]
 ```
 This method returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
