@@ -60,6 +60,8 @@ class Account {
 
     async rankings(count: number, offset: number): Promise<Array<IProfile>>;
 
+    async starmap(quadrant: Quadrants): Promise<any>;
+
     async objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>;
 
     async update(email: string, name: string, role: number, twitter: string, selected: number, 
@@ -115,6 +117,11 @@ This method returns a details by owner’s uuid or by name.
 rankings(count: number, offset: number): Promise<Array<IProfile>>
 ```
 This method returns the array of users who are competing in the rating table.
+***
+``` javascript
+async starmap(quadrant: Quadrants): Promise<any>
+```
+This method returns an object containing information about a specific quadrant.
 ***
 ``` javascript
 objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>
