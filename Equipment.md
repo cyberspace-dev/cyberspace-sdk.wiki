@@ -43,14 +43,14 @@ Engine is the main element of the <a href="ship">SHIP</a>, which gives it the ab
 
 | Quality  | Level | Speed | Warp distance |
 | - | - | - | - |
-| Trash  | 1 | 8 | 10 |
-| Low  | 2  | 10 | 12-14 |
-| Medium | 3 | 12 | 16-18 |
-| High | 4 | 14 | 20-22 |
-| Best | 5 | 17 | 24-26 |
-| Perfect | 6 | 20 | 28-30 |
-| Ultra | 7 | 23 | 32-34 |
-| Incredible | 8 | 27 | 36-38 |
+| Trash  | 1 | 10-19 | 10-12 |
+| Low  | 2  | 20-29 | 14-16 |
+| Medium | 3 | 30-39 | 18-20 |
+| High | 4 | 40-49 | 22-24 |
+| Best | 5 | 50-59 | 26-28 |
+| Perfect | 6 | 60-69 | 30-32 |
+| Ultra | 7 | 70-79 | 34-36 |
+| Incredible | 8 | 80-89 | 38-40 |
 
 ***
 
