@@ -1,10 +1,10 @@
 ### **Description**
 
-Game account provides storage of space objects owned by user. It also contains some personal information about the user, his email address, nickname or amount of money in usdc (stablecoin).
+Game account provides storage of space objects owned by user. It also contains some personal information about the user, his email address, nickname or amount of money in BUSD (stablecoin).
 
 ### **Attention**
 
-If you are trying to connect from the frontend side then use the following code to disable CORS.
+If you are trying to connect from the frontend side then use the following code to disable check.
 
 ```typescript
 Utils.disableCheck = true;
@@ -60,7 +60,7 @@ class Account {
 
     async rankings(count: number, offset: number): Promise<Array<IProfile>>;
 
-    async objects(count?: number, offset?: number): Promise<Array<IObject>>;
+    async objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>;
 
     async update(email: string, name: string, role: number, twitter: string, selected: number, 
     password: string, newPassword?: string);
