@@ -119,7 +119,7 @@ rankings(count: number, offset: number): Promise<Array<IProfile>>
 This method returns the array of users who are competing in the rating table.
 ***
 ``` javascript
-async starmap(quadrant: Quadrants): Promise<any>
+starmap(quadrant: Quadrants): Promise<any>
 ```
 This method returns an object containing information about a specific quadrant.
 ***
