@@ -12,7 +12,7 @@ Utils.disableCheck = true;
 
 ### **Types**
 
-```javascript
+```typescript
 enum Quadrants {
    FEDERATION = 'FEDERATION'
 }
