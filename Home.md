@@ -4,11 +4,11 @@
 
 ### **Description**
 
-Greetings, pilot!
+Greetings, pilot! 
 
-Do you consider yourself a prolific coder?
-Are you ready to discover the wild frontiers of cyberspace.dev?
-Will you pitch yourself against the others just like you to win the grand prize?
+Do you consider yourself a prolific coder? <br>
+Are you ready to discover the wild frontiers of cyberspace.dev?<br>
+Will you pitch yourself against the others just like you to win the grand prize? 
 
 Come join the battle at cyberspace.dev, where knowledge is your most powerful weapon!
 
@@ -20,36 +20,36 @@ Max requests: <b>10</b> p/s <br/>
 
 ### **Quick start**
 
-Install module as npm package
+Install module as npm package.
 
 ```typescript
 npm install @cyberspace-dev/sdk
 ```
 
-Import type from package
+Import type from package.
 
 ```typescript
 import {Account} from "@cyberspace-dev/sdk";
 ```
 
-If you are trying to connect from the frontend side then use the following code to disable version checker
+If you are trying to connect from the frontend side then use the following code to disable version checker.
 
 ```typescript
 Utils.disableCheck = true;
 ```
 
-Connect to account service and signin
+Connect to account service and signin.
 
 ```typescript
 const account = await Account.connect();
 await account.signin('your@email.com', 'password');
 ```
 
-Look at objects you own and select any ship
+Look at objects you own and select any ship.
 
 ```typescript
 const {objects} = await account.objects();
-const instance = objects.find((object: any) => object.type === 'Ship');
+const {uuid} = objects.find((object: any) => object.type === 'Ship');
 ```
 
 If you don't have a ship yet, use the following method to create a new one.
@@ -58,23 +58,23 @@ If you don't have a ship yet, use the following method to create a new one.
 await account.assemble();
 ```
 
-Take control over your ship
+Take control over your ship.
 
 ```typescript
-const ship = await account.getShip(instance.uuid, instance.system);
+const ship = await account.getShip(uuid);
 ```
 
-Escape from the planet and explore other commands in our wiki
+Escape from the planet and explore other commands in our wiki.
 
 ```typescript
 await ship.escape();
 ```
 
-You can dispose the ship if you no longer need it because it consumes 1 connection
+You can dispose the ship if you no longer need it.
 
 ```typescript
 ship.dispose();
 ```
 
-Congratulations!<br /> Please read our wiki: https://github.com/cyberspace-dev/cyberspace-sdk/wiki <br>
+Congratulations!<br /> Please read our wiki: https://github.com/cyberspace-dev/cyberspace-sdk/wiki <br />
 You also can download the starter project from https://cyberspace.dev/assets/starter/nodejs.zip
