@@ -1,25 +1,25 @@
 <ul>
-<li><a href="home"><b>Home</b></a></li>
-<li><a href="account"><b>Account</b></a></li>
-<li><a href="system"><b>System</b></a></li>
+<li><a href="Home"><b>Home</b></a></li>
+<li><a href="Account"><b>Account</b></a></li>
+<li><a href="System"><b>System</b></a></li>
 <ul>
-<li><a href="star"><b>Star</b></a></li>
-<li><a href="planet"><b>Planet</b></a></li>
-<li><a href="ship"><b>Ship</b></a></li>
-<li><a href="asteroid"><b>Asteroid</b></a></li>
-<li><a href="cargo"><b>Cargo</b></a></li>
+<li><a href="Star"><b>Star</b></a></li>
+<li><a href="Planet"><b>Planet</b></a></li>
+<li><a href="Ship"><b>Ship</b></a></li>
+<li><a href="Asteroid"><b>Asteroid</b></a></li>
+<li><a href="Cargo"><b>Cargo</b></a></li>
 <ul>
-<li><a href="minerals"><b>Minerals</b></a></li>
-<li><a href="equipment"><b>Equipment</b></a></li>
+<li><a href="Minerals"><b>Minerals</b></a></li>
+<li><a href="Equipment"><b>Equipment</b></a></li>
 <ul>
-<li><a href="artifact"><b>Artifact</b></a></li>
+<li><a href="Artifact"><b>Artifact</b></a></li>
 </ul>
 </ul>
-<li><a href="stations"><b>Stations</b></a></li>
+<li><a href="Stations"><b>Stations</b></a></li>
 <ul>
-<li><a href="business-station"><b>Business</b></a></li>
-<li><a href="scientific-station"><b>Scientific</b></a></li>
+<li><a href="Business-station"><b>Business</b></a></li>
+<li><a href="Scientific-station"><b>Scientific</b></a></li>
 </ul>
 </ul>
-<li><a href="motivation"><b>Motivation</b></a></li>
+<li><a href="Motivation"><b>Motivation</b></a></li>
 </ul>
