@@ -52,9 +52,9 @@ class Account {
 
     async signin(email: string, password: string);
 
-    async getShip(uuid: string, system: string): Promise<Ship>;
+    async getShip(uuid: string): Promise<Ship>;
 
-    async getPlanet(uuid: string, system: string): Promise<Planet>;
+    async getPlanet(uuid: string): Promise<Planet>;
 
     async search(uuidOrName: string): Promise<IProfile>;
 
@@ -97,13 +97,13 @@ This method validates the user and upgrades the connection.
 ```
 ***
 ```javascript
-getShip(uuid: string, system: string): Promise<Ship>
+getShip(uuid: string): Promise<Ship>
 [ACCESS_DENIED]
 ```
 This method returns an instance of your <a href="ship">SHIP</a>
 ***
 ```javascript
-getPlanet(uuid: string, system: string): Promise<Planet>
+getPlanet(uuid: string): Promise<Planet>
 [ACCESS_DENIED]
 ```
 This method returns an instance of your <a href="planet">PLANET</a>
