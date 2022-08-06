@@ -203,18 +203,24 @@ unequip(slot: string)
 [ACCESS_DENIED, CANT_UNEQUIP_HULL, SLOT_IS_EMPTY]
 ```
 The method dismantles a specified slot. 
-> This method doesn't work for <a href="equipment">HULL</a>, to change <a href="equipment">HULL</a> you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>. 
+> This method doesn't work for <a href="equipment">HULL</a>, you can change the HULL only via changing your JOB.
 ``` typescript
 [CANT_UNEQUIP_HULL]
-// You're trying to unequip [HULL] please see the corresponding service in the [SCIENTIFIC STATION]
+// You're trying to unequip [HULL].
 [SLOT_IS_EMPTY]
 // You're trying to unequip empty slot.
 ```
+***
 ``` javascript
 learn(type: number)
 [ACCESS_DENIED]
 ```
-The method learn an abbility specified by type. See here full list of abilities.
+The method learn an ability specified by type. See your JOB page to understand all abilities. Consumes 1 skill point L2 or L4.
+***
+``` javascript
+skill(type: number, payload: any)
+```
+The method use a specified skill, this skill should be learned by method learn. See your JOB page to understand payload for each skill.
 ***
 ``` javascript
 landing(uuid: string)
