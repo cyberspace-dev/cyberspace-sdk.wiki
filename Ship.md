@@ -398,9 +398,13 @@ The method repairs the <a href="equipment">HULL</a>. Method consumes 1 in-game c
 ***
 ``` javascript
 overview()
-[ACCESS_DENIED]
+[ACCESS_DENIED, NO_QUEST]
 ```
 The method returns details of your current quest.
+``` typescript
+[NO_QUEST]
+// You don't have a quest
+```
 ***
 ``` javascript
 answer(selected: number)
