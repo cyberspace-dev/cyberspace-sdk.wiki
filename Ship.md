@@ -223,10 +223,12 @@ The method learns an ability specified by type. See your JOB page to understand 
 ***
 ``` javascript
 skill(type: number, payload: any)
-[ACCESS_DENIED, SKILL_IS_NOT_ACTIVE, SKILL_ON_COOLDOWN, NOT_ENOUGH_POWER]
+[ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, SKILL_IS_NOT_ACTIVE, SKILL_ON_COOLDOWN, NOT_ENOUGH_POWER]
 ```
 The method uses a specified skill, this skill should be learned by method learn. See your JOB page to understand a payload for each type of skill.
 ``` typescript
+[LOCATION_SHOULD_BE_SYSTEM]
+// You should use this method only in space
 [SKILL_IS_NOT_ACTIVE]
 // You can use only active skills.
 [SKILL_ON_COOLDOWN]
