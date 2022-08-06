@@ -389,6 +389,12 @@ overview()
 The method returns details of your current quest.
 ***
 ``` javascript
+answer(selected: number)
+[ACCESS_DENIED]
+```
+The method send an answer specified by number and process quest to the next step.
+***
+``` javascript
 accept(uuid: string, count?: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
