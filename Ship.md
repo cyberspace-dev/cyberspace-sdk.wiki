@@ -213,15 +213,27 @@ The method dismantles a specified slot.
 ***
 ``` javascript
 learn(type: number)
-[ACCESS_DENIED]
+[ACCESS_DENIED, JOB_L3_IS_NOT_ABLE_TO_LEARN]
 ```
 The method learns an ability specified by type. See your JOB page to understand all abilities. Consumes 1 skill point L2 or L4.
+``` typescript
+[JOB_L3_IS_NOT_ABLE_TO_LEARN]
+// You can learn skills only for L2 or L4 jobs.
+```
 ***
 ``` javascript
 skill(type: number, payload: any)
-[ACCESS_DENIED]
+[ACCESS_DENIED, SKILL_IS_NOT_ACTIVE, SKILL_ON_COOLDOWN, NOT_ENOUGH_POWER]
 ```
 The method uses a specified skill, this skill should be learned by method learn. See your JOB page to understand a payload for each type of skill.
+``` typescript
+[SKILL_IS_NOT_ACTIVE]
+// You can use only active skills.
+[SKILL_ON_COOLDOWN]
+// You can use this skill when the cooldown is up.
+[NOT_ENOUGH_POWER]
+// Please make sure that your POWER is enough.
+```
 ***
 ``` javascript
 landing(uuid: string)
