@@ -392,7 +392,7 @@ The method returns details of your current quest.
 answer(selected: number)
 [ACCESS_DENIED]
 ```
-The method send an answer specified by number and process quest to the next step.
+The method sends an answer specified by number and process quest to the next step.
 ***
 ``` javascript
 accept(uuid: string, count?: number)
