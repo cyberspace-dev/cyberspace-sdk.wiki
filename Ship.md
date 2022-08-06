@@ -348,7 +348,7 @@ The method escapes from the current <a href="planet">PLANET</a> or <a href="plan
 ```
 ***
 ``` javascript
-fuel()
+refuel()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_TANK, NOT_ENOUGH_MONEY]
 ```
@@ -380,6 +380,11 @@ The method repairs the <a href="equipment">HULL</a>. Method consumes 1 in-game c
 [NOT_ENOUGH_MONEY]
 // Your [SHIP] doesn't have enough in-game coins on the balance
 ```
+***
+``` javascript
+overview()
+```
+The method returns details of your current quest.
 ***
 ``` javascript
 accept(uuid: string, count?: number)
