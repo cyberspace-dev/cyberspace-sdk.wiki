@@ -215,12 +215,13 @@ The method dismantles a specified slot.
 learn(type: number)
 [ACCESS_DENIED]
 ```
-The method learn an ability specified by type. See your JOB page to understand all abilities. Consumes 1 skill point L2 or L4.
+The method learns an ability specified by type. See your JOB page to understand all abilities. Consumes 1 skill point L2 or L4.
 ***
 ``` javascript
 skill(type: number, payload: any)
+[ACCESS_DENIED]
 ```
-The method use a specified skill, this skill should be learned by method learn. See your JOB page to understand payload for each skill.
+The method uses a specified skill, this skill should be learned by method learn. See your JOB page to understand a payload for each type of skill.
 ***
 ``` javascript
 landing(uuid: string)
@@ -383,6 +384,7 @@ The method repairs the <a href="equipment">HULL</a>. Method consumes 1 in-game c
 ***
 ``` javascript
 overview()
+[ACCESS_DENIED]
 ```
 The method returns details of your current quest.
 ***
