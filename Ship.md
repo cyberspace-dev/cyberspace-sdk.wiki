@@ -47,46 +47,65 @@ interface IAttackResult {
     reason: string
 }
 
-interface IShipDetails {
-    uuid  : string,
-    type  : string,
-    owner : string,
-    body  : {
-        vector    : {x: number, y: number, a: number},
-        view      : string;
-        size      : number;
-        balance   : number,
-        hull      : ISlot;
-        engine    : ISlot;
-        tank      : ISlot;
-        radar     : ISlot;
-        scanner   : ISlot;
-        droid     : ISlot;
-        gripper   : ISlot;
-        protector : ISlot;
-        weapon1   : ISlot;
-        weapon2   : ISlot;
-        weapon3   : ISlot;
-        weapon4   : ISlot;
-        weapon5   : ISlot;
-        artifact1 : ISlot;
-        artifact2 : ISlot;
-        artifact3 : ISlot;
-        artifact4 : ISlot;
-        target    : any;
-        boost     : number;
-    },
-    nodes : Array<Cargo>
+interface IBShip extends IBBillable {
+
+    shield: number;
+
+    grade: {
+        level               : number;
+        exp_current         : number;
+        exp_required        : number;
+        _v                  : number;
+    }
+
+    skills: {
+        points: Array<any>,
+        abilities: {
+            [key: string]   : number;
+            _v              : number;
+        }
+        _v                  : number;
+    }
+
+    slots: {
+        [Slot.HULL]         : ISlot;
+        [Slot.ENGINE]       : ISlot;
+        [Slot.TANK]         : ISlot;
+        [Slot.RADAR]        : ISlot;
+        [Slot.SCANNER]      : ISlot;
+        [Slot.DROID]        : ISlot;
+        [Slot.GRIPPER]      : ISlot;
+        [Slot.PROTECTOR]    : ISlot;
+        [Slot.WEAPON1]      : ISlot;
+        [Slot.WEAPON2]      : ISlot;
+        [Slot.WEAPON3]      : ISlot;
+        [Slot.WEAPON4]      : ISlot;
+        [Slot.WEAPON5]      : ISlot;
+        [Slot.ARTIFACT1]    : ISlot;
+        [Slot.ARTIFACT2]    : ISlot;
+        [Slot.ARTIFACT3]    : ISlot;
+        [Slot.ARTIFACT4]    : ISlot;
+        _v                  : number;
+    }
+
+    quest?      : any;
+    target?     : any;
+    ensurance?  : string;
+
 }
 
 interface IEntityModel {
-    uuid    : string,
-    type    : string,
-    owner   : string,
-    body    : IShipStructure | IPlanetStructure | IAsteroidStructure |
-        ICargoStructure | IBusinessStationStructure | IScientificStationStructure,
-    nodes?  : Array<IEntityModel>,
-    parent? : {uuid: string, type: string}
+
+    uuid        : string;
+    owner       : string;
+    type        : number;
+    view        : number;
+    parent      : string;
+
+    body        : IBShip;
+    nodes?      : Array<IEntityModel>;
+    metadata?   : any;
+
 }
 
 class Ship {
@@ -100,6 +119,10 @@ class Ship {
     async equip(slot: string, uuid: string);
 
     async unequip(slot: string);
+
+    async learn(type: number);
+
+    async skill(type: number, payload: any);
 
     async landing(uuid: string);
 
@@ -115,11 +138,15 @@ class Ship {
 
     async escape();
 
-    async fuel();
+    async refuel();
 
     async repair();
 
     async accept(uuid: string, count?: number);
+
+    async overview();
+
+    async answer(selected: number);
 
     async transfer(uuid: string, type: string);
 
@@ -183,6 +210,11 @@ The method dismantles a specified slot.
 [SLOT_IS_EMPTY]
 // You're trying to unequip empty slot.
 ```
+``` javascript
+learn(type: number)
+[ACCESS_DENIED]
+```
+The method learn an abbility specified by type. See here full list of abilities.
 ***
 ``` javascript
 landing(uuid: string)
