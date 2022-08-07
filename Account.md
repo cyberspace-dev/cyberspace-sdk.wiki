@@ -62,6 +62,8 @@ class Account {
 
     async starmap(quadrant: Quadrants): Promise<any>;
 
+    async skills(type: number): Promise<any>;
+
     async objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>;
 
     async update(email: string, name: string, role: number, twitter: string, selected: number, 
@@ -122,6 +124,11 @@ This method returns the array of users who are competing in the rating table.
 starmap(quadrant: Quadrants): Promise<any>
 ```
 This method returns an object containing information about a specific quadrant.
+***
+``` javascript
+skills(type: number): Promise<any>
+```
+This method returns a skill tree for selected type of ship.
 ***
 ``` javascript
 objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>
