@@ -6,7 +6,11 @@
 <li><a href="Planet"><b>Planet</b></a></li>
 <li><a href="Ship"><b>Shuttle L1</b></a></li>
 <ul>
-<li><a href="Pilot-station"><b>Destroyer L2</b></a></li>
+<li><a href="Destroyer"><b>Destroyer L2</b></a></li>
+<ul>
+<li><a href="Heavy-station"><b>Heavy Destroyer L4</b></a></li>
+<li><a href="Heavy-station"><b>Defensive Destroyer L4</b></a></li>
+</ul>
 <li><a href="Pilot-station"><b>Frigate L2</b></a></li>
 <li><a href="Pilot-station"><b>Cruiser L2</b></a></li>
 <li><a href="Pilot-station"><b>Dreadnought L2</b></a></li>
