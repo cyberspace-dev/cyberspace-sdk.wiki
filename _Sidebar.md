@@ -2,10 +2,18 @@
 <li><a href="Home"><b>Home</b></a></li>
 <li><a href="Account"><b>Account</b></a></li>
 <li><a href="System"><b>System</b></a></li>
-<ul>
 <li><a href="Star"><b>Star</b></a></li>
 <li><a href="Planet"><b>Planet</b></a></li>
-<li><a href="Ship"><b>Ship</b></a></li>
+<li><a href="Ship"><b>Shuttle L1</b></a></li>
+<ul>
+<li><a href="Pilot-station"><b>Destroyer L2</b></a></li>
+<li><a href="Pilot-station"><b>Frigate L2</b></a></li>
+<li><a href="Pilot-station"><b>Cruiser L2</b></a></li>
+<li><a href="Pilot-station"><b>Dreadnought L2</b></a></li>
+<li><a href="Pilot-station"><b>Interceptor L2</b></a></li>
+<li><a href="Pilot-station"><b>Corvette L2</b></a></li>
+<li><a href="Pilot-station"><b>Corsair L3</b></a></li>
+</ul>
 <li><a href="Asteroid"><b>Asteroid</b></a></li>
 <li><a href="Cargo"><b>Cargo</b></a></li>
 <ul>
