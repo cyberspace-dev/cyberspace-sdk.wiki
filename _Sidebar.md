@@ -17,8 +17,12 @@
 </ul>
 <li><a href="Stations"><b>Stations</b></a></li>
 <ul>
+<li><a href="Pilot-station"><b>Pilot</b></a></li>
 <li><a href="Business-station"><b>Business</b></a></li>
 <li><a href="Scientific-station"><b>Scientific</b></a></li>
+<li><a href="Medical-station"><b>Medical</b></a></li>
+<li><a href="Military-station"><b>Military</b></a></li>
+<li><a href="Pirate-station"><b>Pirate</b></a></li>
 </ul>
 </ul>
 <li><a href="Motivation"><b>Motivation</b></a></li>
