@@ -19,6 +19,44 @@ Requires: Shuttle L1 with Level 5+ can be upgraded to jobs below.
 | L2 | Interceptor | 66 |
 | L2 | Corvette | 67 |
 | L3 | Corsair | 68 |
+
+Requires: Destroyer L2 with level 10+ can be upgraded to jobs below.
+| Class  | Job | Type | 
+| - | - | - |
+| L4  | Heavy Destroyer | 621 |
+| L4  | Defensive Destroyer  | 622 |
+
+Requires: Frigate L2 with level 10+ can be upgraded to jobs below.
+| Class  | Job | Type | 
+| - | - | - |
+| L4  | Tactical Frigate | 631 |
+| L4  | Impulsive Frigate  | 632 |
+
+Requires: Cruiser L2 with level 10+ can be upgraded to jobs below.
+| Class  | Job | Type | 
+| - | - | - |
+| L4  | Battle Cruiser | 641 |
+| L4  | Command Cruiser  | 642 |
+
+Requires: Dreadnought L2 with level 10+ can be upgraded to jobs below.
+| Class  | Job | Type | 
+| - | - | - |
+| L4  | Massive Dreadnought | 651 |
+| L4  | Warship  | 652 |
+
+Requires: Interceptor L2 with level 10+ can be upgraded to jobs below.
+| Class  | Job | Type | 
+| - | - | - |
+| L4  | Demolisher | 661 |
+| L4  | Chaser  | 662 |
+
+Requires: Corvette L2 with level 10+ can be upgraded to jobs below.
+| Class  | Job | Type | 
+| - | - | - |
+| L4  | Celestial Corvette | 671 |
+| L4  | Exterminator  | 672 |
+
+Notice: Corsair L3 can't be upgraded and doesn't have the skill tree.
 ***
 ```typescript 
 ship.apply(CommandType.DEPOSIT, amount: number);
