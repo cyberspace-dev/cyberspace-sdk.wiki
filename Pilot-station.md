@@ -91,16 +91,16 @@ The table of required experience is presented below
 | 20 | 100000 |
 ***
 ```typescript 
-ship.apply(CommandType.DEPOSIT_CLOSE);
+ship.apply(CommandType.EXP_LEARN);
 ```
-Close a deposit position, in-game coins will be transferred to the balance of the <a href="ship">SHIP</a>.
+The method starts the process of training the pilot, adds 1 experience per second.
 ***
 ```typescript 
-ship.apply(CommandType.CREDIT);
+ship.apply(CommandType.EXP_BOOST);
 ```
-Open a credit position, 10,000 in-game coins will be transferred to the balance of the <a href="ship">SHIP</a>.
+The method speeds up the process of gaining experience, gives 2 experience points per second. Consumes: 100 IGC
 ***
 ```typescript 
-ship.apply(CommandType.CREDIT_REPAY, amount: number);
+ship.apply(CommandType.EXP_BUY_DATABASE);
 ```
-Repays the specified part of the credit
+The method allows you to purchase a database with experience, consumes: 100 IGC per 100 experience
