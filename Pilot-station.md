@@ -56,7 +56,7 @@ Requires: Corvette L2 with level 10+ can be upgraded to jobs below.
 | L4  | Celestial Corvette | 671 |
 | L4  | Exterminator  | 672 |
 
-Notice: Corsair L3 can't be upgraded and doesn't have the skill tree.
+Notice: Corsair L3 can't be upgraded and doesn't have the skill tree but only this job can access the services of <a href="pirate-station">PIRATE STATION</a>
 ***
 ```typescript 
 ship.apply(CommandType.DEPOSIT, amount: number);
