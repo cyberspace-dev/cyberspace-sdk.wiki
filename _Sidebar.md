@@ -4,19 +4,39 @@
 <li><a href="System"><b>System</b></a></li>
 <li><a href="Star"><b>Star</b></a></li>
 <li><a href="Planet"><b>Planet</b></a></li>
-<li><a href="Ship"><b>Shuttle L1</b></a></li>
+<li><a href="Ship"><b>Ship (Shuttle)</b></a></li>
 <ul>
-<li><a href="Destroyer"><b>Destroyer L2</b></a></li>
+<li><a href="Destroyer"><b>Destroyer</b></a></li>
 <ul>
-<li><a href="Heavy-station"><b>Heavy Destroyer L4</b></a></li>
-<li><a href="Heavy-station"><b>Defensive Destroyer L4</b></a></li>
+<li><a href="Heavy-station"><b>Heavy Destroyer</b></a></li>
+<li><a href="Heavy-station"><b>Defensive Destroyer</b></a></li>
 </ul>
-<li><a href="Pilot-station"><b>Frigate L2</b></a></li>
-<li><a href="Pilot-station"><b>Cruiser L2</b></a></li>
-<li><a href="Pilot-station"><b>Dreadnought L2</b></a></li>
-<li><a href="Pilot-station"><b>Interceptor L2</b></a></li>
-<li><a href="Pilot-station"><b>Corvette L2</b></a></li>
-<li><a href="Pilot-station"><b>Corsair L3</b></a></li>
+<li><a href="Pilot-station"><b>Frigate</b></a></li>
+<ul>
+<li><a href="Heavy-station"><b>Tactical Frigate</b></a></li>
+<li><a href="Heavy-station"><b>Impulsive Frigate</b></a></li>
+</ul>
+<li><a href="Pilot-station"><b>Cruiser</b></a></li>
+<ul>
+<li><a href="Heavy-station"><b>Battle Cruiser</b></a></li>
+<li><a href="Heavy-station"><b>Command Cruiser</b></a></li>
+</ul>
+<li><a href="Pilot-station"><b>Dreadnought</b></a></li>
+<ul>
+<li><a href="Heavy-station"><b>Massive Dreadnought</b></a></li>
+<li><a href="Heavy-station"><b>Warship</b></a></li>
+</ul>
+<li><a href="Pilot-station"><b>Interceptor</b></a></li>
+<ul>
+<li><a href="Heavy-station"><b>Demolisher</b></a></li>
+<li><a href="Heavy-station"><b>Chaser</b></a></li>
+</ul>
+<li><a href="Pilot-station"><b>Corvette</b></a></li>
+<ul>
+<li><a href="Heavy-station"><b>Celestial Corvette</b></a></li>
+<li><a href="Heavy-station"><b>Exterminator</b></a></li>
+</ul>
+<li><a href="Pilot-station"><b>Corsair</b></a></li>
 </ul>
 <li><a href="Asteroid"><b>Asteroid</b></a></li>
 <li><a href="Cargo"><b>Cargo</b></a></li>
