@@ -1,13 +1,24 @@
 ### **Description**
 
-<a href="business-station">BUSINESS STATION</a> provides banking services, a list of which you can see in the table below.
+<a href="pilot-station">PILOT STATION</a> provides training services, a list of which you can see in the table below.
 
 ### **Commands (can be executed by ship.apply)**
 
 ```typescript 
-ship.apply(CommandType.INFO);
+ship.apply(CommandType.CHANGE_JOB, type: number);
 ```
-Get info about your bank account, where you can see opened positions and their status.
+The method changes the ship's job to the one specified in the transmitted type, the table of types and conditions for changing a job is presented below.
+
+Required: Shuttle L1 with 5+ level might be upgraded to jobs.
+| Type  | Job |
+| - | - |
+| L2  | Destroyer |
+| L2  | Frigate  |
+| L2 | Cruiser |
+| L2 | Dreadnought |
+| L2 | Interceptor |
+| L2 | Corvette |
+| L3 | Corsair |
 ***
 ```typescript 
 ship.apply(CommandType.DEPOSIT, amount: number);
