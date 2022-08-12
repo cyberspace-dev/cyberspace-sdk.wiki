@@ -9,7 +9,7 @@ ship.apply(CommandType.CHANGE_JOB, type: number);
 ```
 The method changes the ship's job to the one specified in the transmitted type, the table of types and conditions for changing a job is presented below.
 
-Required: Shuttle L1 with 5+ level might be upgraded to jobs.
+Requires: Shuttle L1 with Level 5+ can be upgraded to jobs below.
 | Class  | Job | Type | 
 | - | - | - |
 | L2  | Destroyer | 62 |
