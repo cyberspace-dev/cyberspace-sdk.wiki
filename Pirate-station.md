@@ -12,4 +12,4 @@ The method creates a contract for the destruction of a ship with the specified u
 ```typescript 
 ship.apply(CommandType.CONTRACT_APPLY);
 ```
-The method checks the CPU in your hold for matching contracts on the station.
+The method checks the CPU in your hold for matching contracts on the station. Automatically accepts all found contracts.
