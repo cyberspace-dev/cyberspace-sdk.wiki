@@ -49,3 +49,23 @@ Example:
 const point = await this.selectPoint();
 alert(point.x + ' - ' + point.y);
 ```
+***
+```typescript 
+this.selectObject(): Promise<string>;
+```
+The method returns uuid of selected object via the user interface.
+Example:
+```typescript
+const uuid = await this.selectObject();
+alert(uuid);
+```
+***
+```typescript 
+this.inputValue(): Promise<string>;
+```
+The method returns the text entered in the input field on the user interface.
+Example:
+```typescript
+const value = await this.inputValue();
+alert(value);
+```
