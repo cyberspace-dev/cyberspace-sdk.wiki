@@ -1,6 +1,6 @@
 ### **Description**
 
-<a href="medical-station">PIRATE STATION</a> provides illegal services.
+<a href="medical-station">PIRATE STATION</a> provides illegal services only for job Corsair L3.
 
 ### **Commands (can be executed by ship.apply)**
 
