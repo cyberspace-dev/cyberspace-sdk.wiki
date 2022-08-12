@@ -28,3 +28,14 @@ Example:
 const info = await this.ship.explore();
 await this.showInfo(info);
 ```
+***
+```typescript 
+this.selectValue(values: Array<string>);
+```
+The method returns the value selected in the user interface.
+Example:
+```typescript
+const values = [1,2,3];
+const value = await this.selectValue(values);
+alert(value)
+```
