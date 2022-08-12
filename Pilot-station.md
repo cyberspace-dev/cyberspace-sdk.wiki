@@ -10,15 +10,15 @@ ship.apply(CommandType.CHANGE_JOB, type: number);
 The method changes the ship's job to the one specified in the transmitted type, the table of types and conditions for changing a job is presented below.
 
 Required: Shuttle L1 with 5+ level might be upgraded to jobs.
-| Type  | Job |
-| - | - |
-| L2  | Destroyer |
-| L2  | Frigate  |
-| L2 | Cruiser |
-| L2 | Dreadnought |
-| L2 | Interceptor |
-| L2 | Corvette |
-| L3 | Corsair |
+| Class  | Job | Type | 
+| - | - | - |
+| L2  | Destroyer | 62 |
+| L2  | Frigate  | 63 |
+| L2 | Cruiser | 64 |
+| L2 | Dreadnought | 65 |
+| L2 | Interceptor | 66 |
+| L2 | Corvette | 67 |
+| L3 | Corsair | 68 |
 ***
 ```typescript 
 ship.apply(CommandType.DEPOSIT, amount: number);
