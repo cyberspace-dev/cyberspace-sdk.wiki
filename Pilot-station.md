@@ -59,9 +59,36 @@ Requires: Corvette L2 with level 10+ can be upgraded to jobs below.
 Notice: Corsair L3 can't be upgraded and doesn't have the skill tree but only this job can access the services of <a href="pirate-station">PIRATE STATION</a>
 ***
 ```typescript 
-ship.apply(CommandType.DEPOSIT, amount: number);
+ship.apply(CommandType.LEVEL_UP);
 ```
-Open a deposit position, you will receive bonus when deposit will be closed. Bonus: +0% per day.
+This method increases the level of the ship if its current experience matches the expected for this level.
+You can verify it by checking:
+```javascript
+ship.body.grade.exp_current === ship.body.grade.exp_required
+```
+The table of required experience is presented below
+| Level  | Experience to next level | 
+| - | - |
+| 01  |  100 |
+| 02  |  200 |
+| 03  |  400 |
+| 04  |  800 |
+| 05  |  1600 |
+| 06  |  2400 |
+| 07  |  3600 |
+| 08  |  5400 |
+| 09  |  8100 |
+| 10  |  12150 |
+| 11  |  15200 |
+| 12  |  19000 |
+| 13  |  23750 |
+| 14  |  29700 |
+| 15  |  37000 |
+| 16  |  46250 |
+| 17  |  57800 |
+| 18  |  72300 |
+| 19  |  90500 |
+| 20  | 100000 |
 ***
 ```typescript 
 ship.apply(CommandType.DEPOSIT_CLOSE);
