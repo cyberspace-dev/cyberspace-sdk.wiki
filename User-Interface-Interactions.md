@@ -12,9 +12,19 @@ The method opens starmap.
 ```typescript 
 this.showQuest(overview: any);
 ```
-The method checks the CPU in your hold for matching contracts on the station. Automatically accepts all found contracts.
+The method opens the quest details window, works only if the ship has an active quest.
 Example:
 ```typescript
 const overview = await this.ship.overview();
 await this.showQuest(overview);
+```
+***
+```typescript 
+this.showInfo(info: any);
+```
+The method shows detailed information about the ship obtained using this.ship.explore().
+Example:
+```typescript
+const info = await this.ship.explore();
+await this.showInfo(info);
 ```
