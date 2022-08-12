@@ -30,7 +30,7 @@ await this.showInfo(info);
 ```
 ***
 ```typescript 
-this.selectValue(values: Array<string>);
+this.selectValue(values: Array<string>): Promise<string>;
 ```
 The method returns the value selected in the user interface.
 Example:
@@ -38,4 +38,14 @@ Example:
 const values = [1,2,3];
 const value = await this.selectValue(values);
 alert(value)
+```
+***
+```typescript 
+this.selectPoint(): Promise<{x: number, y: number}>;
+```
+The method returns a point selected in space via the user interface.
+Example:
+```typescript
+const point = await this.selectPoint();
+alert(point.x + ' - ' + point.y);
 ```
