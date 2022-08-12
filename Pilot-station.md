@@ -98,7 +98,7 @@ The method starts the process of training the pilot, adds 1 experience per secon
 ```typescript 
 ship.apply(CommandType.EXP_BOOST);
 ```
-The method speeds up the process of gaining experience, gives 2 experience points per second. Consumes: 100 IGC
+The method speeds up the process of gaining experience, gives 2 experience points per second. Consumes: 100 IGC per learning session.
 ***
 ```typescript 
 ship.apply(CommandType.EXP_BUY_DATABASE);
