@@ -4,6 +4,6 @@ Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Destroyer - strong shi
 
 ### **Abilities** (can be learned by ship.learn)
 
-| Type | Usage | Name | Description | Power | Cooldown |
-| - | - | - | - | - | - |
-| 621 | Passive | Turret | Ability to use | 0 | 0 | 
+| Type | Usage | Points | Name | Description | Power | Cooldown |
+| - | - | - | - | - | - | - |
+| 621 | Passive | 3 | Turret | Gives an additional weapon that deals (25,50,100) splinter damage automatically to targets within 500 radius | 0 | 0 | 
