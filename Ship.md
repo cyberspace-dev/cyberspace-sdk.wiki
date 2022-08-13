@@ -253,7 +253,7 @@ The method initiates the procedure of landing on the <a href="planet">PLANET</a>
 move(x: number, y: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, CARGO_TOO_HEAVY]
 ```
-The method initiates the process of moving the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=0NBBoC0eAr4))
+The method initiates the process of moving the <a href="ship">SHIP</a>. ([Watch](https://youtu.be/sNVAeYgFHC8))
 > Affected: `Ship`  
 > Formula: `Speed = (Hull.TOTAL_HP - Hull.WEIGHT) / Hull.TOTAL_HP * Engine.SPEED * 0.8 + Engine.SPEED * 0.2`
 ``` typescript
@@ -269,7 +269,7 @@ grab(uuid: string)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, NOT_CARGO, 
 OUT_OF_RANGE, GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
 ```
-The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://www.youtube.com/watch?v=jf-UE72DSA4))
+The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://youtu.be/SrYjnno4pYI))
 
 > If you want to grab [MINERALS] but the power (traction) of your [GRIPPER] is not enough then you can use the .attack method to split them into smaller pieces. Example: ship.attack('uuid', [1]);
 
@@ -290,7 +290,7 @@ The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://www.
 drop(uuid: string)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, CANT_DROP]
 ```
-The method drops <a href="cargo">CARGO</a> from the <a href="ship">SHIP</a>. ([Watch](https://www.youtube.com/watch?v=J4CoNlh9gy8))
+The method drops <a href="cargo">CARGO</a> from the <a href="ship">SHIP</a>. ([Watch](https://youtu.be/Tl2TIFERX9U))
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
@@ -303,7 +303,7 @@ warp(uuid: string)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, INCORRECT_DATA, 
 ENGINE_NOT_EXIST, NOT_ENOUGH_POWER, INCORRECT_POSITION]
 ```
-The method warps to another star <a href="system">SYSTEM</a>. ([Watch](https://www.youtube.com/watch?v=qcMMSCskKZc))
+The method warps to another star <a href="system">SYSTEM</a>. ([Watch](https://youtu.be/yGQy0ZaCL5c))
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
@@ -327,7 +327,7 @@ console.log(sector);
 attack(uuid: string, weapons: Array<number>): Promise<Array<IAttackResult>>
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, ZERO_WEAPONS]
 ```
-The method attacks the target with specified <a href="equipment">WEAPON</a>. ([Watch](https://www.youtube.com/watch?v=XdKpRDNGOT8))
+The method attacks the target with specified <a href="equipment">WEAPON</a>. ([Watch](https://youtu.be/q8FmHRoNv-c))
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
@@ -353,7 +353,7 @@ The method attacks the target with specified <a href="equipment">WEAPON</a>. ([W
 escape()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, CARGO_TOO_HEAVY]
 ```
-The method escapes from the current <a href="planet">PLANET</a> or <a href="planet">STATION</a>. ([Watch](https://www.youtube.com/watch?v=Uf5IF5vN08k))
+The method escapes from the current <a href="planet">PLANET</a> or <a href="planet">STATION</a>. ([Watch](https://youtu.be/iJN5y4JXbKI))
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on [PLANET] or [STATION]
