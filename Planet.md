@@ -149,6 +149,22 @@ This method closes a deal by uuid.
 
 ### **Commands (can be executed by ship.apply)**
 
+```typescript
+CommandType.GET_TRANSPORT_QUEST
+[PLANET_SHOULD_BE_IN_SAFE_SYSTEM, ALREADY_HAS_QUEST]
+```
+Takes the quest on the <a href="Planet">PLANET</a>, the quest involves the delivery of the <a href="Loot">LOOT</a> Container to another <a href="Planet">PLANET</a>, the types of quests are presented below.
+| Type | Description |
+| 11 | It is necessary to deliver the [LOOT] Container to the nearest planet from the current |
+| 12 | It is necessary to deliver the [LOOT] Container to the nearest planet from the current |
+``` typescript
+[PLANET_SHOULD_BE_IN_SAFE_SYSTEM]
+// You can only take quests on NPC planets
+[ALREADY_HAS_QUEST]
+// This means you already have the quest
+```
+***
+
 ```typescript 
 CommandType.COLONIZATION
 [PLANET_IS_INHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_EMBRYO]
