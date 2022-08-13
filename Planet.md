@@ -56,12 +56,12 @@ interface IBPlanet {
     owner : string,
     body  : {
         vector     : {x: number, y: number, a: number},
-        size       : number;
-        effects    : any;
-        balance    : number;
-        deals      : Array<IDeal>;
-        radius     : number;
-        population : number;
+        size       : number,
+        effects    : any,
+        balance    : number,
+        deals      : Array<IDeal>,
+        radius     : number,
+        population : number,
     },
     nodes : Array<Ship | Cargo>
 }
