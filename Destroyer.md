@@ -4,6 +4,6 @@ Can be upgraded from <a href="Ship">Shuttle</a>. Destroyer - strong ship designe
 
 ### **Abilities** (can be learned by ship.learn)
 
-| Type | Usage | Description | Power | Cooldown |
-| - | - | - | - | - |
-| 621 | Passive | Turret - | 0 | 0 | 
+| Type | Usage | Name | Description | Power | Cooldown |
+| - | - | - | - | - | - |
+| 621 | Passive | Turret | Ability to use | 0 | 0 | 
