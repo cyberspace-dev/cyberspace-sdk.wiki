@@ -10,7 +10,7 @@ A planet is an astronomical body orbiting a star or a stellar remnant that is ma
 
 ### **Abilities**
 
-_Orbital Rotation_ ([Watch](https://www.youtube.com/watch?v=2lFcXFvXCgw))  
+_Orbital Rotation_ ([Watch](https://youtu.be/ePyN6RrxuUs))  
 
 The planet rotates in orbit around its <a href="star">Star</a>
 
