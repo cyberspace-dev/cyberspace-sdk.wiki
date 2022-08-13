@@ -167,7 +167,7 @@ Takes the quest on the <a href="Planet">PLANET</a>, the quest involves the deliv
 ***
 
 ```typescript 
-CommandType.COLONIZATION
+ship.apply(CommandType.COLONIZATION)
 [PLANET_IS_INHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_EMBRYO]
 ```
 Consumes <a href="Loot">LOOT</a> Embryo and makes the <a href="planet">PLANET</a> habitable. In addition, you get full control of the <a href="planet">PLANET</a>.
@@ -181,7 +181,7 @@ Consumes <a href="Loot">LOOT</a> Embryo and makes the <a href="planet">PLANET</a
 ```
 ***
 ```typescript 
-CommandType.EXTERMINATION
+ship.apply(CommandType.EXTERMINATION)
 [PLANET_IS_UNINHABITED, SYSTEM_SHOULD_BE_RED, REQUIRED_VIRUS]
 ```
 Consumes <a href="Loot">LOOT</a> Virus and makes the <a href="planet">PLANET</a> uninhabited. In addition, the previous owner of the <a href="planet">PLANET</a> loses control over it.
