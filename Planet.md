@@ -70,11 +70,11 @@ class Planet {
 
     async explore(): Promise<IPlanetDetails>;
 
-    async make(type: CargoType, level: number): Promise<string>;
+    async buy(expected: CargoType, price: number, count?: number): Promise<string>;
 
     async sell(uuid: string, price: number): Promise<string>;
 
-    async buy(expected: CargoType, price: number, count?: number): Promise<string>;
+    async make(type: CargoType, level: number): Promise<string>;
 
     async close(uuid: string);
 
@@ -89,6 +89,28 @@ explore(): Promise<IPlanetDetails>
 [ACCESS_DENIED]
 ```
 Method returns <a href="planet">PLANET</a> details.
+***
+``` javascript
+buy(expected: CargoType, price: number, count?: number): Promise<string>
+[ACCESS_DENIED, INCORRECT_DATA]
+```
+This method creates a deal for the purchase of <a href="cargo">CARGO</a> on the <a href="planet">PLANET</a> with the specified type and price. Returns uuid of the deal.
+``` typescript
+[INCORRECT_DATA]
+// You're sending incorrect type, price or count
+```
+***
+``` javascript
+sell(uuid: string, price: number): Promise<string>
+[ACCESS_DENIED, INCORRECT_DATA, CARGO_DOESNT_EXIST]
+```
+This method creates a deal for the sale of <a href="cargo">CARGO</a> on the <a href="cargo">PLANET</a> with the specified uuid and price. Returns uuid of the deal.
+``` typescript
+[INCORRECT_DATA]
+// You're sending incorrect uuid or price, the price must be a positive integer
+[CARGO_DOESNT_EXIST]
+// The [CARGO] with this uuid doesn't exist on the [PLANET]
+```
 ***
 ``` javascript
 make(type: CargoType, level: number): Promise<string>
@@ -113,28 +135,6 @@ This method initiates the procedure of creating a <a href="cargo">CARGO</a> with
 // [MINERAL] doesn't exist on the [PLANET]
 [NOT_ENOUGH_MINERALS]
 // [MINERAL] counts are not as expected for this level
-```
-***
-``` javascript
-sell(uuid: string, price: number): Promise<string>
-[ACCESS_DENIED, INCORRECT_DATA, CARGO_DOESNT_EXIST]
-```
-This method creates a deal for the sale of <a href="cargo">CARGO</a> on the <a href="cargo">PLANET</a> with the specified uuid and price. Returns uuid of the deal.
-``` typescript
-[INCORRECT_DATA]
-// You're sending incorrect uuid or price, the price must be a positive integer
-[CARGO_DOESNT_EXIST]
-// The [CARGO] with this uuid doesn't exist on the [PLANET]
-```
-***
-``` javascript
-buy(expected: CargoType, price: number, count?: number): Promise<string>
-[ACCESS_DENIED, INCORRECT_DATA]
-```
-This method creates a deal for the purchase of <a href="cargo">CARGO</a> on the <a href="planet">PLANET</a> with the specified type and price. Returns uuid of the deal.
-``` typescript
-[INCORRECT_DATA]
-// You're sending incorrect type, price or count
 ```
 ***
 ``` javascript
