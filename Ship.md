@@ -361,7 +361,7 @@ refuel()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_TANK, NOT_ENOUGH_MONEY]
 ```
-The method fills a full <a href="equipment">TANK</a>. Method consumes 10 in-game coins for each unit of volume.
+The method fills a full <a href="equipment">TANK</a>. Method consumes 10 IGC for each unit of volume.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on [PLANET] or [STATION]
@@ -378,7 +378,7 @@ repair()
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 NO_HULL, NOT_ENOUGH_MONEY]
 ```
-The method repairs the <a href="equipment">HULL</a>. Method consumes 1 in-game coin for each missing point.
+The method repairs the <a href="equipment">HULL</a>. Method consumes 1 IGC for each missing point.
 ``` typescript
 [LOCATION_SHOULD_BE_PLANET]
 // You should use this method only on [PLANET] or [STATION]
