@@ -316,12 +316,6 @@ The method warps to another star <a href="system">SYSTEM</a>. ([Watch](https://y
 [INCORRECT_POSITION]
 // You must be in the correct position to warp, see error description
 ```
-> How can I get the coordinates of star systems? Please see code below
-``` typescript
-const quadrant = await Sector.connect(Quadrants.FEDERATION);
-const sector = await quadrant.sector('<your sector>, for example: PEGASUS');
-console.log(sector);
-```
 ***
 ``` javascript
 attack(uuid: string, weapons: Array<number>): Promise<Array<IAttackResult>>
