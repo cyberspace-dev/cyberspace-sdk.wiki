@@ -157,7 +157,7 @@ Takes the quest on the <a href="Planet">PLANET</a>, the quest involves the deliv
 | Type | Description |
 | - | - |
 | 11 | It is necessary to deliver the [LOOT] Container to the nearest planet from the current |
-| 12 | It is necessary to deliver the [LOOT] Container to the nearest planet from the current |
+| 12 | It is necessary to deliver the container to a distant planet |
 ``` typescript
 [PLANET_SHOULD_BE_IN_SAFE_SYSTEM]
 // You can only take quests on NPC planets
