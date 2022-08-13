@@ -50,18 +50,18 @@ interface IDeal {
     count?    : string
 }
 
-interface IPlanetDetails {
+interface IBPlanet {
     uuid  : string,
     type  : string,
     owner : string,
     body  : {
-        vector  : {x: number, y: number, a: number},
-        view    : string;
-        size    : number;
-        balance : number;
-        ctzn    : number,
-        radius  : number,
-        deals   : Array<IDeal>;
+        vector     : {x: number, y: number, a: number},
+        size       : number;
+        effects    : any;
+        balance    : number;
+        deals      : Array<IDeal>;
+        radius     : number;
+        population : number;
     },
     nodes : Array<Ship | Cargo>
 }
