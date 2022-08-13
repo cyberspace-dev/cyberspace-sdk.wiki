@@ -61,7 +61,7 @@ interface IBPlanet {
         balance    : number,
         deals      : Array<IDeal>,
         radius     : number,
-        population : number,
+        population : number
     },
     nodes : Array<Ship | Cargo>
 }
