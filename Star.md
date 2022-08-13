@@ -19,7 +19,7 @@ Star attracts objects in space.
 > Affected: `Cargo | Ship`  
 > Formula: `Speed = 0.2 per second`
 
-_Burning Waves_ ([Watch](https://www.youtube.com/watch?v=BiwTp-lsfXM))
+_Burning Waves_ ([Watch](https://youtu.be/LQBJhqfwr3s))
 
 The star radiates a stream of charged particles, which damage nearby space objects.
 
