@@ -8,35 +8,35 @@
 <ul>
 <li><a href="Destroyer"><b>Destroyer</b></a></li>
 <ul>
-<li><a href="Heavy-station"><b>Heavy Destroyer</b></a></li>
-<li><a href="Heavy-station"><b>Defensive Destroyer</b></a></li>
+<li><a href="Heavy-destroyer"><b>Heavy Destroyer</b></a></li>
+<li><a href="Defensive-destroyer"><b>Defensive Destroyer</b></a></li>
 </ul>
-<li><a href="Pilot-station"><b>Frigate</b></a></li>
+<li><a href="Frigate"><b>Frigate</b></a></li>
 <ul>
-<li><a href="Heavy-station"><b>Tactical Frigate</b></a></li>
-<li><a href="Heavy-station"><b>Impulsive Frigate</b></a></li>
+<li><a href="Tactical-Frigate"><b>Tactical Frigate</b></a></li>
+<li><a href="Impulsive-Frigate"><b>Impulsive Frigate</b></a></li>
 </ul>
-<li><a href="Pilot-station"><b>Cruiser</b></a></li>
+<li><a href="Cruiser"><b>Cruiser</b></a></li>
 <ul>
-<li><a href="Heavy-station"><b>Battle Cruiser</b></a></li>
-<li><a href="Heavy-station"><b>Command Cruiser</b></a></li>
+<li><a href="Battle-Cruiser"><b>Battle Cruiser</b></a></li>
+<li><a href="Command-Cruiser"><b>Command Cruiser</b></a></li>
 </ul>
-<li><a href="Pilot-station"><b>Dreadnought</b></a></li>
+<li><a href="Dreadnought"><b>Dreadnought</b></a></li>
 <ul>
-<li><a href="Heavy-station"><b>Massive Dreadnought</b></a></li>
-<li><a href="Heavy-station"><b>Warship</b></a></li>
+<li><a href="Massive-Dreadnought"><b>Massive Dreadnought</b></a></li>
+<li><a href="Warship"><b>Warship</b></a></li>
 </ul>
-<li><a href="Pilot-station"><b>Interceptor</b></a></li>
+<li><a href="Interceptor"><b>Interceptor</b></a></li>
 <ul>
-<li><a href="Heavy-station"><b>Demolisher</b></a></li>
-<li><a href="Heavy-station"><b>Chaser</b></a></li>
+<li><a href="Demolisher"><b>Demolisher</b></a></li>
+<li><a href="Chaser"><b>Chaser</b></a></li>
 </ul>
-<li><a href="Pilot-station"><b>Corvette</b></a></li>
+<li><a href="Corvette"><b>Corvette</b></a></li>
 <ul>
-<li><a href="Heavy-station"><b>Celestial Corvette</b></a></li>
-<li><a href="Heavy-station"><b>Exterminator</b></a></li>
+<li><a href="Celestial-Corvette"><b>Celestial Corvette</b></a></li>
+<li><a href="Exterminator"><b>Exterminator</b></a></li>
 </ul>
-<li><a href="Pilot-station"><b>Corsair</b></a></li>
+<li><a href="Corsair"><b>Corsair</b></a></li>
 </ul>
 <li><a href="Asteroid"><b>Asteroid</b></a></li>
 <li><a href="Cargo"><b>Cargo</b></a></li>
