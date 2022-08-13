@@ -11,3 +11,4 @@ Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Destroyer - strong shi
 | 623 | Passive | 1 | Structure 2 | Increases an additional +500 HULL_STRUCTURE_TOTAL | 0 | 0 |
 | 624 | Passive | 1 | Structure 3 | Increases an additional +1000 HULL_STRUCTURE_TOTAL | 0 | 0 |
 | 625 | Active | 1 | Endure | Increases damage absorption to 20% and gives +5 defense for 15 seconds | 0 | 0 |
+| 628 | Passive | 1 | Defense | Increases defense +10 HULL_DEFENSE | 0 | 0 |
