@@ -50,26 +50,26 @@ interface IProfile {
 
 class Account {
 
-    async signin(email: string, password: string);
-
-    async getShip(uuid: string): Promise<Ship>;
-
-    async getPlanet(uuid: string): Promise<Planet>;
-
     async search(uuidOrName: string): Promise<IProfile>;
 
     async rankings(count: number, offset: number): Promise<Array<IProfile>>;
+
+    async signin(email: string, password: string);
 
     async starmap(quadrant: Quadrants): Promise<any>;
 
     async skills(type: number): Promise<any>;
 
-    async objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>;
+    async getShip(uuid: string): Promise<Ship>;
+
+    async getPlanet(uuid: string): Promise<Planet>;
+
+    async profile(): Promise<IProfile>;
 
     async update(email: string, name: string, role: number, twitter: string, selected: number, 
     password: string, newPassword?: string);
 
-    async profile(): Promise<IProfile>;
+    async objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>;
 
     async assemble();
 
@@ -79,6 +79,16 @@ class Account {
 ```
 
 ### **Methods**
+``` javascript
+search(uuidOrName: string): Promise<IProfile>
+```
+This method returns a details by owner’s uuid or by name.
+***
+``` javascript
+rankings(count: number, offset: number): Promise<Array<IProfile>>
+```
+This method returns the array of users who are competing in the rating table.
+***
 ``` javascript
 signin(email: string, password: string)
 [INCORRECT_EMAIL, INCORRECT_PASSWORD_FORMAT, INCORRECT_CUSTOMER,
@@ -98,6 +108,16 @@ This method validates the user and upgrades the connection.
 // Your account is not activated yet please check your email
 ```
 ***
+``` javascript
+starmap(quadrant: Quadrants): Promise<any>
+```
+This method returns an object containing information about a specific quadrant.
+***
+``` javascript
+skills(type: number): Promise<any>
+```
+This method returns a skill tree for selected type of ship.
+***
 ```javascript
 getShip(uuid: string): Promise<Ship>
 [ACCESS_DENIED]
@@ -111,30 +131,10 @@ getPlanet(uuid: string): Promise<Planet>
 This method returns an instance of your <a href="planet">PLANET</a>
 ***
 ``` javascript
-search(uuidOrName: string): Promise<IProfile>
-```
-This method returns a details by owner’s uuid or by name.
-***
-``` javascript
-rankings(count: number, offset: number): Promise<Array<IProfile>>
-```
-This method returns the array of users who are competing in the rating table.
-***
-``` javascript
-starmap(quadrant: Quadrants): Promise<any>
-```
-This method returns an object containing information about a specific quadrant.
-***
-``` javascript
-skills(type: number): Promise<any>
-```
-This method returns a skill tree for selected type of ship.
-***
-``` javascript
-objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>
+profile(): Promise<IProfile>
 [ACCESS_DENIED]
 ```
-This method returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
+The method returns the profile by owner’s uuid.
 ***
 ``` javascript
 update(email: string, name: string, role: number, twitter: string, selected: number, 
@@ -155,10 +155,10 @@ This method updates user settings or changes password if newpassw? is specified.
 ```
 ***
 ``` javascript
-profile(): Promise<IProfile>
+objects(count?: number, offset?: number): Promise<{objects: Array<IObject>, hasNext: boolean}>
 [ACCESS_DENIED]
 ```
-The method returns the profile by owner’s uuid.
+This method returns an array of your own objects. You can create a new <a href="ship">SHIP</a> using the method .assemble
 ***
 ``` javascript
 assemble()
