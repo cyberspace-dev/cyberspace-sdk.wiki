@@ -150,7 +150,7 @@ This method closes a deal by uuid.
 ### **Commands (can be executed by ship.apply)**
 
 ```typescript
-CommandType.GET_TRANSPORT_QUEST
+ship.apply(CommandType.GET_TRANSPORT_QUEST, type: number);
 [PLANET_SHOULD_BE_IN_SAFE_SYSTEM, ALREADY_HAS_QUEST]
 ```
 Takes the quest on the <a href="Planet">PLANET</a>, the quest involves the delivery of the <a href="Loot">LOOT</a> Container to another <a href="Planet">PLANET</a>, the types of quests are presented below.
