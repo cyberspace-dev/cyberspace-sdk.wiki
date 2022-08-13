@@ -156,8 +156,8 @@ ship.apply(CommandType.GET_TRANSPORT_QUEST, type: number);
 Takes the quest on the <a href="Planet">PLANET</a>, the quest involves the delivery of the <a href="Loot">LOOT</a> Container to another <a href="Planet">PLANET</a>, the types of quests are presented below.
 | Type | Description |
 | - | - |
-| 11 | It is necessary to deliver the [LOOT] Container to the nearest planet from the current |
-| 12 | It is necessary to deliver the [LOOT] Container to a distant planet |
+| 11 | It is necessary to deliver the [LOOT] Container to the nearest planet. |
+| 12 | It is necessary to deliver the [LOOT] Container to a distant planet. |
 ``` typescript
 [PLANET_SHOULD_BE_IN_SAFE_SYSTEM]
 // You can only take quests on NPC planets
