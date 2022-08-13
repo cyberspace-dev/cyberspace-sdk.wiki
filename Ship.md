@@ -241,7 +241,7 @@ The method uses a specified skill, this skill should be learned by method learn.
 landing(uuid: string)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, CANT_LANDING]
 ```
-The method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="stations">STATION</a>. ([Watch](https://www.youtube.com/watch?v=DKllNJD-nVs)) 
+The method initiates the procedure of landing on the <a href="planet">PLANET</a> or <a href="stations">STATION</a>. ([Watch](https://youtu.be/7P3KsZ_DG7A)) 
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space
