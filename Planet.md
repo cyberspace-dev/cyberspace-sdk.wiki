@@ -27,20 +27,6 @@ The planet generates +1 million population and produces minerals every 10 minute
 ### **Types**
 
 ``` typescript
-enum CargoType {
-    MINERALS  = 'MINERALS',
-    HULL      = 'HULL',
-    ENGINE    = 'ENGINE',
-    TANK      = 'TANK',
-    RADAR     = 'RADAR',
-    SCANNER   = 'SCANNER',
-    DROID     = 'DROID',
-    GRIPPER   = 'GRIPPER',
-    PROTECTOR = 'PROTECTOR',
-    WEAPON    = 'WEAPON',
-    ARTIFACT  = 'ARTIFACT'
-}
-
 interface IDeal {
     price     : number,
     expected? : CargoType,
@@ -70,11 +56,11 @@ class Planet {
 
     async explore(): Promise<IPlanetDetails>;
 
-    async buy(expected: CargoType, price: number, count?: number): Promise<string>;
+    async buy(expected: string, price: number, count?: number): Promise<string>;
 
     async sell(uuid: string, price: number): Promise<string>;
 
-    async make(type: CargoType, level: number): Promise<string>;
+    async make(type: string, level: number): Promise<string>;
 
     async close(uuid: string);
 
