@@ -8,6 +8,26 @@ A starship, starcraft or interstellar spacecraft is a theoretical spacecraft des
 * [X] Moving / Movable
 * [ ] Place for landing
 
+### **Slots**
+| Slot | Type | Max Level |
+| - | - | - |
+| ENGINE | 2202 | 2 |
+| TANK | 2203 | 2 |
+| RADAR | 2204 | 2 |
+| SCANNER | 2205 | 2 |
+| DROID | 2206 | 2 |
+| GRIPPER | 2207 | 2 |
+| PROTECTOR | 2208 | 2 |
+| WEAPON1 | 22091 | 2 |
+| WEAPON2 | 0 | 0 |
+| WEAPON3 | 0 | 0 |
+| WEAPON4 | 0 | 0 |
+| WEAPON5 | 0 | 0 |
+| ARTIFACT1 | 0 | 0 |
+| ARTIFACT2 | 0 | 0 |
+| ARTIFACT3 | 0 | 0 |
+| ARTIFACT4 | 0 | 0 |
+
 ### **Types**
 
 ``` typescript
