@@ -77,7 +77,7 @@ explore(): Promise<IPlanetDetails>
 Method returns <a href="planet">PLANET</a> details.
 ***
 ``` javascript
-buy(expected: CargoType, price: number, count?: number): Promise<string>
+buy(expected: string, price: number, count?: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_DATA]
 ```
 This method creates a deal for the purchase of <a href="cargo">CARGO</a> on the <a href="planet">PLANET</a> with the specified type and price. Returns uuid of the deal.
@@ -99,7 +99,7 @@ This method creates a deal for the sale of <a href="cargo">CARGO</a> on the <a h
 ```
 ***
 ``` javascript
-make(type: CargoType, level: number): Promise<string>
+make(type: string, level: number): Promise<string>
 [ACCESS_DENIED, INCORRECT_PAYLOAD, MINERALS_ARE_MISSING, NOT_ENOUGH_MINERALS]
 ```
 This method initiates the procedure of creating a <a href="cargo">CARGO</a> with the specified type and generation and returns uuid of the <a href="cargo">CARGO</a>. It consumes <a href="minerals">MINERALS</a>. Declared amount of <a href="minerals">MINERALS</a> must be on the <a href="cargo">PLANET</a> at the time the method is called. The quantity is shown in the table below.
