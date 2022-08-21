@@ -1,1 +1,21 @@
 NOT IMPLEMENTED YET
+
+### **Slots**
+| Slot | Type | Max Level |
+| - | - | - |
+| ENGINE | 2202 | 4 |
+| TANK | 2203 | 4 |
+| RADAR | 2204 | 4 |
+| SCANNER | 2205 | 4 |
+| DROID | 2206 | 4 |
+| GRIPPER | 2207 | 4 |
+| PROTECTOR | 2208 | 4 |
+| WEAPON1 | 22091 | 4 |
+| WEAPON2 | 22091 | 4 |
+| WEAPON3 | 22091 | 4 |
+| WEAPON4 | 0 | 0 |
+| WEAPON5 | 0 | 0 |
+| ARTIFACT1 | 0 | 0 |
+| ARTIFACT2 | 0 | 0 |
+| ARTIFACT3 | 0 | 0 |
+| ARTIFACT4 | 0 | 0 |
