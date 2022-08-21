@@ -11,32 +11,6 @@ A starship, starcraft or interstellar spacecraft is a theoretical spacecraft des
 ### **Types**
 
 ``` typescript
-enum CargoType {
-    MINERALS  = 'MINERALS',
-    HULL      = 'HULL',
-    ENGINE    = 'ENGINE',
-    TANK      = 'TANK',
-    RADAR     = 'RADAR',
-    SCANNER   = 'SCANNER',
-    DROID     = 'DROID',
-    GRIPPER   = 'GRIPPER',
-    PROTECTOR = 'PROTECTOR',
-    WEAPON    = 'WEAPON',
-    ARTIFACT  = 'ARTIFACT'
-}
-
-enum CommandType {
-    INFO          = 'INFO',
-    DEPOSIT       = 'DEPOSIT',
-    DEPOSIT_CLOSE = 'DEPOSIT_CLOSE',
-    CREDIT        = 'CREDIT',
-    CREDIT_REPAY  = 'CREDIT_REPAY',
-    GET_EMBRYO    = 'GET_EMBRYO',
-    GET_VIRUS     = 'GET_VIRUS',
-    COLONIZATION  = 'COLONIZATION',
-    EXTERMINATION = 'EXTERMINATION'
-}
-
 interface ISlot {
     uuid: string,
     type: CargoType
