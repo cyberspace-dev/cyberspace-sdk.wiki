@@ -1,4 +1,6 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Frigate - ship designed for combat at medium range, medium durability. Moves at medium speed and has laser weapons.
 
 ### **Slots**
 | Slot | Type | Max Level |
