@@ -25,4 +25,4 @@ Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Frigate - ship designe
 
 | Type | Usage | Points | Name | Description | Power | Cool down |
 | - | - | - | - | - | - | - |
-| 631 | Passive | 2 | Booster |  | 0 | 0 |
+| 631 | Passive | 2 | Booster | Provides 100/250 power and 5/15 speed, also provides on second point 50 attack range. | 0 | 0 |
