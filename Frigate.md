@@ -20,4 +20,9 @@ Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Frigate - ship designe
 | ARTIFACT1 | 0 | 0 |
 | ARTIFACT2 | 0 | 0 |
 | ARTIFACT3 | 0 | 0 |
-| ARTIFACT4 | 0 | 0 |
+
+### **Abilities** (can be learned by ship.learn)
+
+| Type | Usage | Points | Name | Description | Power | Cool down |
+| - | - | - | - | - | - | - |
+| 631 | Passive | 2 | Booster |  | 0 | 0 |
