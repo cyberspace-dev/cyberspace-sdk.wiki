@@ -146,9 +146,9 @@ class Ship {
 
     async answerQuest(selected: number);
 
-    async joinGroup();
+    async joinGroup(uuid: string, password: string);
 
-    async leaveGroup(selected: number);
+    async leaveGroup();
 
 }
 
