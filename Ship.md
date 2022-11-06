@@ -389,22 +389,6 @@ The method repairs the <a href="equipment">HULL</a>. Method consumes 1 IGC for e
 ```
 ***
 ``` javascript
-viewQuest()
-[ACCESS_DENIED, NO_QUEST]
-```
-The method returns details of your current quest.
-``` typescript
-[NO_QUEST]
-// You don't have a quest
-```
-***
-``` javascript
-answerQuest(selected: number)
-[ACCESS_DENIED]
-```
-The method sends an answer specified by number and process quest to the next step.
-***
-``` javascript
 accept(uuid: string, count?: number)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_PLANET, PLANET_IS_UNINHABITED, 
 DEAL_DOESNT_EXIST, NO_REQUIRED_ITEM, INCORRECT_COUNT, NOT_ENOUGH_MONEY]
@@ -477,3 +461,31 @@ enum CommandType {
     CONTRACT_APPLY = 'CONTRACT_APPLY'
 }
 ```
+***
+``` javascript
+viewQuest()
+[ACCESS_DENIED, NO_QUEST]
+```
+The method returns details of your current quest.
+``` typescript
+[NO_QUEST]
+// You don't have a quest
+```
+***
+``` javascript
+answerQuest(selected: number)
+[ACCESS_DENIED]
+```
+The method sends an answer specified by number and process quest to the next step.
+***
+``` javascript
+joinGroup(uuid: string, password: string)
+[ACCESS_DENIED]
+```
+The method joins to specified group.
+***
+``` javascript
+leaveGroup()
+[ACCESS_DENIED]
+```
+The method leaves current group.
