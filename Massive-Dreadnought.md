@@ -19,3 +19,9 @@ NOT IMPLEMENTED YET
 | ARTIFACT2 | 2210 | 1 |
 | ARTIFACT3 | 2210 | 1 |
 | ARTIFACT4 | 2210 | 1 |
+
+### **Abilities** (can be learned by ship.learn)
+
+| Type | Usage | Points | Name | Description | Power | Cool down |
+| - | - | - | - | - | - | - |
+| 6512 | Active | 1 | Station | Transforms into station. | 0 | 0 |
