@@ -480,12 +480,22 @@ The method sends an answer specified by number and process quest to the next ste
 ***
 ``` javascript
 joinGroup(uuid: string, password: string)
-[ACCESS_DENIED]
+[ACCESS_DENIED, GROUP_DOES_NOT_EXIST, INCORRECT_PASSWORD]
 ```
 The method joins to specified group.
+``` typescript
+[GROUP_DOES_NOT_EXIST]
+// Group with specified uuid does not exist
+[INCORRECT_PASSWORD]
+// Incorrect password
+```
 ***
 ``` javascript
 leaveGroup()
-[ACCESS_DENIED]
+[ACCESS_DENIED, GROUP_DOES_NOT_EXIST]
 ```
 The method leaves current group.
+``` typescript
+[GROUP_DOES_NOT_EXIST]
+// Group with specified uuid does not exist
+```
