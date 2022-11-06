@@ -64,6 +64,8 @@ class Account {
 
     async getPlanet(uuid: string): Promise<Planet>;
 
+    async getStation(uuid: string): Promise<Station>;
+
     async profile(): Promise<IProfile>;
 
     async update(email: string, name: string, role: number, twitter: string, selected: number, 
