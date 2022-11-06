@@ -138,13 +138,17 @@ class Ship {
 
     async accept(uuid: string, count?: number);
 
-    async overview();
-
-    async answer(selected: number);
-
     async transfer(uuid: string, type: string);
 
     async apply(type: CommandType, payload?: any);
+
+    async viewQuest();
+
+    async answerQuest(selected: number);
+
+    async joinGroup();
+
+    async leaveGroup(selected: number);
 
 }
 
