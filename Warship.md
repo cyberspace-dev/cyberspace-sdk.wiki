@@ -25,3 +25,4 @@ NOT IMPLEMENTED YET
 | Type | Usage | Points | Name | Description | Power | Cool down |
 | - | - | - | - | - | - | - |
 | 6521 | Active | 1 | Group | Creates a group that allows you to group ships. | 0 | 0 |
+| 65293 | Active | 1 | Stargate | Opens temporary stargate to relocate ships into the other system. | 50 | 120 |
