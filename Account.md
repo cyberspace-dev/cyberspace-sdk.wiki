@@ -132,6 +132,12 @@ getPlanet(uuid: string): Promise<Planet>
 ```
 This method returns an instance of your <a href="planet">PLANET</a>
 ***
+```javascript
+getStation(uuid: string): Promise<Station>
+[ACCESS_DENIED]
+```
+This method returns an instance of your <a href="station">STATION</a>
+***
 ``` javascript
 profile(): Promise<IProfile>
 [ACCESS_DENIED]
