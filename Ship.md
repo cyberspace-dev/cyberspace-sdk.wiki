@@ -389,7 +389,7 @@ The method repairs the <a href="equipment">HULL</a>. Method consumes 1 IGC for e
 ```
 ***
 ``` javascript
-overview()
+viewQuest()
 [ACCESS_DENIED, NO_QUEST]
 ```
 The method returns details of your current quest.
@@ -399,7 +399,7 @@ The method returns details of your current quest.
 ```
 ***
 ``` javascript
-answer(selected: number)
+answerQuest(selected: number)
 [ACCESS_DENIED]
 ```
 The method sends an answer specified by number and process quest to the next step.
