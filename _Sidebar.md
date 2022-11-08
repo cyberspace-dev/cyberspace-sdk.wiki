@@ -43,9 +43,7 @@
 <ul>
 <li><a href="Minerals"><b>Minerals</b></a></li>
 <li><a href="Equipment"><b>Equipment</b></a></li>
-<ul>
 <li><a href="Loot"><b>Loot</b></a></li>
-</ul>
 </ul>
 <li><a href="Stations"><b>Stations</b></a></li>
 <ul>
