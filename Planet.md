@@ -1,5 +1,19 @@
 ### **Description**
 
+```typescript
+export enum TObject {
+    SYSTEM = 1,
+    CARGO = 2,
+    ASTEROID = 3,
+    PLANET = 4,
+    STATION = 5,
+    SHIP = 6,
+    TRAP = 7,
+    ROCKET = 8,
+    DRONE = 9
+}
+```
+
 A planet is an astronomical body orbiting a star or a stellar remnant that is massive enough to be rounded by its own gravity, is not massive enough to cause thermonuclear fusion, and has cleared its neighbouring region of planetesimals.
 
 ### **Specification**
