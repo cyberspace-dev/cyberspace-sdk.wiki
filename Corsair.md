@@ -19,3 +19,18 @@ Can be upgraded from [Shuttle](https://github.com/cyberspace-dev/cyberspace-sdk/
 | ARTIFACT2 | 2210 | 1 |
 | ARTIFACT3 | 2210 | 1 |
 | ARTIFACT4 | 2210 | 1 |
+
+### Types
+
+``` typescript
+export enum T6Ship {
+    SHUTTLE = 61,
+    DESTROYER = 62,
+    FRIGATE = 63,
+    CRUISER = 64,
+    DREADNOUGHT = 65,
+    INTERCEPTOR = 66,
+    CORVETTE = 67,
+    CORSAIR = 68
+}
+```
