@@ -2,6 +2,8 @@
 
 Loot is something that can be obtained by completing a series of in-game activities. It may be consumed by some game features.
 
+### **Types**
+
 ```typescript
 export enum T23Loot {
     EMBRYO = 231,
