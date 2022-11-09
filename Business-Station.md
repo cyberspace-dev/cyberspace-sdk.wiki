@@ -2,6 +2,21 @@
 
 <a href="business-station">BUSINESS STATION</a> provides banking services, a list of which you can see in the table below.
 
+### **Types**
+```typescript
+export enum T5Station {
+    PILOTS = 51,
+    BUSINESS = 52,
+    SCIENTIFIC = 53,
+    MEDICAL = 54,
+    MILITARY = 55,
+    PIRATE = 56,
+    STARGATE = 57,
+    STARGATE_TEMPORARILY = 58,
+    DREADNOUGHT = 59
+}
+```
+
 ### **Commands (can be executed by ship.apply)**
 
 ```typescript 
