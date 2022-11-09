@@ -19,3 +19,12 @@ NOT IMPLEMENTED YET
 | ARTIFACT2 | 2210 | 1 |
 | ARTIFACT3 | 2210 | 1 |
 | ARTIFACT4 | 2210 | 1 |
+
+### Types
+
+``` typescript
+export enum T64Cruiser {
+    CRUISER_BATTLE = 641,
+    CRUISER_COMMAND = 642
+}
+```
