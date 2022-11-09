@@ -1,5 +1,18 @@
 ### **Description**
 
+``` typescript
+export enum T6Ship {
+    SHUTTLE = 61,
+    DESTROYER = 62,
+    FRIGATE = 63,
+    CRUISER = 64,
+    DREADNOUGHT = 65,
+    INTERCEPTOR = 66,
+    CORVETTE = 67,
+    CORSAIR = 68
+}
+```
+
 A starship, starcraft or interstellar spacecraft is a theoretical spacecraft designed for traveling between planetary systems, as opposed to an aerospace-vehicle designed for orbital spaceflight or interplanetary travel.
 
 ### **Specification**
