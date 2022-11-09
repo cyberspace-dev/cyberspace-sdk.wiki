@@ -2,6 +2,34 @@
 
 <a href="equipment">EQUIPMENT</a> can improve spacecraft characteristics. Each type of <a href="equipment">EQUIPMENT</a> features specific modifiers. The table below shows possible values of modifiers for each type of <a href="equipment">EQUIPMENT</a>.
 
+### **Types**
+```typescript
+export enum T2Cargo {
+    MINERAL = 21,
+    EQUIPMENT = 22,
+    LOOT = 23
+}
+
+export enum T22Equipment {
+    HULL = 2201,
+    ENGINE = 2202,
+    TANK = 2203,
+    RADAR = 2204,
+    SCANNER = 2205,
+    DROID = 2206,
+    GRIPPER = 2207,
+    PROTECTOR = 2208,
+    WEAPON = 2209,
+    ARTIFACT = 2210
+}
+
+export enum T2209Weapon {
+    FRAGMENTARY = 22091,
+    LASER = 22092,
+    ROCKET = 22093
+}
+```
+
 ***
 
 ```typescript
