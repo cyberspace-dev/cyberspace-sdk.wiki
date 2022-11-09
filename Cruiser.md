@@ -19,3 +19,18 @@ NOT IMPLEMENTED YET
 | ARTIFACT2 | 0 | 0 |
 | ARTIFACT3 | 0 | 0 |
 | ARTIFACT4 | 0 | 0 |
+
+### Types
+
+``` typescript
+export enum T6Ship {
+    SHUTTLE = 61,
+    DESTROYER = 62,
+    FRIGATE = 63,
+    CRUISER = 64,
+    DREADNOUGHT = 65,
+    INTERCEPTOR = 66,
+    CORVETTE = 67,
+    CORSAIR = 68
+}
+```
