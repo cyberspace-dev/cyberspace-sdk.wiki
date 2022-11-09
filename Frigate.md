@@ -21,6 +21,8 @@ Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Frigate - ship designe
 | ARTIFACT2 | 0 | 0 |
 | ARTIFACT3 | 0 | 0 |
 
+### Types
+
 ``` typescript
 export enum T6Ship {
     SHUTTLE = 61,
