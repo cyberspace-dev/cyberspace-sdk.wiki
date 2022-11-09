@@ -19,3 +19,12 @@ NOT IMPLEMENTED YET
 | ARTIFACT2 | 2210 | 1 |
 | ARTIFACT3 | 2210 | 1 |
 | ARTIFACT4 | 2210 | 1 |
+
+### Types
+
+``` typescript
+export enum T62Destroyer {
+    DESTROYER_HEAVY = 621,
+    DESTROYER_DEFENSIVE = 622
+}
+```
