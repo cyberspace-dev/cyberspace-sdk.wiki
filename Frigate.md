@@ -21,6 +21,19 @@ Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Frigate - ship designe
 | ARTIFACT2 | 0 | 0 |
 | ARTIFACT3 | 0 | 0 |
 
+``` typescript
+export enum T6Ship {
+    SHUTTLE = 61,
+    DESTROYER = 62,
+    FRIGATE = 63,
+    CRUISER = 64,
+    DREADNOUGHT = 65,
+    INTERCEPTOR = 66,
+    CORVETTE = 67,
+    CORSAIR = 68
+}
+```
+
 ### **Abilities** (can be learned by ship.learn)
 
 | Type | Usage | Points | Name | Description | Power | Cool down |
