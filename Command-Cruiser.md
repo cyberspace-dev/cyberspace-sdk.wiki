@@ -20,6 +20,15 @@ NOT IMPLEMENTED YET
 | ARTIFACT3 | 2210 | 1 |
 | ARTIFACT4 | 2210 | 1 |
 
+### **Types**
+
+``` typescript
+export enum T64Cruiser {
+    CRUISER_BATTLE = 641,
+    CRUISER_COMMAND = 642
+}
+```
+
 ### **Abilities** (can be learned by ship.learn)
 
 | Type | Usage | Points | Name | Description | Power | Cool down |
