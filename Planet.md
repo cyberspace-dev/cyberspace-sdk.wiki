@@ -50,7 +50,7 @@ interface IDeal {
 
 interface IBPlanet {
     uuid  : string,
-    type  : string,
+    type  : TObject,
     owner : string,
     body  : {
         vector     : {x: number, y: number, a: number},
