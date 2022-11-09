@@ -20,6 +20,15 @@ NOT IMPLEMENTED YET
 | ARTIFACT3 | 2210 | 1 |
 | ARTIFACT4 | 2210 | 1 |
 
+### **Types**
+
+``` typescript
+export enum T65Dreadnought {
+    DREADNOUGHT_MASSIVE = 651,
+    WARSHIP = 652
+}
+```
+
 ### **Abilities** (can be learned by ship.learn)
 
 | Type | Usage | Points | Name | Description | Power | Cool down |
