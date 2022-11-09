@@ -15,6 +15,18 @@ In the game model cargo is some type of equipment dropped into space (in case so
 ### **Types**
 
 ```typescript
+export enum TObject {
+    SYSTEM = 1,
+    CARGO = 2,
+    ASTEROID = 3,
+    PLANET = 4,
+    STATION = 5,
+    SHIP = 6,
+    TRAP = 7,
+    ROCKET = 8,
+    DRONE = 9
+}
+
 enum CargoType {
     MINERALS  = 'MINERALS',
     HULL      = 'HULL',
@@ -29,9 +41,9 @@ enum CargoType {
     ARTIFACT  = 'ARTIFACT'
 }
 
-interface ICargoDetails {
+interface IBCargo {
     uuid  : string,
-    type  : string,
+    type  : TObject,
     owner : string,
     body: {
         vector  : {x: number, y: number, a: number},
