@@ -17,3 +17,12 @@ The table below shows the ratio of the number of <a href="minerals">MINERALS</a>
 | Perfect | 6 | 3200 |
 | Ultra | 7 | 6400 |
 | Incredible | 8 | 12800 |
+
+### **Types**
+```typescript
+export enum T2Cargo {
+    MINERAL = 21,
+    EQUIPMENT = 22,
+    LOOT = 23
+}
+```
