@@ -55,6 +55,5 @@
 <li><a href="Pirate-station"><b>Pirate</b></a></li>
 </ul>
 </ul>
-<li><a href="User-Interface-Interactions"><b>User Interface Interactions</b></a></li>
 <li><a href="Motivation"><b>Motivation</b></a></li>
 </ul>
