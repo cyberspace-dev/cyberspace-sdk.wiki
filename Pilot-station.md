@@ -1,5 +1,7 @@
 ### **Description**
 
+![alt text](https://cyberspace.dev/assets/img/resources/high/51/1/preload.png)
+
 <a href="pilot-station">PILOT STATION</a> provides training services, a list of which you can see in the table below.
 
 ### **Types**
