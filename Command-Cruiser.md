@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
+Can be upgraded from <a href="Cruiser">Cruiser</a> 10+ level. Command Cruiser - captain's ship capable of controlling a group of ships, improves the characteristics of ships in the group, can instantly teleport group members to itself from anywhere in space.
 
 ### **Slots**
 | Slot | Type | Max Level |
