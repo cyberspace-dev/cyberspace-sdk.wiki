@@ -1,6 +1,6 @@
 ### **Description**
 
-![alt text](https://cyberspace.dev/assets/img/resources/high/61/1/avatar.png)
+![alt text](https://cyberspace.dev/assets/img/resources/high/61/1/preload.png)
 
 A starship, starcraft or interstellar spacecraft is a theoretical spacecraft designed for traveling between planetary systems, as opposed to an aerospace-vehicle designed for orbital spaceflight or interplanetary travel.
 
