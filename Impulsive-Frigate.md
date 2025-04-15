@@ -11,9 +11,9 @@ Can be upgraded from <a href="Frigate">Frigate</a> 10+ level. Tactical Frigate -
 | TANK | 2203 | 7 |
 | RADAR | 2204 | 8 |
 | SCANNER | 2205 | 8 |
-| DROID | 2206 | 7 |
+| DROID | 2206 | 6 |
 | GRIPPER | 2207 | 6 |
-| PROTECTOR | 2208 | 8 |
+| PROTECTOR | 2208 | 5 |
 | WEAPON1 | 22092 | 5 |
 | WEAPON2 | 22092 | 5 |
 | WEAPON3 | 22092 | 5 |
