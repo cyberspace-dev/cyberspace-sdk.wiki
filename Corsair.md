@@ -1,3 +1,7 @@
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/68/1/preload.png)
+
 Can be upgraded from [Shuttle](https://github.com/cyberspace-dev/cyberspace-sdk/wiki/Ship) 5+ level. Corsair - light warship used by pirates for close combat.
 
 ### **Slots**
