@@ -1,5 +1,7 @@
 ### **Description**
 
+![alt text](https://cyberspace.dev/assets/img/resources/high/51/1/preload.png)
+
 <a href="medical-station">PIRATE STATION</a> provides illegal services only for job Corsair L3.
 
 ### **Types**
