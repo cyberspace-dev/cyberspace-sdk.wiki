@@ -14,11 +14,11 @@ Can be upgraded from <a href="Dreadnought">Dreadnought</a> 10+ level. Massive Dr
 | DROID | 2206 | 8 |
 | GRIPPER | 2207 | 6 |
 | PROTECTOR | 2208 | 8 |
-| WEAPON1 | 22091 | 6 |
-| WEAPON2 | 22091 | 6 |
-| WEAPON3 | 22091 | 6 |
-| WEAPON4 | 22091 | 6 |
-| WEAPON5 | 22091 | 6 |
+| WEAPON1 | 22092 | 6 |
+| WEAPON2 | 22092 | 6 |
+| WEAPON3 | 22092 | 6 |
+| WEAPON4 | 22092 | 6 |
+| WEAPON5 | 22092 | 6 |
 | ARTIFACT1 | 2210 | 1 |
 | ARTIFACT2 | 2210 | 1 |
 | ARTIFACT3 | 2210 | 1 |
