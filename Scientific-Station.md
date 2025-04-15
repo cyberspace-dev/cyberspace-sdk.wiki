@@ -1,5 +1,7 @@
 ### **Description**
 
+![alt text](https://cyberspace.dev/assets/img/resources/high/53/1/preload.png)
+
 <a href="scientific-station">SCIENTIFIC STATION</a> provides research services, a list of which you can see in the table below.
 
 ### **Types**
