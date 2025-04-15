@@ -1,5 +1,7 @@
 ### **Description**
 
+![alt text](https://cyberspace.dev/assets/img/resources/high/51/1/preload.png)
+
 <a href="medical-station">MEDICAL STATION</a> provides pilot and equipment life insurance services.
 
 ### **Types**
