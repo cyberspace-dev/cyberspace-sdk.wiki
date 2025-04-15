@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/651/1/preload.png)
+
+Can be upgraded from <a href="Dreadnought">Dreadnought</a> 10+ level. Massive Dreadnought - huge armored ship designed for trade and cargo transportation, has the ability to craft micromodules that improve equipment, has unique combat abilities.
 
 ### **Slots**
 | Slot | Type | Max Level |
@@ -7,9 +11,9 @@ NOT IMPLEMENTED YET
 | TANK | 2203 | 5 |
 | RADAR | 2204 | 5 |
 | SCANNER | 2205 | 5 |
-| DROID | 2206 | 6 |
+| DROID | 2206 | 8 |
 | GRIPPER | 2207 | 6 |
-| PROTECTOR | 2208 | 6 |
+| PROTECTOR | 2208 | 8 |
 | WEAPON1 | 22091 | 6 |
 | WEAPON2 | 22091 | 6 |
 | WEAPON3 | 22091 | 6 |
