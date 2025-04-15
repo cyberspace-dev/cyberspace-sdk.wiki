@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
+Can be upgraded from <a href="Cruiser">Cruiser</a> 10+ level. Battle Cruiser - strong ship that attacks at long range, has high combat potential, can control a small droid.
 
 ### **Slots**
 | Slot | Type | Max Level |
@@ -7,9 +11,9 @@ NOT IMPLEMENTED YET
 | TANK | 2203 | 7 |
 | RADAR | 2204 | 7 |
 | SCANNER | 2205 | 7 |
-| DROID | 2206 | 5 |
+| DROID | 2206 | 4 |
 | GRIPPER | 2207 | 5 |
-| PROTECTOR | 2208 | 5 |
+| PROTECTOR | 2208 | 4 |
 | WEAPON1 | 22093 | 7 |
 | WEAPON2 | 22093 | 7 |
 | WEAPON3 | 22093 | 7 |
