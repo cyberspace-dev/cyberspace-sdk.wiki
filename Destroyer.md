@@ -47,7 +47,7 @@ export enum T6Ship {
 | 622 | Passive | 1 | Structure 1 | Increases an additional +250 HULL_STRUCTURE_TOTAL | 0 | 0 |
 | 623 | Passive | 1 | Structure 2 | Increases an additional +500 HULL_STRUCTURE_TOTAL | 0 | 0 |
 | 624 | Passive | 1 | Structure 3 | Increases an additional +1000 HULL_STRUCTURE_TOTAL | 0 | 0 |
-| 625 | Active | 1 | Endure | Increases damage absorption to 20% and gives +5 defense for 15 seconds | 50 | 100 |
-| 626 | Active | 1 | Blast | Fires a projectile charged with antimatter that deals 150 damage and slows the enemy by 20% for 5 seconds| 50 | 30 |
+| 625 | Active | 1 | Endure | Increases damage absorption to 20% and gives +5 defense for 15 seconds | 100 | 100 |
+| 626 | Active | 1 | Blast | Fires a projectile charged with antimatter that deals 200 damage and slows the enemy by 15 for 5 seconds| 50 | 30 |
 | 627 | Active | 1 | Blind | Blinds enemy for 10 seconds and deals 300 damage | 100 | 60 |
 | 628 | Passive | 1 | Defense | Increases defense +10 HULL_DEFENSE | 0 | 0 |
