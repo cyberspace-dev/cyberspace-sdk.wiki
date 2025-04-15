@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
+Can be upgraded from <a href="Frigate">Frigate</a> 10+ level. Tactical Frigate - strong tactical medium-range ship, capable of dealing large laser damage depending on its max power, capable of attacking multiple targets simultaneously.
 
 ### **Slots**
 | Slot | Type | Max Level |
@@ -10,11 +14,11 @@ NOT IMPLEMENTED YET
 | DROID | 2206 | 6 |
 | GRIPPER | 2207 | 6 |
 | PROTECTOR | 2208 | 7 |
-| WEAPON1 | 22092 | 7 |
-| WEAPON2 | 22092 | 7 |
-| WEAPON3 | 22092 | 7 |
-| WEAPON4 | 22092 | 7 |
-| WEAPON5 | 22092 | 7 |
+| WEAPON1 | 22092 | 8 |
+| WEAPON2 | 22092 | 8 |
+| WEAPON3 | 22092 | 8 |
+| WEAPON4 | 22092 | 8 |
+| WEAPON5 | 22092 | 0 |
 | ARTIFACT1 | 2210 | 1 |
 | ARTIFACT2 | 2210 | 1 |
 | ARTIFACT3 | 2210 | 1 |
