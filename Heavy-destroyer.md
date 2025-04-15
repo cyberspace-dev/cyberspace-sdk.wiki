@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
+Can be upgraded from <a href="Destroyer">Destroyer</a> 10+ level. Heavy Destroyer - heavy close combat ship with powerful weapons, can be equipped with a strong droid and protector, but has a weak engine and small fuel tank capacity.
 
 ### **Slots**
 | Slot | Type | Max Level |
