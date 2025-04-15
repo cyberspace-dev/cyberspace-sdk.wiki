@@ -2,7 +2,7 @@
 
 ![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
 
-Can be upgraded from <a href="Interceptor">Corvette</a> 10+ level. Celestial Corvette - ship that provides support to allied ships, has the ability to improve characteristics, remotely repair, and power shields.
+Can be upgraded from <a href="Corvette">Corvette</a> 10+ level. Celestial Corvette - ship that provides support to allied ships, has the ability to improve characteristics, remotely repair, and power shields.
 
 ### **Slots**
 | Slot | Type | Max Level |
