@@ -14,9 +14,9 @@ Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Dreadnought - heavily 
 | DROID | 2206 | 4 |
 | GRIPPER | 2207 | 4 |
 | PROTECTOR | 2208 | 4 |
-| WEAPON1 | 22091 | 4 |
-| WEAPON2 | 22091 | 4 |
-| WEAPON3 | 22091 | 4 |
+| WEAPON1 | 22092 | 4 |
+| WEAPON2 | 22092 | 4 |
+| WEAPON3 | 22092 | 4 |
 | WEAPON4 | 0 | 0 |
 | WEAPON5 | 0 | 0 |
 | ARTIFACT1 | 0 | 0 |
