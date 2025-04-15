@@ -193,11 +193,26 @@ T2209Weapon.LASER (22092)
 
 | Quality  | Level | Damage | Distance |
 | - | - | - | - |
-| Trash  | 1 | 3 | 300 |
-| Low  | 2  | 4-6 | 300-450 |
-| Medium | 3 | 8-12 | 450-600 |
-| High | 4 | 14-18 | 600-750 |
-| Best | 5 | 22-26 | 750-900 |
-| Perfect | 6 | 28-32 | 900-1050 |
-| Ultra | 7 | 34-42 | 1050-1200 |
+| Trash  | 1 | 4 | 300 |
+| Low  | 2  | 5-10 | 300-450 |
+| Medium | 3 | 11-16 | 450-600 |
+| High | 4 | 17-22 | 600-750 |
+| Best | 5 | 23-28 | 750-900 |
+| Perfect | 6 | 29-34 | 900-1050 |
+| Ultra | 7 | 35-40 | 1050-1200 |
 | Incredible | 8 | 50 | 1200-1400 |
+
+```
+T2209Weapon.ROCKET (22093)
+```
+
+| Quality  | Level | Damage | Distance |
+| - | - | - | - |
+| Trash  | 1 | 2 | ANY |
+| Low  | 2  | 3-4 | ANY |
+| Medium | 3 | 5-7 | ANY |
+| High | 4 | 8-10 | ANY |
+| Best | 5 | 11-13 | ANY |
+| Perfect | 6 | 14-16 | ANY |
+| Ultra | 7 | 18-20 | ANY |
+| Incredible | 8 | 25 | ANY |
