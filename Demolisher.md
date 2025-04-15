@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
+Can be upgraded from <a href="Interceptor">Interceptor</a> 5+ level. Demolisher - interceptor, can go invisible, has the ability to inflict colossal damage in close combat.
 
 ### **Slots**
 | Slot | Type | Max Level |
