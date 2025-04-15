@@ -172,13 +172,32 @@ CargoType.WEAPON
 ```
 Weapons are needed to attack enemy <a href="ship">SHIP</a>.
 
+```
+T2209Weapon.FRAGMENTARY
+```
+
 | Quality  | Level | Damage | Distance |
 | - | - | - | - |
 | Trash  | 1 | 5 | 100 |
-| Low  | 2  | 5-10 | 200-300 |
-| Medium | 3 | 10-20 | 300-500 |
-| High | 4 | 30-40 | 400-600 |
-| Best | 5 | 30-50 | 500-700 |
-| Perfect | 6 | 50-70 | 400-600 |
-| Ultra | 7 | 70-90 | 400-500 |
-| Incredible | 8 | 100 | 500 |
+| Low  | 2  | 5-10 | 150-175 |
+| Medium | 3 | 10-20 | 175-200 |
+| High | 4 | 20-40 | 200-225 |
+| Best | 5 | 40-50 | 225-250 |
+| Perfect | 6 | 50-70 | 250-275 |
+| Ultra | 7 | 70-90 | 275-300 |
+| Incredible | 8 | 100 | 300-350 |
+
+```
+T2209Weapon.LASER
+```
+
+| Quality  | Level | Damage | Distance |
+| - | - | - | - |
+| Trash  | 1 | 5 | 100 |
+| Low  | 2  | 5-10 | 150-175 |
+| Medium | 3 | 10-20 | 175-200 |
+| High | 4 | 20-40 | 200-225 |
+| Best | 5 | 40-50 | 225-250 |
+| Perfect | 6 | 50-70 | 250-275 |
+| Ultra | 7 | 70-90 | 275-300 |
+| Incredible | 8 | 100 | 300-350 |
