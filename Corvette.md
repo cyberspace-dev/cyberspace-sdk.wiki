@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
+Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Corvette - ship providing support to allied ships.
 
 ### **Slots**
 | Slot | Type | Max Level |
