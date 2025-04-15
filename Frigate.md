@@ -1,5 +1,7 @@
 ### **Description**
 
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
 Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Frigate - ship designed for combat at medium range, medium durability. Moves at medium speed and has laser weapons.
 
 ### **Slots**
