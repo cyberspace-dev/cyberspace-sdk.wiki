@@ -173,7 +173,7 @@ CargoType.WEAPON
 Weapons are needed to attack enemy <a href="ship">SHIP</a>.
 
 ```
-T2209Weapon.FRAGMENTARY
+T2209Weapon.FRAGMENTARY (22091)
 ```
 
 | Quality  | Level | Damage | Distance |
@@ -188,7 +188,7 @@ T2209Weapon.FRAGMENTARY
 | Incredible | 8 | 100 | 300-350 |
 
 ```
-T2209Weapon.LASER
+T2209Weapon.LASER (22092)
 ```
 
 | Quality  | Level | Damage | Distance |
