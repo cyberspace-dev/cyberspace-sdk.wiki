@@ -38,3 +38,4 @@ export enum T65Dreadnought {
 | Type | Usage | Points | Name | Description | Power | Cool down |
 | - | - | - | - | - | - | - |
 | 6512 | Active | 1 | Station | Transforms into station. | 0 | 60 |
+| 6517 | Active | 1 | Stargate | Opens temporary stargate to relocate ships into the other system. | 50 | 120 |
