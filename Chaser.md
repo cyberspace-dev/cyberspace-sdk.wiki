@@ -2,7 +2,7 @@
 
 ![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
 
-Can be upgraded from <a href="Interceptor">Interceptor</a> 10+ level. Demolisher - interceptor ship, can go invisible, has the ability to attack both from a long distance and in close combat, can create traps.
+Can be upgraded from <a href="Interceptor">Interceptor</a> 10+ level. Chaser - interceptor ship, can go invisible, has the ability to attack both from a long distance and in close combat, can create traps.
 
 ### **Slots**
 | Slot | Type | Max Level |
