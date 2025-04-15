@@ -1,5 +1,7 @@
 ### **Description**
 
+![alt text](https://cyberspace.dev/assets/img/resources/high/52/1/preload.png)
+
 <a href="business-station">BUSINESS STATION</a> provides banking services, a list of which you can see in the table below.
 
 ### **Types**
