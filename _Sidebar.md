@@ -53,7 +53,7 @@
 <li><a href="Medical-station"><b>Medical</b></a></li>
 <li><a href="Military-station"><b>Military</b></a></li>
 <li><a href="Pirate-station"><b>Pirate</b></a></li>
-<li><a href="Stargate-station"><b>Stargate</b></a></li>
+<li><a href="Stargate"><b>Stargate</b></a></li>
 </ul>
 </ul>
 <li><a href="Motivation"><b>Motivation</b></a></li>
