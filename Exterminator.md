@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
+Can be upgraded from <a href="Corvette">Corvette</a> 10+ level. Exterminator - ship capable of providing minor support to allies, it can also deal the most damage due to its ability, or gain temporary invulnerability.
 
 ### **Slots**
 | Slot | Type | Max Level |
