@@ -37,4 +37,4 @@ export enum T65Dreadnought {
 
 | Type | Usage | Points | Name | Description | Power | Cool down |
 | - | - | - | - | - | - | - |
-| 6512 | Active | 1 | Station | Transforms into station. | 0 | 0 |
+| 6512 | Active | 1 | Station | Transforms into station. | 0 | 60 |
