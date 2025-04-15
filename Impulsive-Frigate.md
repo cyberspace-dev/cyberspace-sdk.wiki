@@ -32,3 +32,9 @@ export enum T63Frigate {
     FRIGATE_IMPULSIVE = 632
 }
 ```
+
+### **Abilities** (can be learned by ship.learn)
+
+| Type | Usage | Points | Name | Description | Power | Cool down |
+| - | - | - | - | - | - | - |
+| 63291 | Active | 1 | Blink | Directs the core's energy flow to the engines and teleports the ship to a specified point within a 1000 radius | 100 | 60 |
