@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
+Can be upgraded from <a href="Frigate">Frigate</a> 10+ level. Tactical Frigate - powerful medium-range tactical ship designed to disable enemy ships.
 
 ### **Slots**
 | Slot | Type | Max Level |
