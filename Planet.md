@@ -1,8 +1,6 @@
 ### **Description**
 
-<p align="center">
-  <img src="https://cyberspace.dev/assets/img/resources/high/4/1833/preload.png">
-</p>
+![alt text](https://cyberspace.dev/assets/img/resources/high/4/1833/preload.png)
 
 A planet is an astronomical body orbiting a star or a stellar remnant that is massive enough to be rounded by its own gravity, is not massive enough to cause thermonuclear fusion, and has cleared its neighbouring region of planetesimals.
 
