@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
+Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Interceptor - fast interceptor ship, can go invisible, attacks in close combat causing great damage.
 
 ### **Slots**
 | Slot | Type | Max Level |
