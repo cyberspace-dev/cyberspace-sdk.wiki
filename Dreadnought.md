@@ -1,4 +1,8 @@
-NOT IMPLEMENTED YET
+### **Description**
+
+![alt text](https://cyberspace.dev/assets/img/resources/high/65/1/preload.png)
+
+Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Dreadnought - heavily armored ship designed for trade and cargo transportation.
 
 ### **Slots**
 | Slot | Type | Max Level |
