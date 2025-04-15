@@ -1,5 +1,7 @@
 ### **Description**
 
+![alt text](https://cyberspace.dev/assets/img/resources/high/68/1/preload.png)
+
 Asteroids are minor planets, especially of the inner star system. Larger asteroids have also been called planetoids. These terms have historically been applied to any astronomical object orbiting the Sun that did not resemble a planet-like disc and was not observed to have characteristics of an active comet such as a tail.
 
 ### **Specification**
