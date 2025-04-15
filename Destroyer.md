@@ -1,5 +1,7 @@
 ### **Description**
 
+![alt text](https://cyberspace.dev/assets/img/resources/high/62/1/preload.png)
+
 Can be upgraded from <a href="Ship">Shuttle</a> 5+ level. Destroyer - strong ship designed for close combat, able to withstand a lot of damage. Moves slowly and has heavy weapons.
 
 ### **Slots**
