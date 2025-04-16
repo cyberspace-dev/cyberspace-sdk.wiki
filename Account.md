@@ -2,14 +2,6 @@
 
 Game account provides storage of space objects owned by user. It also contains some personal information about the user, his email address, nickname or amount of money in CYB (our own cryptovalue).
 
-### **Attention**
-
-If you are trying to connect from the frontend side then use the following code to disable check.
-
-```typescript
-Utils.disableCheck = true;
-```
-
 ### **Types**
 
 ```typescript
