@@ -30,11 +30,12 @@ Get info about your bank account, where you can see opened positions and their s
 ship.apply(CommandType.DEPOSIT, amount: number);
 ```
 Open a deposit position, you will receive bonus when deposit will be closed.
+You earn +1% IGC every 10 minutes.
 ***
 ```typescript 
-ship.apply(CommandType.DEPOSIT_CLOSE);
+ship.apply(CommandType.DEPOSIT_CLOSE, uuid: string);
 ```
-Close all deposit positions, IGC will be transferred to the balance of the <a href="ship">SHIP</a>.
+Close specified deposit position, IGC will be transferred to the balance of the <a href="ship">SHIP</a>.
 ***
 ```typescript 
 ship.apply(CommandType.CREDIT);
