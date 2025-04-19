@@ -34,12 +34,12 @@ Open a deposit position, you will receive bonus when deposit will be closed.
 ```typescript 
 ship.apply(CommandType.DEPOSIT_CLOSE);
 ```
-Close a deposit position, in-game coins will be transferred to the balance of the <a href="ship">SHIP</a>.
+Close all deposit positions, IGC will be transferred to the balance of the <a href="ship">SHIP</a>.
 ***
 ```typescript 
 ship.apply(CommandType.CREDIT);
 ```
-Open a credit position, 10,000 in-game coins will be transferred to the balance of the <a href="ship">SHIP</a>.
+Open a credit position, 10,000 IGC will be transferred to the balance of the <a href="ship">SHIP</a>.
 ***
 ```typescript 
 ship.apply(CommandType.CREDIT_REPAY, amount: number);
