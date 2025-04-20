@@ -205,6 +205,7 @@ equip(slot: string, uuid: string)
 ```
 The method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
 > This method doesn't work for <a href="equipment">HULL</a> equipment, to change <a href="equipment">HULL</a> equipment you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>.
+and
 > If you want to get data on the maximum allowed equipment levels for your ship, you can do Config.load(`1-slots/${ship.type}`);
 ``` typescript
 [INCORRECT_CARGO_TYPE]
