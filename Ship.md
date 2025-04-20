@@ -279,7 +279,7 @@ The method initiates the process of moving the <a href="ship">SHIP</a>. ([Watch]
 ``` javascript
 grab(uuid: string)
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, NOT_CARGO, 
-OUT_OF_RANGE, GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER]
+OUT_OF_RANGE, GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER, NOT_ENOUGH_SPACE_ON_SHIP]
 ```
 The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://youtu.be/SrYjnno4pYI))
 
@@ -296,6 +296,8 @@ The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://yout
 // Your [GRIPPER] is not equipped, please check 'body.gripper' slot on your [SHIP]
 [NOT_ENOUGH_POWER]
 // Your [GRIPPER] equipment must have a [traction] modifier greater than the size of the [CARGO]
+[NOT_ENOUGH_SPACE_ON_SHIP]
+// There is not enough space on the ship to place minerals, you can calculate enough space if you subtract [COMPILED_WEIGHT] from [COMPILED_HULL_STRUCTURE_TOTAL]
 ``` 
 ***
 ``` javascript
