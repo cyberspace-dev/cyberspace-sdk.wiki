@@ -208,7 +208,7 @@ The method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
 ``` typescript
 Config.load(`1-slots/${ship.type}`)
 ```
-> If you want to get data on the maximum allowed equipment levels for your ship, you can do Config.load(`1-slots/${ship.type}`);
+> If you want to get data about the maximum allowed equipment levels for your ship, you can perform Config.load(`1-slots/${ship.type}`);
 ``` typescript
 [INCORRECT_CARGO_TYPE]
 // You're sending incorrect slot or the [CARGO] with the specified uuid does not exist
