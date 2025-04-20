@@ -332,7 +332,7 @@ The method warps to another star <a href="system">SYSTEM</a>. ([Watch](https://y
 // You must be in the correct position to warp, see error description
 ```
 ***
-``` javascript
+``` typescript
 attack(uuid: string, weapons: Array<number>): Promise<Array<IAttackResult>>
 [ACCESS_DENIED, LOCATION_SHOULD_BE_SYSTEM, ZERO_WEAPONS]
 ```
