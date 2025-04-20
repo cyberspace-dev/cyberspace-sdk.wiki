@@ -212,6 +212,10 @@ Config.load(`1-slots/${ship.type}`)
 ``` typescript
 [INCORRECT_CARGO_TYPE]
 // You're sending incorrect slot or the [CARGO] with the specified uuid does not exist
+[CANT_EQUIP_THIS_TYPE_OF_ARTIFACTS]
+// This type of artifact cannot be installed in a slot
+[CARGO_ALREADY_EQUIPPED]
+// This cargo already equipped
 ```
 ***
 ``` javascript
