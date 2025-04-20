@@ -205,7 +205,7 @@ equip(slot: string, uuid: string)
 ```
 The method equips specified <a href="equipment">EQUIPMENT</a> to specified slot.
 > This method doesn't work for <a href="equipment">HULL</a> equipment, to change <a href="equipment">HULL</a> equipment you should use the corresponding service in the <a href="scientific-station">SCIENTIFIC STATION</a>.
-
+> If you want to get data on the maximum allowed equipment levels for your ship, you can do Config.load(`1-slots/${ship.type}`);
 ``` typescript
 [INCORRECT_CARGO_TYPE]
 // You're sending incorrect slot or the [CARGO] with the specified uuid does not exist
@@ -285,7 +285,6 @@ OUT_OF_RANGE, GRIPPER_DOESNT_EXIST, NOT_ENOUGH_POWER, NOT_ENOUGH_SPACE_ON_SHIP]
 The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://youtu.be/SrYjnno4pYI))
 
 > If you want to grab [MINERALS] but the power (traction) of your [GRIPPER] is not enough then you can use the .attack method to split them into smaller pieces. Example: ship.attack('uuid', [1]);
-> If you want to get data on the maximum allowed equipment levels for your ship, you can do Config.load(`1-slots/${ship.type}`);
 ``` typescript
 [LOCATION_SHOULD_BE_SYSTEM]
 // You should use this method only in space 
