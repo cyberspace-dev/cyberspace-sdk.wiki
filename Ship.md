@@ -297,7 +297,8 @@ The method grabs <a href="cargo">CARGO</a> from the space. ([Watch](https://yout
 [NOT_ENOUGH_POWER]
 // Your [GRIPPER] equipment must have a [traction] modifier greater than the size of the [CARGO]
 [NOT_ENOUGH_SPACE_ON_SHIP]
-// There is not enough space on the ship to place minerals, you can calculate enough space if you subtract [COMPILED_WEIGHT] from [COMPILED_HULL_STRUCTURE_TOTAL]
+// There is not enough space on the ship to place minerals, you can calculate enough space 
+// if you subtract [COMPILED_WEIGHT] from [COMPILED_HULL_STRUCTURE_TOTAL]
 ``` 
 ***
 ``` javascript
